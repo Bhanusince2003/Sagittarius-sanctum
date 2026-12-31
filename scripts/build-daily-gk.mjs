@@ -2,7 +2,19 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const FEEDS = [
-  { url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", source: "PIB", sector: "UPSC", defaultCategory: "SCHEMES", limit: 5, requireEnglish: true },
+  {
+    url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    fallbackUrls: [
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+      "https://pib.gov.in/RssMain.aspx?ModId=2&Lang=1"
+    ],
+    source: "PIB",
+    sector: "UPSC",
+    defaultCategory: "SCHEMES",
+    limit: 5,
+    requireEnglish: true
+  },
   { url: "https://rbi.org.in/pressreleases_rss.xml", source: "RBI", sector: "BANKING", defaultCategory: "BANKING", limit: 4 },
   { url: "https://feeds.feedburner.com/ndtvprofit-latest", source: "NDTV Profit", sector: "BANKING", defaultCategory: "INVESTMENTS", limit: 2 },
   { url: "https://www.thehindu.com/news/international/feeder/default.rss", source: "TH-Intl", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 2 },
@@ -151,21 +163,22 @@ async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString()
     const html = await fetchWithRetry(url, "RBI-HTML", 1);
     if (!html) continue;
 
-    const matches = [...html.matchAll(/<a[^>]*href="[^"]*BS_PressReleaseDisplay\.aspx\?prid=\d+[^"]*"[^>]*>([\s\S]*?)<\/a>/gi)];
+    const matches = [...html.matchAll(/<a[^>]*href="([^"]*BS_PressReleaseDisplay\.aspx\?prid=\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)];
     const items = [];
     const seen = new Set();
 
     for (const m of matches) {
-      const headline = decodeXmlEntities(m[1]);
+      const headline = decodeXmlEntities(m[2]);
       if (!headline || headline.length < 15 || NOISE_RE.test(headline) || DEVANAGARI_RE.test(headline)) continue;
       const key = headline.toLowerCase();
       if (seen.has(key)) continue;
       seen.add(key);
 
+      const prUrl = new URL(m[1].replace(/&amp;/g, "&"), url).toString();
       const category = classifyCategory(headline, "BANKING");
       const sector = normalizeSector(category, "BANKING");
       items.push({
-        id: `gk-rbi-${items.length + 1}-${Math.abs(hashCode(headline)).toString(36)}`,
+        id: `gk-rbi-${items.length + 1}-${Math.abs(hashCode(prUrl)).toString(36)}`,
         date: today,
         pubDate: new Date().toISOString(),
         source: "RBI",
@@ -175,7 +188,7 @@ async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString()
         headline,
         summary: "RBI press release synced from official bulletin.",
         static_fact: pickStaticFact(category, headline),
-        source_url: url
+        source_url: prUrl
       });
       if (items.length >= limit) break;
     }
@@ -252,29 +265,39 @@ async function run() {
   const rawItems = [];
 
   for (const feed of FEEDS) {
-    const xml = await fetchWithRetry(feed.url, feed.source, 1);
-    if (!xml) {
-      if (feed.source === "RBI") {
-        const scraped = await fetchRbiPressReleases(feed.limit || 4, today);
-        if (scraped.length) {
-          console.log(`[ok] RBI (HTML fallback): ${scraped.length} items`);
-          rawItems.push(...scraped);
-          continue;
-        }
+    const urls = [feed.url, ...(feed.fallbackUrls || [])];
+    let items = [];
+
+    for (const candidateUrl of urls) {
+      const xml = await fetchWithRetry(candidateUrl, feed.source, 1);
+      if (!xml) continue;
+      items = parseItems(xml, feed, today);
+      if (items.length) break;
+    }
+
+    if (!items.length && feed.source === "RBI") {
+      items = await fetchRbiPressReleases(feed.limit || 4, today);
+      if (items.length) {
+        console.log(`[ok] RBI (HTML fallback): ${items.length} items`);
+        rawItems.push(...items);
+        continue;
       }
+    }
+
+    if (!items.length) {
       console.log(`[skip] ${feed.source}`);
       if (feed.source === "RBI" || feed.source === "PIB") {
         const cached = prevItems
           .filter((it) => it.source === feed.source && (!feed.requireEnglish || !DEVANAGARI_RE.test(it.headline || "")))
           .slice(0, feed.limit);
         if (cached.length) {
-          console.log(`[cache] ${feed.source}: ${cached.length} items retained`);
+          console.log(`[cache] ${feed.source}: ${cached.length} English items retained`);
           rawItems.push(...cached);
         }
       }
       continue;
     }
-    const items = parseItems(xml, feed, today);
+
     console.log(`[ok] ${feed.source}: ${items.length} items`);
     rawItems.push(...items);
   }
@@ -282,13 +305,13 @@ async function run() {
   const seen = new Set();
   const all = [];
   for (const item of rawItems) {
-    const key = (item.source_url || item.headline).toLowerCase().replace(/\W+/g, "").slice(0, 90);
+    const key = `${item.source || ""}::${(item.source_url || item.headline).toLowerCase().replace(/\W+/g, "").slice(0, 90)}`;
     if (!key || seen.has(key)) continue;
     seen.add(key);
     all.push(item);
   }
 
-  const quiz = all.slice(0, 10).map((item, i) => {
+  const quiz = all.slice(0, Math.min(10, all.length)).map((item, i) => {
     const options = buildQuizDistractors(item.static_fact);
     const answer = i % 4;
     options.splice(answer, 0, item.static_fact);

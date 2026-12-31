@@ -34,7 +34,7 @@ const FALLBACK_GK = [
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
 
 const CATEGORIES = [
   "ALL",
@@ -127,7 +127,7 @@ function buildFallbackQuiz(items, batchDate) {
     "Repo rate is fixed independently by commercial bank boards every quarter."
   ];
 
-  return items.slice(0, 6).map((item, i) => {
+  return items.slice(0, Math.min(10, items.length)).map((item, i) => {
     const correct = item.static_fact || "Revise core constitutional & banking statutes.";
     const options = [...distractors];
     const answer = i % 4;
@@ -188,7 +188,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         const headline = decodeEntities(row.headline || "");
         const summary = decodeEntities(row.summary || "");
         if (NOISE_RE.test(`${headline} ${summary}`)) continue;
-        const key = row.source_url || row.id || `${row.sector || ""}:${headline}`;
+        const key = `${row.source || ""}::${(row.source_url || row.id || headline).toLowerCase().replace(/\W+/g, "").slice(0, 90)}`;
         if (seenKeys.has(key)) continue;
         seenKeys.add(key);
         const normalized = {
@@ -219,6 +219,8 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
       return sectorOk && catOk;
     });
 
+    const quizCount = Math.min(quiz.length, Math.max(items.length, quiz.length));
+
     host.innerHTML = `
       <div class="m8-card">
         <div class="m8-head">
@@ -232,7 +234,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
                 (c) => `<option value="${c}" ${activeCategory === c ? "selected" : ""}>${CATEGORY_LABELS[c] || c}</option>`
               ).join("")}
             </select>
-            <button type="button" class="btn btn-primary" id="gk-quiz-btn">Take Today's GK Quiz (${quiz.length})</button>
+            <button type="button" class="btn btn-primary" id="gk-quiz-btn">Take Today's GK Quiz (${quizCount})</button>
           </div>
         </div>
         <div class="gk-grid">

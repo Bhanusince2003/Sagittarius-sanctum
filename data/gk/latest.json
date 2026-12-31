@@ -2,9 +2,9 @@
   "date": "2026-12-31",
   "items": [
     {
-      "id": "gk-rbi-1-rzqf09",
+      "id": "gk-rbi-1-jbwtdt",
       "date": "2026-12-31",
-      "pubDate": "2026-12-31T22:53:01.978Z",
+      "pubDate": "2026-12-31T23:04:52.511Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -19,7 +19,67 @@
       "headline": "Review of Ways and Means Advances to State Governments",
       "summary": "RBI press release synced from official bulletin.",
       "static_fact": "WMA & SDF are temporary liquidity facilities for States under Section 17(5) of the RBI Act, 1934.",
-      "source_url": "https://m.rbi.org.in/Scripts/BS_PressreleaseDisplay.aspx"
+      "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
+    },
+    {
+      "id": "gk-rbi-2-9x9siw",
+      "date": "2026-12-31",
+      "pubDate": "2026-12-31T23:04:52.512Z",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "India’s International Investment Position (IIP), September 2026",
+      "summary": "RBI press release synced from official bulletin.",
+      "static_fact": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, primary income & transfers.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300"
+    },
+    {
+      "id": "gk-rbi-3-9x9s03",
+      "date": "2026-12-31",
+      "pubDate": "2026-12-31T23:04:52.512Z",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "Foreign Direct Investment – Digitisation and Retrieval of Old Records",
+      "summary": "RBI press release synced from official bulletin.",
+      "static_fact": "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295"
+    },
+    {
+      "id": "gk-rbi-4-9x9s02",
+      "date": "2026-12-31",
+      "pubDate": "2026-12-31T23:04:52.512Z",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "summary": "RBI press release synced from official bulletin.",
+      "static_fact": "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294"
     },
     {
       "id": "gk-economy-1-sokghp",
@@ -62,7 +122,24 @@
       "source_url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-petronet-lng-larsen-tourbo-ncc-indian-bank-spicejet-and-punjab-national-bank-12536251#publisher=newsstand"
     },
     {
-      "id": "gk-international-1-r0c7y9",
+      "id": "gk-international-1-99lxik",
+      "date": "2026-12-31",
+      "pubDate": "Fri, 01 Jan 2027 02:03:45 +0530",
+      "source": "TH-Intl",
+      "sector": "UPSC",
+      "category": "INTERNATIONAL",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "World welcomes 2027 with fireworks and hopes for peace",
+      "summary": "January 1 dawned first ⁠on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand",
+      "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+      "source_url": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece"
+    },
+    {
+      "id": "gk-international-2-r0c7y9",
       "date": "2026-12-31",
       "pubDate": "Fri, 01 Jan 2027 00:56:29 +0530",
       "source": "TH-Intl",
@@ -77,23 +154,6 @@
       "summary": "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
       "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
       "source_url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece"
-    },
-    {
-      "id": "gk-defence-2-xi0vle",
-      "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 23:13:44 +0530",
-      "source": "TH-Intl",
-      "sector": "UPSC",
-      "category": "DEFENCE",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-      "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
-      "static_fact": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
-      "source_url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
     },
     {
       "id": "gk-sports-1-bxufow",
@@ -185,8 +245,72 @@
       "id": "gk-q-2026-12-31-2",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
+      "topic": "BANKING • BANKING",
+      "question": "Based on today's BANKING brief (\"India’s International Investment Position (IIP), September 2026\"), which static anchor applies?",
+      "options": [
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "BoP & IIP follow IMF BPM6 standards; invisibles cover services, primary income & transfers.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
+      ],
+      "answer": 1,
+      "explanation": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, primary income & transfers.",
+      "target_sec": 45
+    },
+    {
+      "id": "gk-q-2026-12-31-3",
+      "pack_id": "gk_2026-12-31",
+      "section": "general_awareness",
+      "topic": "BANKING • BANKING",
+      "question": "Based on today's BANKING brief (\"Foreign Direct Investment – Digitisation and Retrieval of Old Records\"), which static anchor applies?",
+      "options": [
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
+      ],
+      "answer": 2,
+      "explanation": "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
+      "target_sec": 45
+    },
+    {
+      "id": "gk-q-2026-12-31-4",
+      "pack_id": "gk_2026-12-31",
+      "section": "general_awareness",
+      "topic": "BANKING • BANKING",
+      "question": "Based on today's BANKING brief (\"Cross-border and FX services – Structured Customer Service interface mechanism with t\"), which static anchor applies?",
+      "options": [
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter.",
+        "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms."
+      ],
+      "answer": 3,
+      "explanation": "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
+      "target_sec": 45
+    },
+    {
+      "id": "gk-q-2026-12-31-5",
+      "pack_id": "gk_2026-12-31",
+      "section": "general_awareness",
       "topic": "ECONOMY • BANKING",
       "question": "Based on today's ECONOMY brief (\"Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?\"), which static anchor applies?",
+      "options": [
+        "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
+      ],
+      "answer": 0,
+      "explanation": "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
+      "target_sec": 45
+    },
+    {
+      "id": "gk-q-2026-12-31-6",
+      "pack_id": "gk_2026-12-31",
+      "section": "general_awareness",
+      "topic": "ECONOMY • BANKING",
+      "question": "Based on today's ECONOMY brief (\"Stocks To Watch Today: Petronet LNG, Larsen & Tourbo, NCC, Indian Bank, Spicejet And \"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
@@ -198,23 +322,23 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-3",
+      "id": "gk-q-2026-12-31-7",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"Stocks To Watch Today: Petronet LNG, Larsen & Tourbo, NCC, Indian Bank, Spicejet And \"), which static anchor applies?",
+      "topic": "INTERNATIONAL • UPSC",
+      "question": "Based on today's INTERNATIONAL brief (\"World welcomes 2027 with fireworks and hopes for peace\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
-        "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
+        "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
         "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 2,
-      "explanation": "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
+      "explanation": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-4",
+      "id": "gk-q-2026-12-31-8",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
       "topic": "INTERNATIONAL • UPSC",
@@ -230,27 +354,27 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-5",
+      "id": "gk-q-2026-12-31-9",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "DEFENCE • UPSC",
-      "question": "Based on today's DEFENCE brief (\"23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Arm\"), which static anchor applies?",
+      "topic": "SPORTS • SSC",
+      "question": "Based on today's SPORTS brief (\"‘King’ Carlsen and drama remain inseparable\"), which static anchor applies?",
       "options": [
-        "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
+        "Track host venue, governing federation, trophy format & major records.",
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
         "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 0,
-      "explanation": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
+      "explanation": "Track host venue, governing federation, trophy format & major records.",
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-6",
+      "id": "gk-q-2026-12-31-10",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
       "topic": "SPORTS • SSC",
-      "question": "Based on today's SPORTS brief (\"‘King’ Carlsen and drama remain inseparable\"), which static anchor applies?",
+      "question": "Based on today's SPORTS brief (\"An unfortunate end to Bodhana’s extraordinary run\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Track host venue, governing federation, trophy format & major records.",
@@ -259,54 +383,6 @@
       ],
       "answer": 1,
       "explanation": "Track host venue, governing federation, trophy format & major records.",
-      "target_sec": 45
-    },
-    {
-      "id": "gk-q-2026-12-31-7",
-      "pack_id": "gk_2026-12-31",
-      "section": "general_awareness",
-      "topic": "SPORTS • SSC",
-      "question": "Based on today's SPORTS brief (\"An unfortunate end to Bodhana’s extraordinary run\"), which static anchor applies?",
-      "options": [
-        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
-        "Finance Commission is a statutory body constituted under Article 356.",
-        "Track host venue, governing federation, trophy format & major records.",
-        "Repo rate is fixed independently by commercial bank boards every quarter."
-      ],
-      "answer": 2,
-      "explanation": "Track host venue, governing federation, trophy format & major records.",
-      "target_sec": 45
-    },
-    {
-      "id": "gk-q-2026-12-31-8",
-      "pack_id": "gk_2026-12-31",
-      "section": "general_awareness",
-      "topic": "CULTURE_FILM • SSC",
-      "question": "Based on today's CULTURE_FILM brief (\"What to expect from Tamil cinema in 2027: Rising stars and fresh collaborations\"), which static anchor applies?",
-      "options": [
-        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
-        "Finance Commission is a statutory body constituted under Article 356.",
-        "Repo rate is fixed independently by commercial bank boards every quarter.",
-        "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags."
-      ],
-      "answer": 3,
-      "explanation": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
-      "target_sec": 45
-    },
-    {
-      "id": "gk-q-2026-12-31-9",
-      "pack_id": "gk_2026-12-31",
-      "section": "general_awareness",
-      "topic": "CULTURE_FILM • SSC",
-      "question": "Based on today's CULTURE_FILM brief (\"‘Iruvam’: Varsha Bollamma's interactive horror allows users to participate in the thr\"), which static anchor applies?",
-      "options": [
-        "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
-        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
-        "Finance Commission is a statutory body constituted under Article 356.",
-        "Repo rate is fixed independently by commercial bank boards every quarter."
-      ],
-      "answer": 0,
-      "explanation": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
       "target_sec": 45
     }
   ]
