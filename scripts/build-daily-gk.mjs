@@ -6,8 +6,7 @@ const FEEDS = [
     url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     fallbackUrls: [
       "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
-      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
-      "https://pib.gov.in/RssMain.aspx?ModId=2&Lang=1"
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     ],
     source: "PIB",
     sector: "UPSC",
@@ -18,13 +17,12 @@ const FEEDS = [
   { url: "https://rbi.org.in/pressreleases_rss.xml", source: "RBI", sector: "BANKING", defaultCategory: "BANKING", limit: 4 },
   { url: "https://feeds.feedburner.com/ndtvprofit-latest", source: "NDTV Profit", sector: "BANKING", defaultCategory: "INVESTMENTS", limit: 2 },
   { url: "https://www.thehindu.com/news/international/feeder/default.rss", source: "TH-Intl", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 2 },
-  { url: "https://www.thehindu.com/sport/feeder/default.rss", source: "TH-Sport", sector: "SSC", defaultCategory: "SPORTS", limit: 2 },
-  { url: "https://www.thehindu.com/entertainment/movies/feeder/default.rss", source: "TH-Culture", sector: "SSC", defaultCategory: "CULTURE_FILM", limit: 2 }
+  { url: "https://www.thehindu.com/sport/feeder/default.rss", source: "TH-Sport", sector: "SSC", defaultCategory: "SPORTS", limit: 2 }
 ];
 
-const DEVANAGARI_RE = /[\u0900-\u097F]/;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
 const CATEGORY_STATIC = {
   BANKING: "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
@@ -198,6 +196,50 @@ async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString()
   return [];
 }
 
+async function fetchPibFallback(limit = 5, today = new Date().toISOString().slice(0, 10)) {
+  const urls = [
+    "https://www.pib.gov.in/allRel.aspx",
+    "https://pib.gov.in/allRel.aspx"
+  ];
+  for (const url of urls) {
+    const html = await fetchWithRetry(url, "PIB-HTML", 1);
+    if (!html) continue;
+
+    const matches = [...html.matchAll(/<a[^>]*href="([^"]*PressReleasePage\.aspx\?PRID=\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)];
+    const items = [];
+    const seen = new Set();
+
+    for (const m of matches) {
+      const headline = decodeXmlEntities(m[2]);
+      if (!headline || headline.length < 18 || NOISE_RE.test(headline) || DEVANAGARI_RE.test(headline)) continue;
+      const key = headline.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+
+      const prUrl = new URL(m[1].replace(/&amp;/g, "&"), url).toString();
+      const category = classifyCategory(headline, "SCHEMES");
+      const sector = normalizeSector(category, "UPSC");
+      items.push({
+        id: `gk-pib-${items.length + 1}-${Math.abs(hashCode(prUrl)).toString(36)}`,
+        date: today,
+        pubDate: new Date().toISOString(),
+        source: "PIB",
+        sector,
+        category,
+        exams: examsFor(sector, category),
+        headline,
+        summary: "PIB press release synced from official bulletin.",
+        static_fact: pickStaticFact(category, headline),
+        source_url: prUrl
+      });
+      if (items.length >= limit) break;
+    }
+
+    if (items.length) return items;
+  }
+  return [];
+}
+
 function parseItems(xml, feed, today) {
   const matches = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)];
   const parsed = [];
@@ -279,6 +321,15 @@ async function run() {
       items = await fetchRbiPressReleases(feed.limit || 4, today);
       if (items.length) {
         console.log(`[ok] RBI (HTML fallback): ${items.length} items`);
+        rawItems.push(...items);
+        continue;
+      }
+    }
+
+    if (!items.length && feed.source === "PIB") {
+      items = await fetchPibFallback(feed.limit || 5, today);
+      if (items.length) {
+        console.log(`[ok] PIB (HTML fallback): ${items.length} items`);
         rawItems.push(...items);
         continue;
       }

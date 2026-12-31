@@ -4,7 +4,7 @@
     {
       "id": "gk-rbi-1-jbwtdt",
       "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:04:52.511Z",
+      "pubDate": "2026-12-31T23:13:25.853Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -24,7 +24,7 @@
     {
       "id": "gk-rbi-2-9x9siw",
       "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:04:52.512Z",
+      "pubDate": "2026-12-31T23:13:25.854Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -44,7 +44,7 @@
     {
       "id": "gk-rbi-3-9x9s03",
       "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:04:52.512Z",
+      "pubDate": "2026-12-31T23:13:25.855Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -64,7 +64,7 @@
     {
       "id": "gk-rbi-4-9x9s02",
       "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:04:52.512Z",
+      "pubDate": "2026-12-31T23:13:25.855Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -122,24 +122,7 @@
       "source_url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-petronet-lng-larsen-tourbo-ncc-indian-bank-spicejet-and-punjab-national-bank-12536251#publisher=newsstand"
     },
     {
-      "id": "gk-international-1-99lxik",
-      "date": "2026-12-31",
-      "pubDate": "Fri, 01 Jan 2027 02:03:45 +0530",
-      "source": "TH-Intl",
-      "sector": "UPSC",
-      "category": "INTERNATIONAL",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "World welcomes 2027 with fireworks and hopes for peace",
-      "summary": "January 1 dawned first ⁠on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand",
-      "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
-      "source_url": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece"
-    },
-    {
-      "id": "gk-international-2-r0c7y9",
+      "id": "gk-international-1-r0c7y9",
       "date": "2026-12-31",
       "pubDate": "Fri, 01 Jan 2027 00:56:29 +0530",
       "source": "TH-Intl",
@@ -154,6 +137,23 @@
       "summary": "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
       "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
       "source_url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece"
+    },
+    {
+      "id": "gk-defence-2-xi0vle",
+      "date": "2026-12-31",
+      "pubDate": "Thu, 31 Dec 2026 23:13:44 +0530",
+      "source": "TH-Intl",
+      "sector": "UPSC",
+      "category": "DEFENCE",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+      "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
+      "static_fact": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
+      "source_url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
     },
     {
       "id": "gk-sports-1-bxufow",
@@ -188,40 +188,6 @@
       "summary": "SPORTS update synced from live feed.",
       "static_fact": "Track host venue, governing federation, trophy format & major records.",
       "source_url": "https://www.thehindu.com/sport/an-unfortunate-end-to-bodhanas-extraordinary-run/article71877799.ece"
-    },
-    {
-      "id": "gk-culture_film-1-uhgsru",
-      "date": "2026-12-31",
-      "pubDate": "Wed, 30 Dec 2026 18:40:34 +0530",
-      "source": "TH-Culture",
-      "sector": "SSC",
-      "category": "CULTURE_FILM",
-      "exams": [
-        "SSC_CGL",
-        "SSC_CHSL",
-        "RRB_PO"
-      ],
-      "headline": "What to expect from Tamil cinema in 2027: Rising stars and fresh collaborations",
-      "summary": "With 2026 marking a remarkable creative high for Tamil cinema, we look at what lies ahead and whether the industry can keep the creative fires burning in 2027",
-      "static_fact": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
-      "source_url": "https://www.thehindu.com/entertainment/movies/tamil-cinema-2027-rajinikanth-dharman-ajith-kumar-dare-devil-arasan-seyon-inji-vellam-vettuvam-sandiyar-dhanush/article71861499.ece"
-    },
-    {
-      "id": "gk-culture_film-2-neadh0",
-      "date": "2026-12-31",
-      "pubDate": "Wed, 30 Dec 2026 16:47:07 +0530",
-      "source": "TH-Culture",
-      "sector": "SSC",
-      "category": "CULTURE_FILM",
-      "exams": [
-        "SSC_CGL",
-        "SSC_CHSL",
-        "RRB_PO"
-      ],
-      "headline": "‘Iruvam’: Varsha Bollamma's interactive horror allows users to participate in the thrill",
-      "summary": "Developed by Chennai-based ManMar Games, the interactive horror-thriller was released on Christmas Day, December 25, 2026",
-      "static_fact": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
-      "source_url": "https://www.thehindu.com/entertainment/movies/iruvam-varsha-bollamma-interactive-horror-manmar-games-manoj-annadurai/article71868542.ece"
     }
   ],
   "quiz": [
@@ -326,7 +292,7 @@
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
       "topic": "INTERNATIONAL • UPSC",
-      "question": "Based on today's INTERNATIONAL brief (\"World welcomes 2027 with fireworks and hopes for peace\"), which static anchor applies?",
+      "question": "Based on today's INTERNATIONAL brief (\"Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
@@ -341,16 +307,16 @@
       "id": "gk-q-2026-12-31-8",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "INTERNATIONAL • UPSC",
-      "question": "Based on today's INTERNATIONAL brief (\"Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at\"), which static anchor applies?",
+      "topic": "DEFENCE • UPSC",
+      "question": "Based on today's DEFENCE brief (\"23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Arm\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
         "Repo rate is fixed independently by commercial bank boards every quarter.",
-        "Track organization HQ, founding year, member count & India's bilateral/multilateral role."
+        "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform."
       ],
       "answer": 3,
-      "explanation": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+      "explanation": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
       "target_sec": 45
     },
     {
