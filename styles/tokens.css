@@ -1,0 +1,42 @@
+:root {
+  /* Palette */
+  --bg-canvas: #f4f7f5;
+  --bg-surface: rgba(255, 255, 255, 0.86);
+  --bg-rail: #172621;
+  --bg-rail-elevated: #21362f;
+  --text-primary: #1e2e28;
+  --text-secondary: #53685f;
+  --text-inverse: #f4f9f6;
+
+  --accent-sage: #4e8a70;
+  --accent-sage-dark: #2d5a47;
+  --accent-walnut: #5c3d2e;
+  --accent-walnut-dark: #3e271c;
+  --accent-coral: #d97b6c;
+  --accent-gold: #d6a34f;
+
+  --border-subtle: rgba(30, 46, 40, 0.12);
+
+  /* Typography */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 12px 30px -14px rgba(29, 58, 46, 0.16);
+  --shadow-rail: 8px 0 28px rgba(10, 20, 16, 0.25);
+  --shadow-book: 0 24px 55px -16px rgba(24, 15, 10, 0.48);
+
+  /* Layout & Timing */
+  --rail-width: 68px;
+  --rail-peek-width: 228px;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-med: 320ms;
+  --t-page: 560ms;
+}

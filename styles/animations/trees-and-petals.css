@@ -1,0 +1,71 @@
+@keyframes treeWindGust {
+  0%, 100% { transform: rotate(-2.2deg) skewX(-1deg); }
+  50% { transform: rotate(3.2deg) skewX(1.5deg); }
+}
+
+.anim-tree-a {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: treeWindGust 5.2s ease-in-out infinite;
+}
+
+.anim-tree-b {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: treeWindGust 6.8s ease-in-out infinite 1.2s;
+}
+
+.petals-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 3;
+}
+
+@keyframes petalWindDrift {
+  0% {
+    transform: translate3d(0, -18px, 0) rotate(0deg) scale(0.92);
+    opacity: 0;
+  }
+  15% { opacity: 0.92; }
+  55% { transform: translate3d(-78px, 125px, 0) rotate(145deg) scale(1.04); }
+  85% { opacity: 0.82; }
+  100% {
+    transform: translate3d(-155px, 252px, 0) rotate(295deg) scale(0.88);
+    opacity: 0;
+  }
+}
+
+.petal-flake {
+  position: absolute;
+  top: -14px;
+  width: 13px;
+  height: 9px;
+  border-radius: 78% 14% 78% 14%;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.7), transparent 55%),
+    linear-gradient(135deg, #fbd3dc, #e98ca4);
+  box-shadow: inset 0 -1px 2px rgba(120, 45, 68, 0.25);
+  animation: petalWindDrift linear infinite;
+}
+
+.petal-flake::after {
+  content: "";
+  position: absolute;
+  left: 1px;
+  right: 2px;
+  top: 50%;
+  height: 1px;
+  background: rgba(155, 66, 92, 0.35);
+  transform: rotate(-16deg);
+}
+
+.petal-flake.is-leaf {
+  width: 14px;
+  height: 8px;
+  border-radius: 85% 5% 85% 5%;
+  background:
+    radial-gradient(circle at 35% 35%, rgba(214, 245, 224, 0.65), transparent 60%),
+    linear-gradient(135deg, #6ba587, #3d755c);
+}

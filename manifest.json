@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "app": "Sanctum Prep",
+  "question_packs": [
+    {
+      "id": "bank-rrb-reasoning-001",
+      "category": "banking",
+      "exams": [
+        "RRB_PO",
+        "RRB_CLERK",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "section": "reasoning",
+      "title": "RRB PO Mains Reasoning — Puzzles & MIMO",
+      "path": "data/questions/banking/rrb-po-mains-reasoning-001.json",
+      "default_minutes": 45,
+      "default_count": 40
+    },
+    {
+      "id": "reg-rbi-nabard-001",
+      "category": "regulatory",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SEBI",
+        "SIDBI",
+        "EXIM",
+        "IRDAI",
+        "LIC_AAO"
+      ],
+      "section": "general_awareness",
+      "title": "Regulatory Bodies & Financial Static",
+      "path": "data/questions/regulatory/rbi-nabard-sebi-001.json",
+      "default_minutes": 25,
+      "default_count": 30
+    },
+    {
+      "id": "ssc-cgl-quant-001",
+      "category": "ssc",
+      "exams": [
+        "SSC_CGL",
+        "SSC_CHSL",
+        "SSC_CPO",
+        "SSC_AAO"
+      ],
+      "section": "quant",
+      "title": "SSC Quant PYQ & Speed Set",
+      "path": "data/questions/ssc/cgl-tier1-quant-001.json",
+      "default_minutes": 30,
+      "default_count": 30
+    },
+    {
+      "id": "upsc-csat-001",
+      "category": "upsc",
+      "exams": [
+        "UPSC_PRELIMS",
+        "UPSC_CSAT"
+      ],
+      "section": "comprehension",
+      "title": "UPSC CSAT Passage & Logic",
+      "path": "data/questions/upsc/csat-comprehension-001.json",
+      "default_minutes": 40,
+      "default_count": 25
+    }
+  ],
+  "gk_batches": [
+    {
+      "id": "gk-2026-12-31",
+      "date": "2026-12-31",
+      "path": "data/gk/2026-12-31.json"
+    },
+    {
+      "date": "2026-12-29",
+      "path": "data/gk/2026-12-29.json"
+    }
+  ],
+  "gk_latest": "data/gk/latest.json"
+}

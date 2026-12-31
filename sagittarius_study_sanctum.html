@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sagittarius Study Sanctum — Adaptive Exam Prep</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display (Warm Serif) & Inter (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FCFBF7',
+            parchment: '#F5F0E6',
+            walnut: '#5C3D2E',
+            'walnut-dark': '#3E271C',
+            sage: '#4E8A70',
+            'sage-dark': '#2D5A47',
+            coral: '#D97B6C',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* ============================================================
+       CUSTOM HARDWARE-ACCELERATED ANIMATIONS (60fps, GPU-light)
+       ============================================================ */
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #F4F7F5;
+      color: #24302C;
+      overflow-x: hidden;
+    }
+
+    /* Gentle Cloud Drift */
+    @keyframes drift {
+      0% { transform: translateX(-10%); }
+      50% { transform: translateX(10%); }
+      100% { transform: translateX(-10%); }
+    }
+    .animate-drift-slow { animation: drift 28s ease-in-out infinite; }
+    .animate-drift-mid { animation: drift 20s ease-in-out infinite reverse; }
+
+    /* Hot Air Balloon Bobbing */
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-10px) rotate(1.5deg); }
+    }
+    .animate-bob { animation: bob 6s ease-in-out infinite; }
+
+    /* Tree Swaying in Wind */
+    @keyframes sway {
+      0%, 100% { transform: rotate(-1.6deg); }
+      50% { transform: rotate(2deg); }
+    }
+    .tree-sway {
+      transform-origin: bottom center;
+      animation: sway 5.5s ease-in-out infinite;
+    }
+    .tree-sway-delay {
+      transform-origin: bottom center;
+      animation: sway 6.8s ease-in-out infinite 1.2s;
+    }
+
+    /* Falling Blossom Leaves */
+    @keyframes petalFall {
+      0% {
+        transform: translate(0, -10px) rotate(0deg);
+        opacity: 0;
+      }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.85; }
+      100% {
+        transform: translate(-120px, 260px) rotate(260deg);
+        opacity: 0;
+      }
+    }
+    .petal {
+      position: absolute;
+      width: 9px;
+      height: 6px;
+      border-radius: 60% 10% 60% 10%;
+      background: linear-gradient(135deg, #FBD3DC, #F4A7B9);
+      pointer-events: none;
+      animation: petalFall linear infinite;
+    }
+
+    /* Auth background petals */
+    @keyframes petalFallFull {
+      0% { transform: translate(0, -20px) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.8; }
+      90% { opacity: 0.7; }
+      100% { transform: translate(-180px, 105vh) rotate(360deg); opacity: 0; }
+    }
+    .petal-full {
+      position: fixed;
+      width: 10px;
+      height: 7px;
+      border-radius: 60% 10% 60% 10%;
+      background: linear-gradient(135deg, #FADADD, #F29CB0);
+      pointer-events: none;
+      animation: petalFallFull linear infinite;
+      z-index: 1;
+    }
+
+    /* Breathing Circle */
+    @keyframes breathePulse {
+      0%, 100% { transform: scale(0.88); opacity: 0.75; }
+      50% { transform: scale(1.18); opacity: 1; }
+    }
+    .breathe-active {
+      animation: breathePulse 8s ease-in-out infinite;
+    }
+
+    /* Frosted Glass Panel */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 10px 30px -12px rgba(45, 90, 71, 0.12);
+    }
+
+    /* Wooden Bookshelf Styling */
+    .wooden-shelf {
+      background: linear-gradient(180deg, #6F4B38 0%, #523526 55%, #3B2419 100%);
+      box-shadow:
+        inset 0 2px 3px rgba(255, 224, 196, 0.25),
+        0 10px 18px -6px rgba(38, 22, 14, 0.45);
+    }
+    .book-spine {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      transform-origin: bottom center;
+      box-shadow:
+        inset 3px 0 6px rgba(255, 255, 255, 0.18),
+        inset -3px 0 6px rgba(0, 0, 0, 0.25),
+        4px 0 10px rgba(0, 0, 0, 0.22);
+    }
+    .book-spine:hover {
+      transform: translateY(-14px) rotate(-2.2deg) scale(1.03);
+      box-shadow:
+        inset 3px 0 8px rgba(255, 255, 255, 0.22),
+        0 18px 24px -8px rgba(0, 0, 0, 0.45);
+      z-index: 20;
+    }
+    .book-vertical-text {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+
+    /* 3D Open Book Test View */
+    .book-perspective {
+      perspective: 1800px;
+    }
+    .book-shell {
+      background: #3E271C;
+      box-shadow: 0 25px 60px -15px rgba(20, 12, 8, 0.55);
+    }
+    .book-page-left {
+      background: linear-gradient(90deg, #FBF8F1 0%, #FCFBF7 86%, #E9E2D4 100%);
+    }
+    .book-page-right {
+      background: linear-gradient(270deg, #FBF8F1 0%, #FCFBF7 86%, #E9E2D4 100%);
+    }
+    .book-spine-shadow {
+      background: linear-gradient(90deg, rgba(60, 40, 28, 0) 0%, rgba(60, 40, 28, 0.16) 45%, rgba(40, 24, 16, 0.35) 50%, rgba(60, 40, 28, 0.16) 55%, rgba(60, 40, 28, 0) 100%);
+    }
+
+    /* Smooth 3D Page Flip */
+    @keyframes pageFlipNext {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      45% { transform: rotateY(-90deg); opacity: 0.35; }
+      55% { transform: rotateY(90deg); opacity: 0.35; }
+      100% { transform: rotateY(0deg); opacity: 1; }
+    }
+    @keyframes pageFlipPrev {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      45% { transform: rotateY(90deg); opacity: 0.35; }
+      55% { transform: rotateY(-90deg); opacity: 0.35; }
+      100% { transform: rotateY(0deg); opacity: 1; }
+    }
+    .flip-next { animation: pageFlipNext 0.55s cubic-bezier(0.37, 0, 0.63, 1); }
+    .flip-prev { animation: pageFlipPrev 0.55s cubic-bezier(0.37, 0, 0.63, 1); }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(78, 138, 112, 0.3); border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(78, 138, 112, 0.5); }
+
+    /* Toggle Switch */
+    .toggle-checkbox:checked {
+      right: 0;
+      border-color: #4E8A70;
+    }
+    .toggle-checkbox:checked + .toggle-label {
+      background-color: #4E8A70;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sage/20 selection:text-sage-dark">
+
+  <!-- Toast Notification Container (No alert() used!) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ============================================================
+       1. SIGNUP / LOGIN SCREEN (FIRST VIEW)
+       ============================================================ -->
+  <div id="auth-screen" class="fixed inset-0 z-50 flex items-center justify-center p-4 overflow-y-auto bg-gradient-to-b from-[#BCE0F4] via-[#DCEEF8] to-[#E6F1E5]">
+    <!-- Floating Clouds & Sun SVG Backdrop -->
+    <svg class="fixed inset-0 w-full h-full pointer-events-none" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#FFF5C2" stop-opacity="0.95" />
+          <stop offset="60%" stop-color="#FFE082" stop-opacity="0.4" />
+          <stop offset="100%" stop-color="#FFE082" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx="1180" cy="180" r="160" fill="url(#sunGlow)" />
+      <circle cx="1180" cy="180" r="56" fill="#FFF6CC" opacity="0.95" />
+      <!-- Drifting Clouds -->
+      <g class="animate-drift-slow" opacity="0.85">
+        <path d="M120 190c0-25 22-45 50-45 8-22 30-38 56-38 31 0 57 22 62 52 24 2 42 20 42 42 0 24-21 43-47 43H165c-25 0-45-24-45-54z" fill="#FFFFFF" />
+      </g>
+      <g class="animate-drift-mid" opacity="0.75">
+        <path d="M840 140c0-20 18-36 42-36 6-18 24-30 45-30 25 0 46 18 50 42 20 2 34 16 34 34 0 19-17 35-38 35H876c-20 0-36-20-36-45z" fill="#FFFFFF" />
+      </g>
+      <!-- Soft Hills -->
+      <path d="M0 680 Q320 560 720 650 T1440 610 L1440 900 L0 900 Z" fill="#C7DFC6" />
+      <path d="M0 740 Q420 630 880 710 T1440 680 L1440 900 L0 900 Z" fill="#A9CEA9" />
+      <path d="M0 810 Q520 720 1050 780 T1440 760 L1440 900 L0 900 Z" fill="#8CBA8D" />
+    </svg>
+
+    <!-- Auth Falling Petals -->
+    <div id="auth-petals" class="fixed inset-0 pointer-events-none overflow-hidden"></div>
+
+    <!-- Frosted Glass Auth Card -->
+    <div class="relative z-10 w-full max-w-md glass-card rounded-3xl p-6 sm:p-8 shadow-2xl border border-white/80">
+      <!-- Brand Header -->
+      <div class="text-center mb-6">
+        <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-sage to-sage-dark text-white shadow-lg mb-3">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+          </svg>
+        </div>
+        <h1 class="font-serif text-3xl font-semibold text-[#1E2E28] tracking-tight">Sagittarius Sanctum</h1>
+        <p class="text-xs sm:text-sm text-[#4F635B] mt-1">Adaptive Banking, SSC & UPSC Study Space</p>
+      </div>
+
+      <!-- Sign In / Create Account Toggle -->
+      <div class="flex bg-[#EAF1EC] rounded-2xl p-1 mb-5">
+        <button id="tab-signin" onclick="switchAuthTab('signin')" class="flex-1 py-2 text-sm font-semibold rounded-xl bg-white text-sage-dark shadow-sm transition-all">Sign In</button>
+        <button id="tab-signup" onclick="switchAuthTab('signup')" class="flex-1 py-2 text-sm font-semibold rounded-xl text-[#5D7068] hover:text-sage-dark transition-all">Create Account</button>
+      </div>
+
+      <!-- Auth Form -->
+      <form id="auth-form" onsubmit="handleAuthSubmit(event)" class="space-y-3.5">
+        <div id="name-field" class="hidden">
+          <label class="block text-xs font-semibold text-[#3C4F47] mb-1">Full Name / Callsign</label>
+          <input type="text" id="auth-name" placeholder="e.g., Bhanu Prakash (Sagittarius)" class="w-full px-4 py-2.5 rounded-xl bg-white/85 border border-[#D4E0D8] focus:outline-none focus:ring-2 focus:ring-sage/40 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-[#3C4F47] mb-1">Email Address</label>
+          <input type="email" id="auth-email" value="sagittarius@sanctum.app" required class="w-full px-4 py-2.5 rounded-xl bg-white/85 border border-[#D4E0D8] focus:outline-none focus:ring-2 focus:ring-sage/40 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-[#3C4F47] mb-1">Password</label>
+          <input type="password" id="auth-password" value="••••••••" required class="w-full px-4 py-2.5 rounded-xl bg-white/85 border border-[#D4E0D8] focus:outline-none focus:ring-2 focus:ring-sage/40 text-sm" />
+        </div>
+        <button type="submit" id="auth-submit-btn" class="w-full py-3 rounded-xl bg-gradient-to-r from-sage to-sage-dark text-white font-semibold text-sm shadow-md hover:shadow-lg hover:brightness-105 active:scale-[0.99] transition-all">
+          Enter Study Sanctum
+        </button>
+      </form>
+
+      <!-- Demo Role Switcher -->
+      <div class="mt-6 pt-5 border-t border-[#DCE6DF]">
+        <p class="text-[11px] font-semibold uppercase tracking-wider text-center text-[#657970] mb-3">Quick Demo Role Switcher</p>
+        <div class="grid grid-cols-1 gap-2">
+          <button onclick="loginAsRole('super_admin')" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-[#20332C] text-white hover:bg-[#192923] transition-all text-left group">
+            <div>
+              <div class="text-xs font-semibold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-amber-300"></span>
+                Super Admin (Sagittarius)
+              </div>
+              <div class="text-[11px] text-emerald-100/75">Full power • Feature toggles • Team & JSON</div>
+            </div>
+            <span class="text-xs opacity-70 group-hover:translate-x-0.5 transition-transform">→</span>
+          </button>
+
+          <button onclick="loginAsRole('team')" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-[#E8F1EC] text-[#1E332B] hover:bg-[#DCE9E2] transition-all text-left group">
+            <div>
+              <div class="text-xs font-semibold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+                Team Member (Editor)
+              </div>
+              <div class="text-[11px] text-[#4E645B]">Can upload JSON & edit GK • No admin toggles</div>
+            </div>
+            <span class="text-xs opacity-70 group-hover:translate-x-0.5 transition-transform">→</span>
+          </button>
+
+          <button onclick="loginAsRole('student')" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white border border-[#DCE6DF] text-[#283B33] hover:bg-[#F7FAF8] transition-all text-left group">
+            <div>
+              <div class="text-xs font-semibold flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+                Public Student (User)
+              </div>
+              <div class="text-[11px] text-[#64786F]">Clean study view • Zero admin controls</div>
+            </div>
+            <span class="text-xs opacity-70 group-hover:translate-x-0.5 transition-transform">→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       2. MAIN APPLICATION SHELL (SIDEBAR + WORKSPACE)
+       ============================================================ -->
+  <div id="app-shell" class="hidden min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Mobile Top Header -->
+    <header class="lg:hidden sticky top-0 z-30 flex items-center justify-between px-4 py-3 bg-[#1D2D27]/95 backdrop-blur-md text-white shadow-md">
+      <div class="flex items-center gap-2.5">
+        <button onclick="toggleMobileSidebar()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20" aria-label="Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <span class="font-serif text-lg font-semibold">Sagittarius Sanctum</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <span id="mobile-role-badge" class="text-[10px] font-semibold px-2.5 py-1 rounded-full bg-amber-400/20 text-amber-200 border border-amber-300/30">Admin</span>
+      </div>
+    </header>
+
+    <!-- Mobile Backdrop -->
+    <div id="sidebar-backdrop" onclick="toggleMobileSidebar()" class="fixed inset-0 bg-black/40 z-30 hidden lg:hidden"></div>
+
+    <!-- Collapsible Animated Sidebar -->
+    <aside id="sidebar" class="fixed lg:sticky top-0 left-0 z-40 h-screen w-64 bg-gradient-to-b from-[#172621] via-[#1E312A] to-[#16241F] text-emerald-50 flex flex-col justify-between p-4 transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-out shadow-2xl">
+      <div>
+        <!-- Sidebar Brand -->
+        <div class="flex items-center gap-3 px-2 py-2 mb-6">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400/90 to-sage-dark flex items-center justify-center shadow-lg shrink-0">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <h2 class="font-serif text-lg font-semibold leading-tight truncate text-white">Sagittarius</h2>
+            <p class="text-[11px] text-emerald-200/70 truncate">Study Sanctum</p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav id="sidebar-nav" class="relative space-y-1.5">
+          <!-- Sliding Active Pill Indicator -->
+          <div id="nav-active-pill" class="absolute left-0 right-0 h-11 rounded-xl bg-emerald-400/15 border border-emerald-300/25 transition-all duration-300 ease-out pointer-events-none" style="top: 0px;"></div>
+
+          <button data-tab="home" onclick="switchTab('home')" class="nav-btn relative z-10 w-full h-11 flex items-center gap-3 px-3.5 rounded-xl text-sm font-medium text-white transition-colors">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75"/></svg>
+            <span>Home Sanctum</span>
+          </button>
+
+          <button data-tab="bookshelf" data-feature="bookshelf" onclick="switchTab('bookshelf')" class="nav-btn relative z-10 w-full h-11 flex items-center gap-3 px-3.5 rounded-xl text-sm font-medium text-emerald-100/75 hover:text-white transition-colors">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292"/></svg>
+            <span>Bookshelf</span>
+          </button>
+
+          <button data-tab="gk" data-feature="daily_gk" onclick="switchTab('gk')" class="nav-btn relative z-10 w-full h-11 flex items-center gap-3 px-3.5 rounded-xl text-sm font-medium text-emerald-100/75 hover:text-white transition-colors">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3"/></svg>
+            <span>Daily GK</span>
+          </button>
+
+          <button data-tab="forest" data-feature="forest_widget" onclick="switchTab('forest')" class="nav-btn relative z-10 w-full h-11 flex items-center gap-3 px-3.5 rounded-xl text-sm font-medium text-emerald-100/75 hover:text-white transition-colors">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-12c-2.5 0-4.5 1.8-4.5 4.2 0 1.4.8 2.8 2 3.5m2.5-7.7c2.5 0 4.5 1.8 4.5 4.2 0 1.4-.8 2.8-2 3.5"/></svg>
+            <span>Forest & Streaks</span>
+          </button>
+
+          <button data-tab="breathe" data-feature="breathe_timer" onclick="switchTab('breathe')" class="nav-btn relative z-10 w-full h-11 flex items-center gap-3 px-3.5 rounded-xl text-sm font-medium text-emerald-100/75 hover:text-white transition-colors">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z"/></svg>
+            <span>Breathe</span>
+          </button>
+
+          <!-- STRICTLY HIDDEN FOR PUBLIC STUDENTS -->
+          <button id="nav-admin-btn" data-tab="admin" onclick="switchTab('admin')" class="nav-btn hidden relative z-10 w-full h-11 flex items-center gap-3 px-3.5 rounded-xl text-sm font-medium text-amber-200 hover:text-amber-100 transition-colors mt-3">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <span>Admin Control</span>
+          </button>
+        </nav>
+      </div>
+
+      <!-- Current User Profile Card & Switcher -->
+      <div class="pt-4 border-t border-white/10">
+        <div class="flex items-center gap-3 p-2.5 rounded-2xl bg-white/5 mb-2.5">
+          <div id="user-avatar" class="w-9 h-9 rounded-xl bg-amber-300/20 text-amber-200 font-serif font-bold flex items-center justify-center shrink-0">S</div>
+          <div class="min-w-0 flex-1">
+            <div id="user-display-name" class="text-xs font-semibold text-white truncate">Sagittarius</div>
+            <div id="user-display-role" class="text-[10px] text-amber-200/90 truncate">Super Admin</div>
+          </div>
+        </div>
+        <button onclick="logout()" class="w-full py-2 rounded-xl text-xs font-medium text-emerald-100/75 hover:text-white hover:bg-white/10 transition-colors flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v13.5A2.25 2.25 0 007.5 21h6a2.25 2.25 0 002.25-2.25V15M12 9l-3 3m0 0l3 3m-3-3h12.75"/></svg>
+          Switch Role / Sign Out
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT WORKSPACE -->
+    <main class="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto w-full">
+
+      <!-- ============================================================
+           VIEW: HOME SANCTUM (DASHBOARD)
+           ============================================================ -->
+      <section id="view-home" class="space-y-6">
+
+        <!-- Dynamic Living Nature Hero Banner -->
+        <div id="widget-nature-banner" class="relative overflow-hidden rounded-3xl shadow-lg bg-gradient-to-b from-[#A9D5F2] via-[#D8EDF8] to-[#DCEBD5] min-h-[210px] sm:min-h-[240px] flex flex-col justify-between p-6 sm:p-8">
+          <!-- Animated SVG Landscape -->
+          <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1200 280" preserveAspectRatio="xMidYMax slice">
+            <defs>
+              <radialGradient id="bannerSun" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#FFF7D1" stop-opacity="1" />
+                <stop offset="55%" stop-color="#FFE082" stop-opacity="0.35" />
+                <stop offset="100%" stop-color="#FFE082" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="1010" cy="82" r="95" fill="url(#bannerSun)" />
+            <circle cx="1010" cy="82" r="32" fill="#FFF6C4" />
+
+            <!-- Clouds -->
+            <g class="animate-drift-slow" opacity="0.88">
+              <path d="M220 75c0-14 13-25 29-25 5-12 17-21 32-21 18 0 33 13 36 30 14 1 25 11 25 24 0 13-12 24-27 24H246c-14 0-26-14-26-32z" fill="#FFFFFF" />
+            </g>
+            <g class="animate-drift-mid" opacity="0.72">
+              <path d="M680 58c0-11 10-20 23-20 4-10 14-17 26-17 15 0 27 10 29 24 11 1 20 9 20 19 0 11-10 20-22 20H701c-12 0-21-12-21-26z" fill="#FFFFFF" />
+            </g>
+
+            <!-- Hot Air Balloon -->
+            <g class="animate-bob" transform="translate(830, 58)">
+              <path d="M0 0c-18 0-30 14-30 30 0 14 12 28 20 38h20c8-10 20-24 20-38C30 14 18 0 0 0z" fill="#E8846B"/>
+              <path d="M0 0c-8 0-12 14-12 30 0 14 5 28 8 38h8c3-10 8-24 8-38C12 14 8 0 0 0z" fill="#FCFBF7"/>
+              <line x1="-8" y1="68" x2="-6" y2="78" stroke="#6E4E3B" stroke-width="1.5"/>
+              <line x1="8" y1="68" x2="6" y2="78" stroke="#6E4E3B" stroke-width="1.5"/>
+              <rect x="-8" y="78" width="16" height="10" rx="2" fill="#8B5E3C"/>
+            </g>
+
+            <!-- Soft Distant Hills -->
+            <path d="M0 210 Q280 145 600 190 T1200 165 L1200 280 L0 280 Z" fill="#BBD9BA" />
+            <path d="M0 232 Q360 175 760 215 T1200 200 L1200 280 L0 280 Z" fill="#9BC69C" />
+            <path d="M0 250 Q420 215 900 242 T1200 232 L1200 280 L0 280 Z" fill="#7FB183" />
+
+            <!-- Swaying Pine & Blossom Trees -->
+            <g class="tree-sway" transform="translate(80, 248)">
+              <rect x="-3" y="-26" width="6" height="28" fill="#6F4B38" />
+              <polygon points="0,-78 -20,-34 20,-34" fill="#4E8A70" />
+              <polygon points="0,-58 -24,-20 24,-20" fill="#3B6E59" />
+            </g>
+            <g class="tree-sway-delay" transform="translate(150, 250)">
+              <rect x="-3.5" y="-28" width="7" height="30" fill="#6F4B38" />
+              <circle cx="0" cy="-42" r="19" fill="#F6B8C6" />
+              <circle cx="-13" cy="-34" r="13" fill="#FAD3DC" />
+              <circle cx="14" cy="-35" r="14" fill="#EE9FB2" />
+            </g>
+            <g class="tree-sway" transform="translate(1070, 246)">
+              <rect x="-3" y="-24" width="6" height="26" fill="#6F4B38" />
+              <polygon points="0,-68 -18,-28 18,-28" fill="#4B836B" />
+            </g>
+            <g class="tree-sway-delay" transform="translate(1130, 248)">
+              <rect x="-3.5" y="-30" width="7" height="32" fill="#6F4B38" />
+              <circle cx="0" cy="-46" r="20" fill="#F5B2C1" />
+              <circle cx="13" cy="-38" r="14" fill="#FBD8E0" />
+              <circle cx="-14" cy="-36" r="12" fill="#EA96AA" />
+            </g>
+          </svg>
+
+          <!-- Falling Petals Layer -->
+          <div id="banner-petals" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+
+          <!-- Hero Top Content -->
+          <div class="relative z-10 flex flex-wrap items-start justify-between gap-4">
+            <div>
+              <h1 id="hero-greeting" class="font-serif text-3xl sm:text-4xl font-semibold text-[#1B2C26] drop-shadow-sm">Good afternoon, Sagittarius</h1>
+              <p id="hero-date" class="text-sm text-[#395047] font-medium mt-1">Monday, 28 December 2026</p>
+              <div class="inline-flex items-center gap-2 mt-3 px-3.5 py-1.5 rounded-full bg-white/75 backdrop-blur-md text-xs font-semibold text-sage-dark border border-white/80 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Target: IBPS PO / RRB / NABARD / SSC
+              </div>
+            </div>
+
+            <!-- Streak & XP Pill -->
+            <div class="flex items-center gap-2.5 bg-white/80 backdrop-blur-md rounded-2xl px-4 py-2.5 shadow-sm border border-white/90">
+              <div class="text-center pr-3 border-r border-[#DAE5DE]">
+                <div class="text-[10px] uppercase tracking-wider font-semibold text-[#5E736A]">Streak</div>
+                <div class="text-base font-bold text-[#20332C] flex items-center gap-1 justify-center">
+                  <span>🔥</span> <span id="stat-streak">14</span>d
+                </div>
+              </div>
+              <div class="text-center pl-1">
+                <div class="text-[10px] uppercase tracking-wider font-semibold text-[#5E736A]">Forest XP</div>
+                <div class="text-base font-bold text-sage-dark flex items-center gap-1 justify-center">
+                  <span>🌸</span> <span id="stat-xp">420</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Quick Action Bar -->
+          <div class="relative z-10 flex flex-wrap items-center gap-2.5 mt-6">
+            <button onclick="openBookTest('reasoning')" class="px-4 py-2 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-semibold shadow-md hover:bg-[#234838] transition-all flex items-center gap-2">
+              <span>Open Weak-Topic Test</span>
+              <span>→</span>
+            </button>
+            <button onclick="switchTab('gk')" class="px-4 py-2 rounded-xl bg-white/85 backdrop-blur-md text-[#24362F] text-xs sm:text-sm font-semibold shadow-sm hover:bg-white transition-all">
+              Today's GK & Static
+            </button>
+          </div>
+        </div>
+
+        <!-- Wooden Bookshelf Rack (Subjects) -->
+        <div id="widget-bookshelf" class="glass-card rounded-3xl p-5 sm:p-6">
+          <div class="flex flex-wrap items-end justify-between gap-3 mb-4">
+            <div>
+              <h2 class="font-serif text-xl sm:text-2xl font-semibold text-[#1E2E28]">Study Library Bookshelf</h2>
+              <p class="text-xs text-[#5B7067]">Click any subject spine to pull out the book & begin your 3D page-turning test.</p>
+            </div>
+            <span class="text-[11px] font-semibold px-3 py-1 rounded-full bg-amber-100/80 text-walnut border border-amber-200/70">Adaptive Weightage Active</span>
+          </div>
+
+          <!-- Bookshelf Container -->
+          <div class="relative rounded-2xl bg-gradient-to-b from-[#EDE4D8] via-[#E5DACB] to-[#D9CCB9] p-4 sm:p-6 pt-8 overflow-x-auto">
+            <div id="bookshelf-rack" class="flex items-end justify-start sm:justify-center gap-3 sm:gap-5 min-w-[540px] px-2 pb-1">
+              <!-- Populated by JS -->
+            </div>
+            <!-- Realistic Wooden Shelf Plank -->
+            <div class="wooden-shelf h-5 sm:h-6 w-full rounded-md mt-0 relative z-10"></div>
+          </div>
+        </div>
+
+        <!-- Cozy Productivity Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+
+          <!-- Weak-Topic Adaptive Tracker -->
+          <div id="widget-weak-topics" class="glass-card rounded-3xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="font-serif text-lg font-semibold text-[#1E2E28]">Adaptive Weak Topics</h3>
+                <span class="text-[11px] font-semibold text-coral bg-coral/10 px-2.5 py-0.5 rounded-full">Live Score</span>
+              </div>
+              <p class="text-xs text-[#5C7068] mb-4">Wrong answers raise priority (+10). Correct answers lower it (-5).</p>
+              <div id="weak-topics-list" class="space-y-3">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            <button onclick="openBookTest('reasoning')" class="mt-5 w-full py-2.5 rounded-xl bg-[#EEF4F0] hover:bg-[#E1ECE5] text-sage-dark text-xs font-semibold transition-colors">
+              Practice Priority Topics →
+            </button>
+          </div>
+
+          <!-- Forest Growth Card -->
+          <div id="widget-forest" class="glass-card rounded-3xl p-5 flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-serif text-lg font-semibold text-[#1E2E28]">Forest Growth</h3>
+              <span id="forest-level-badge" class="text-xs font-semibold text-sage-dark bg-sage/10 px-2.5 py-0.5 rounded-full">Level 5</span>
+            </div>
+            <!-- Illustrated Swaying Blossom Tree -->
+            <div class="flex items-center justify-center py-2">
+              <svg viewBox="0 0 220 175" class="w-48 h-40">
+                <ellipse cx="110" cy="158" rx="76" ry="12" fill="#DCEBD8" />
+                <g class="tree-sway" transform="translate(110, 155)">
+                  <path d="M-8 0 Q-5 -42 -2 -74 L2 -74 Q6 -42 10 0 Z" fill="#6D4C3D" />
+                  <path d="M-2 -44 L-28 -68" stroke="#6D4C3D" stroke-width="5" stroke-linecap="round" />
+                  <path d="M2 -48 L28 -72" stroke="#6D4C3D" stroke-width="5" stroke-linecap="round" />
+                  <circle cx="0" cy="-98" r="34" fill="#F6B8C6" />
+                  <circle cx="-30" cy="-80" r="24" fill="#FAD3DC" />
+                  <circle cx="30" cy="-82" r="25" fill="#EE9FB2" />
+                  <circle cx="-12" cy="-118" r="22" fill="#FBD9E1" />
+                  <circle cx="16" cy="-112" r="20" fill="#F2A9BA" />
+                  <circle cx="0" cy="-88" r="16" fill="#B6DCBB" opacity="0.55" />
+                </g>
+              </svg>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold text-[#4B6057] mb-1.5">
+                <span id="forest-xp-label">420 / 500 XP</span>
+                <span class="text-sage-dark">+15 XP / Answer</span>
+              </div>
+              <div class="w-full h-2.5 bg-[#E6EFE9] rounded-full overflow-hidden">
+                <div id="forest-xp-bar" class="h-full bg-gradient-to-r from-sage to-emerald-400 rounded-full transition-all duration-500" style="width: 84%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Breathe & Consistency Column -->
+          <div class="flex flex-col gap-5">
+            <!-- Breathe Mini Card -->
+            <div id="widget-breathe" class="glass-card rounded-3xl p-5 flex items-center justify-between gap-4">
+              <div>
+                <h3 class="font-serif text-lg font-semibold text-[#1E2E28]">Calm Focus</h3>
+                <p class="text-xs text-[#5B7067] mt-0.5">Reset between sections</p>
+                <button onclick="switchTab('breathe')" class="mt-3 px-4 py-1.5 rounded-xl bg-[#EAF2F8] text-[#2C5B7A] hover:bg-[#DDEAF5] text-xs font-semibold transition-colors">
+                  Begin 1 min
+                </button>
+              </div>
+              <div class="w-20 h-20 rounded-full bg-gradient-to-br from-sky-100 to-emerald-100 border border-white flex items-center justify-center shadow-inner shrink-0">
+                <div class="w-12 h-12 rounded-full bg-sky-200/70 breathe-active flex items-center justify-center text-[10px] font-semibold text-[#2C5B7A]">Breathe</div>
+              </div>
+            </div>
+
+            <!-- Consistency Heatmap Card -->
+            <div id="widget-heatmap" class="glass-card rounded-3xl p-5 flex-1">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="font-serif text-lg font-semibold text-[#1E2E28]">Consistency</h3>
+                <span class="text-[11px] font-semibold text-[#647970]">Last 12 weeks</span>
+              </div>
+              <div id="heatmap-grid" class="grid grid-cols-12 gap-1.5">
+                <!-- Populated by JS -->
+              </div>
+              <div class="flex items-center justify-end gap-1.5 mt-3 text-[10px] text-[#6B8077]">
+                <span>Less</span>
+                <span class="w-2.5 h-2.5 rounded-sm bg-[#EDF2EE]"></span>
+                <span class="w-2.5 h-2.5 rounded-sm bg-[#F8D5DC]"></span>
+                <span class="w-2.5 h-2.5 rounded-sm bg-[#B7DEC5]"></span>
+                <span class="w-2.5 h-2.5 rounded-sm bg-[#4E8A70]"></span>
+                <span>More</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           VIEW: BOOKSHELF FULL TAB
+           ============================================================ -->
+      <section id="view-bookshelf" class="hidden space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8">
+          <h1 class="font-serif text-3xl font-semibold text-[#1E2E28]">Your Exam Bookshelf</h1>
+          <p class="text-sm text-[#586D64] mt-1">Select any subject volume to launch the interactive open-book practice session.</p>
+          <div id="bookshelf-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           VIEW: DAILY GK & CONTEXTUAL STATIC
+           ============================================================ -->
+      <section id="view-gk" class="hidden space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+            <div>
+              <h1 class="font-serif text-3xl font-semibold text-[#1E2E28]">Daily GK & Contextual Static</h1>
+              <p class="text-sm text-[#586D64] mt-1">Current affairs paired *only* with the static facts linked to each news item—zero overload.</p>
+            </div>
+            <!-- Sliding Filter Pills -->
+            <div class="flex flex-wrap gap-1.5 bg-[#EAF1EC] p-1.5 rounded-2xl">
+              <button onclick="filterGK('All')" data-gk-filter="All" class="gk-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-sage-dark shadow-sm transition-all">All</button>
+              <button onclick="filterGK('Banking')" data-gk-filter="Banking" class="gk-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold text-[#566C63] hover:text-sage-dark transition-all">Banking</button>
+              <button onclick="filterGK('SSC')" data-gk-filter="SSC" class="gk-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold text-[#566C63] hover:text-sage-dark transition-all">SSC</button>
+              <button onclick="filterGK('UPSC')" data-gk-filter="UPSC" class="gk-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold text-[#566C63] hover:text-sage-dark transition-all">UPSC</button>
+            </div>
+          </div>
+
+          <div id="gk-cards-container" class="space-y-4">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           VIEW: FOREST & STREAKS
+           ============================================================ -->
+      <section id="view-forest" class="hidden space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 text-center">
+          <h1 class="font-serif text-3xl font-semibold text-[#1E2E28]">Sanctum Forest & Streaks</h1>
+          <p class="text-sm text-[#5B7067] mt-1">Every question you answer helps your blossom tree grow stronger.</p>
+          <div class="flex justify-center my-6">
+            <svg viewBox="0 0 280 220" class="w-64 h-52">
+              <ellipse cx="140" cy="198" rx="100" ry="15" fill="#DCEBD8" />
+              <g class="tree-sway" transform="translate(140, 194)">
+                <path d="M-11 0 Q-7 -55 -3 -95 L3 -95 Q7 -55 12 0 Z" fill="#6D4C3D" />
+                <path d="M-3 -55 L-38 -88" stroke="#6D4C3D" stroke-width="7" stroke-linecap="round" />
+                <path d="M3 -62 L38 -92" stroke="#6D4C3D" stroke-width="7" stroke-linecap="round" />
+                <circle cx="0" cy="-126" r="46" fill="#F6B8C6" />
+                <circle cx="-38" cy="-102" r="32" fill="#FAD3DC" />
+                <circle cx="38" cy="-105" r="33" fill="#EE9FB2" />
+                <circle cx="-16" cy="-152" r="28" fill="#FBD9E1" />
+                <circle cx="22" cy="-142" r="26" fill="#F2A9BA" />
+              </g>
+            </svg>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto">
+            <div class="rounded-2xl bg-[#F2F7F3] p-4">
+              <div class="text-xs font-semibold text-[#5E736A]">Active Streak</div>
+              <div class="text-2xl font-bold text-[#1E2E28] mt-1">🔥 <span id="forest-streak-val">14</span> Days</div>
+            </div>
+            <div class="rounded-2xl bg-[#F2F7F3] p-4">
+              <div class="text-xs font-semibold text-[#5E736A]">Total XP</div>
+              <div class="text-2xl font-bold text-sage-dark mt-1">🌸 <span id="forest-xp-val">420</span> XP</div>
+            </div>
+            <div class="rounded-2xl bg-[#F2F7F3] p-4">
+              <div class="text-xs font-semibold text-[#5E736A]">Questions Solved</div>
+              <div class="text-2xl font-bold text-[#1E2E28] mt-1">📘 <span id="forest-solved-val">0</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           VIEW: BREATHE FOCUS TIMER
+           ============================================================ -->
+      <section id="view-breathe" class="hidden space-y-6">
+        <div class="glass-card rounded-3xl p-8 sm:p-12 text-center max-w-2xl mx-auto">
+          <h1 class="font-serif text-3xl font-semibold text-[#1E2E28]">One-Minute Breath Reset</h1>
+          <p class="text-sm text-[#5B7067] mt-1">Clear your mind before tackling Puzzles or Data Sufficiency.</p>
+          <div class="my-10 flex items-center justify-center">
+            <div id="breathe-orb" class="w-44 h-44 rounded-full bg-gradient-to-br from-[#DCEEF8] via-[#E1F3EC] to-[#FADCE3] border-4 border-white shadow-xl flex flex-col items-center justify-center transition-all duration-700">
+              <span id="breathe-instruction" class="font-serif text-xl font-semibold text-[#23433B]">Ready</span>
+              <span id="breathe-countdown" class="text-3xl font-bold text-sage-dark mt-1">01:00</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-center gap-3">
+            <button id="breathe-start-btn" onclick="toggleBreatheTimer()" class="px-6 py-3 rounded-2xl bg-sage-dark text-white font-semibold text-sm shadow-md hover:bg-[#234838] transition-all">Begin 1 min</button>
+            <button onclick="resetBreatheTimer()" class="px-5 py-3 rounded-2xl bg-[#EDF3EF] text-[#3B5148] font-semibold text-sm hover:bg-[#E1ECE5] transition-all">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           VIEW: SUPER ADMIN CONTROL PANEL (RBAC PROTECTED)
+           ============================================================ -->
+      <section id="view-admin" class="hidden space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 border-2 border-amber-200/70">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-semibold mb-2">
+                <span>👑</span> RBAC Control Center
+              </div>
+              <h1 class="font-serif text-3xl font-semibold text-[#1E2E28]">Admin & Team Workspace</h1>
+              <p class="text-sm text-[#5A6E66] mt-1">Toggle live features, manage team permissions, and bulk-upload JSON questions directly to the bookshelf.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Feature Flag Toggles (Super Admin Only) -->
+            <div id="admin-feature-flags-card" class="rounded-2xl bg-white/90 border border-[#E2EAE4] p-5">
+              <h2 class="font-serif text-xl font-semibold text-[#1E2E28] mb-1">Live Feature Toggles</h2>
+              <p class="text-xs text-[#64786F] mb-4">Turn modules ON/OFF instantaneously across the entire app.</p>
+              <div id="feature-toggles-list" class="space-y-3">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <!-- Team & Permission Manager (Super Admin Only) -->
+            <div id="admin-team-card" class="rounded-2xl bg-white/90 border border-[#E2EAE4] p-5">
+              <h2 class="font-serif text-xl font-semibold text-[#1E2E28] mb-1">Team & Permissions</h2>
+              <p class="text-xs text-[#64786F] mb-4">Grant specific team members editor power while keeping admin control locked to you.</p>
+
+              <form onsubmit="inviteTeamMember(event)" class="flex gap-2 mb-4">
+                <input type="email" id="invite-email" required placeholder="teammate@sanctum.app" class="flex-1 px-3.5 py-2 rounded-xl border border-[#D7E2DA] text-xs focus:outline-none focus:ring-2 focus:ring-sage/30" />
+                <button type="submit" class="px-4 py-2 rounded-xl bg-sage-dark text-white text-xs font-semibold hover:bg-[#234838]">Invite</button>
+              </form>
+
+              <div id="team-members-list" class="space-y-3 max-h-64 overflow-y-auto pr-1">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Bulk JSON Question Uploader (Super Admin & Team Editor) -->
+          <div class="mt-6 rounded-2xl bg-white/90 border border-[#E2EAE4] p-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <div>
+                <h2 class="font-serif text-xl font-semibold text-[#1E2E28]">Bulk JSON Question Uploader</h2>
+                <p class="text-xs text-[#64786F]">Paste AI-converted JSON questions from PDFs, books, or YouTube channels.</p>
+              </div>
+              <button onclick="loadSampleJSON()" class="px-3.5 py-1.5 rounded-xl bg-[#EDF4EF] text-sage-dark text-xs font-semibold hover:bg-[#DFECE4] transition-colors">
+                Load Sample JSON
+              </button>
+            </div>
+            <textarea id="json-upload-textarea" rows="7" placeholder='[{"subject":"reasoning","topic":"Machine Input Output","question":"...","options":["A","B","C","D"],"correct_index":0,"explanation":"..."}]' class="w-full p-3.5 rounded-xl bg-[#F8FAF8] border border-[#D6E1D9] font-mono text-xs text-[#23342D] focus:outline-none focus:ring-2 focus:ring-sage/40"></textarea>
+            <div class="flex justify-end mt-3">
+              <button onclick="uploadJSONQuestions()" class="px-5 py-2.5 rounded-xl bg-walnut text-white text-xs sm:text-sm font-semibold shadow hover:bg-walnut-dark transition-all">
+                Upload to Shelf
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ============================================================
+       3. INTERACTIVE 3D OPEN-BOOK PAGE-TURN TEST MODAL
+       ============================================================ -->
+  <div id="book-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-[#1C1410]/70 backdrop-blur-sm">
+    <div class="w-full max-w-5xl book-perspective">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between text-cream mb-3 px-1">
+        <button onclick="closeBookTest()" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs sm:text-sm font-medium transition-colors">
+          <span>←</span> Back to Bookshelf
+        </button>
+        <div class="flex items-center gap-3 text-xs sm:text-sm">
+          <span class="px-3 py-1 rounded-full bg-white/15 font-mono" id="book-timer">00:45</span>
+          <span class="px-3 py-1 rounded-full bg-emerald-500/30 text-emerald-100 font-semibold" id="book-progress">Q 1 / 4</span>
+        </div>
+      </div>
+
+      <!-- Hardcover Open Book -->
+      <div id="book-pages-wrapper" class="book-shell rounded-2xl p-2 sm:p-3.5">
+        <div class="relative grid grid-cols-1 md:grid-cols-2 rounded-xl overflow-hidden min-h-[420px] sm:min-h-[460px]">
+          <!-- Central Spine Shadow -->
+          <div class="hidden md:block absolute top-0 bottom-0 left-1/2 -translate-x-1/2 w-12 book-spine-shadow pointer-events-none z-20"></div>
+
+          <!-- LEFT PAGE: Question Content -->
+          <div id="book-left-page" class="book-page-left p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span id="book-subject-title" class="font-serif text-sm font-semibold text-walnut uppercase tracking-wide">Reasoning Ability</span>
+                <span id="book-topic-badge" class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-coral/15 text-coral">Machine Input Output</span>
+              </div>
+              <div class="h-px bg-[#DFD6C5] mb-5"></div>
+              <h2 id="book-question-text" class="font-serif text-lg sm:text-xl leading-relaxed text-[#2A221C]">
+                Loading question...
+              </h2>
+            </div>
+
+            <div class="pt-6 flex items-center justify-between text-[11px] text-[#8C7B6B] font-serif italic">
+              <span>Sagittarius Sanctum Edition</span>
+              <span id="book-page-num-left">Page 1</span>
+            </div>
+          </div>
+
+          <!-- RIGHT PAGE: Options & Controls -->
+          <div id="book-right-page" class="book-page-right p-6 sm:p-8 flex flex-col justify-between border-t md:border-t-0 md:border-l border-[#DFD6C5]">
+            <div id="book-options-area">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#7A6B5D]">Select your answer</span>
+                <button onclick="toggleBookmarkCurrent()" id="book-bookmark-btn" class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-[#F0E9DC] text-[#5C4B3B] hover:bg-[#E7DEC8] transition-colors">
+                  🔖 Bookmark
+                </button>
+              </div>
+              <div id="book-options-list" class="space-y-2.5">
+                <!-- Options rendered here -->
+              </div>
+              <div id="book-feedback-box" class="hidden mt-4 p-3.5 rounded-xl text-xs leading-relaxed"></div>
+            </div>
+
+            <!-- Page Turn Navigation -->
+            <div class="pt-6 mt-4 border-t border-[#E6DEC9] flex items-center justify-between gap-2">
+              <button id="book-prev-btn" onclick="turnBookPage(-1)" class="px-4 py-2 rounded-xl bg-[#EFE9DC] hover:bg-[#E4DAC8] text-[#4A3B2E] text-xs font-semibold transition-colors disabled:opacity-40">
+                ← Prev Page
+              </button>
+              <button id="book-next-btn" onclick="turnBookPage(1)" class="px-4 py-2 rounded-xl bg-sage-dark hover:bg-[#234838] text-white text-xs font-semibold shadow-sm transition-colors">
+                Next Page →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       4. APPLICATION LOGIC & STATE (Vanilla JS + localStorage)
+       ============================================================ -->
+  <script>
+    // ---------- DEFAULT DATA ----------
+    const SUBJECTS = [
+      { id: 'reasoning', name: 'Reasoning Ability', short: 'Reasoning', color: 'from-[#2F3A6B] to-[#1F2749]', spineAccent: 'bg-indigo-300/40', target: 'IBPS PO / RRB / SSC', count: 4 },
+      { id: 'quant', name: 'Quantitative Aptitude', short: 'Quant', color: 'from-[#B85C38] to-[#873E23]', spineAccent: 'bg-amber-200/40', target: 'Speed Maths & DI', count: 3 },
+      { id: 'english', name: 'English Language', short: 'English', color: 'from-[#3D725B] to-[#274B3C]', spineAccent: 'bg-emerald-200/40', target: 'RC & Cloze Test', count: 2 },
+      { id: 'banking_gk', name: 'Banking & Static GK', short: 'Banking GK', color: 'from-[#6C3450] to-[#4A2036]', spineAccent: 'bg-pink-200/40', target: 'RBI / NABARD / SEBI', count: 2 },
+      { id: 'current_affairs', name: 'Current Affairs', short: 'Current Affairs', color: 'from-[#2A6E78] to-[#1C4B52]', spineAccent: 'bg-cyan-200/40', target: 'Daily News + Static', count: 2 },
+      { id: 'computer', name: 'Computer Knowledge', short: 'Computer', color: 'from-[#425A73] to-[#2C3E50]', spineAccent: 'bg-sky-200/40', target: 'RRB PO / Clerk Mains', count: 2 },
+    ];
+
+    const DEFAULT_QUESTIONS = [
+      {
+        subject: 'reasoning',
+        topic: 'Machine Input Output',
+        question: 'In a number arrangement machine, Input: 24 sky 12 blue 36 cloud. Step I: 36 24 sky 12 blue cloud. What will be the rule applied in Step I?',
+        options: ['Smallest word moves left', 'Largest number moves to extreme left', 'Alphabetical sorting from right', 'Odd numbers move first'],
+        correct_index: 1,
+        explanation: 'In Step I, 36 (the largest number) shifts to the extreme left while keeping the rest of the sequence intact.'
+      },
+      {
+        subject: 'reasoning',
+        topic: 'Seating Arrangement',
+        question: 'Six friends A, B, C, D, E, F sit in a circle facing center. B is between D and C. A is between E and C. F is to the right of D. Who sits between A and F?',
+        options: ['E', 'C', 'D', 'B'],
+        correct_index: 0,
+        explanation: 'Tracing clockwise from D: D → F → E → A → C → B. So E sits right between A and F.'
+      },
+      {
+        subject: 'reasoning',
+        topic: 'Data Sufficiency',
+        question: 'How is "blue" coded in a code language? Statement I: "sky is blue" is coded as "de re mi". Statement II: "blue sea" is coded as "mi fa".',
+        options: ['Statement I alone is sufficient', 'Statement II alone is sufficient', 'Both I and II together are required', 'Neither is sufficient'],
+        correct_index: 2,
+        explanation: 'Comparing both statements isolates the common word "blue" with the common code "mi".'
+      },
+      {
+        subject: 'reasoning',
+        topic: 'Syllogism',
+        question: 'Statements: All books are pages. Some pages are notes. Conclusion I: Some books are notes. Conclusion II: Some pages are books.',
+        options: ['Only I follows', 'Only II follows', 'Both follow', 'Neither follows'],
+        correct_index: 1,
+        explanation: 'Since all books are inside pages, "Some pages are books" definitely follows.'
+      },
+      {
+        subject: 'quant',
+        topic: 'Data Interpretation',
+        question: 'A bank branch increased deposits from ₹40 lakh to ₹52 lakh in one quarter. What is the percentage growth?',
+        options: ['25%', '28%', '30%', '32%'],
+        correct_index: 2,
+        explanation: 'Growth = (12 / 40) × 100 = 30%.'
+      },
+      {
+        subject: 'quant',
+        topic: 'Arithmetic',
+        question: 'Simple interest on a sum for 2 years at 8% p.a. is ₹800. What is the principal?',
+        options: ['₹4,000', '₹5,000', '₹6,000', '₹8,000'],
+        correct_index: 1,
+        explanation: 'P = (SI × 100) / (R × T) = (800 × 100) / (8 × 2) = ₹5,000.'
+      },
+      {
+        subject: 'quant',
+        topic: 'Number Series',
+        question: 'Find the missing number: 5, 11, 23, 47, ?',
+        options: ['92', '95', '98', '99'],
+        correct_index: 1,
+        explanation: 'Pattern: ×2 + 1. So 47 × 2 + 1 = 95.'
+      },
+      {
+        subject: 'english',
+        topic: 'Error Spotting',
+        question: 'Choose the grammatically correct sentence:',
+        options: ['Neither of the candidates have arrived.', 'Neither of the candidates has arrived.', 'Neither of the candidate has arrived.', 'Neither of candidates have arrived.'],
+        correct_index: 1,
+        explanation: '"Neither of" takes a plural noun ("candidates") and a singular verb ("has").'
+      },
+      {
+        subject: 'english',
+        topic: 'Vocabulary',
+        question: 'Choose the synonym for "PRAGMATIC":',
+        options: ['Idealistic', 'Practical', 'Uncertain', 'Fragile'],
+        correct_index: 1,
+        explanation: 'Pragmatic means dealing with things sensibly and realistically (practical).'
+      },
+      {
+        subject: 'banking_gk',
+        topic: 'Regulatory Bodies',
+        question: 'Where is the headquarters of NABARD located?',
+        options: ['New Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad'],
+        correct_index: 1,
+        explanation: 'NABARD (National Bank for Agriculture and Rural Development) is headquartered in Mumbai.'
+      },
+      {
+        subject: 'banking_gk',
+        topic: 'Monetary Policy',
+        question: 'Which tool is used by RBI to absorb excess liquidity from banks on an overnight basis?',
+        options: ['Repo Rate', 'Reverse Repo / SDF', 'Bank Rate', 'SLR'],
+        correct_index: 1,
+        explanation: 'Reverse Repo Rate and Standing Deposit Facility (SDF) absorb excess liquidity from commercial banks.'
+      },
+      {
+        subject: 'current_affairs',
+        topic: 'Appointments & Summits',
+        question: 'Which exam category benefits most from linking daily news with country capital, currency, and headquarters?',
+        options: ['Only Maths', 'Only Computer', 'Banking, SSC & UPSC GK', 'Only Reasoning'],
+        correct_index: 2,
+        explanation: 'Contextual static linking turns isolated current affairs into high-retention exam facts.'
+      },
+      {
+        subject: 'current_affairs',
+        topic: 'GI Tags',
+        question: 'Geographical Indication (GI) tags in India are registered for an initial period of how many years?',
+        options: ['5 years', '10 years', '15 years', '20 years'],
+        correct_index: 1,
+        explanation: 'GI tags are valid for 10 years and can be renewed for another 10 years.'
+      },
+      {
+        subject: 'computer',
+        topic: 'Networking',
+        question: 'Which protocol is used for secure encrypted web browsing?',
+        options: ['HTTP', 'FTP', 'HTTPS', 'SMTP'],
+        correct_index: 2,
+        explanation: 'HTTPS uses TLS/SSL encryption to secure data between browser and server.'
+      },
+      {
+        subject: 'computer',
+        topic: 'Memory',
+        question: 'Which of the following is volatile memory?',
+        options: ['ROM', 'SSD', 'RAM', 'Hard Disk'],
+        correct_index: 2,
+        explanation: 'RAM loses its contents when the computer power is turned off.'
+      },
+    ];
+
+    const DEFAULT_GK_ITEMS = [
+      {
+        id: 1,
+        title: 'RBI expands Digital Rupee (e-Rupee) retail pilot to rural cooperative banks',
+        sector: 'Banking',
+        tags: ['Banking', 'UPSC'],
+        summary: 'The Reserve Bank of India announced broader interoperability of CBDC wallets with UPI QR codes across tier-3 towns.',
+        static: {
+          'Agency': 'Reserve Bank of India (RBI)',
+          'HQ & Est.': 'Mumbai • 1 April 1935',
+          'Static Link': 'Hilton Young Commission • Nationalized in 1949',
+        },
+        quizQ: 'When was the Reserve Bank of India nationalized?',
+        quizA: '1 January 1949'
+      },
+      {
+        id: 2,
+        title: 'New GI Tag granted to traditional handloom weave from Andhra Pradesh',
+        sector: 'GI Tags',
+        tags: ['SSC', 'UPSC', 'Banking'],
+        summary: 'Handloom artisans receive legal protection against imitation, boosting rural export competitiveness.',
+        static: {
+          'Act': 'GI of Goods Act, 1999 (enforced 2003)',
+          'Validity': '10 Years (Renewable)',
+          'Registry HQ': 'Chennai, Tamil Nadu',
+        },
+        quizQ: 'Where is India’s Geographical Indications Registry located?',
+        quizA: 'Chennai, Tamil Nadu'
+      },
+      {
+        id: 3,
+        title: 'ISRO schedules next-generation earth observation satellite launch',
+        sector: 'Science/Space',
+        tags: ['SSC', 'UPSC'],
+        summary: 'Designed for agricultural crop mapping and disaster monitoring, supporting NABARD & rural planning.',
+        static: {
+          'Agency': 'ISRO (Indian Space Research Organisation)',
+          'HQ & Est.': 'Bengaluru • 15 August 1969',
+          'Launchpad': 'Satish Dhawan Space Centre, Sriharikota (AP)',
+        },
+        quizQ: 'Which state hosts the Satish Dhawan Space Centre?',
+        quizA: 'Andhra Pradesh'
+      },
+    ];
+
+    const DEFAULT_FEATURES = [
+      { id: 'bookshelf', label: 'Bookshelf Subject Rack', desc: 'Wooden rack with interactive book spines', enabled: true },
+      { id: 'nature_banner', label: 'Living Nature Banner', desc: 'Swaying trees, drifting clouds & falling petals', enabled: true },
+      { id: 'weak_topics', label: 'Weak-Topic Adaptive Tracker', desc: 'Dynamic priority scores inside Home Sanctum', enabled: true },
+      { id: 'forest_widget', label: 'Forest Growth Tree Widget', desc: 'Blossom tree & XP progression card', enabled: true },
+      { id: 'heatmap', label: 'Consistency Heatmap', desc: '12-week daily study grid', enabled: true },
+      { id: 'breathe_timer', label: 'Breathe / Focus Timer', desc: '1-minute calm focus reset widget', enabled: true },
+      { id: 'daily_gk', label: 'Daily GK & Contextual Static', desc: 'Sector-tagged news with linked static cards', enabled: true },
+    ];
+
+    const DEFAULT_TEAM = [
+      { email: 'sagittarius@sanctum.app', name: 'Sagittarius (You)', role: 'Super Admin', perms: { json: true, gk: true, toggles: true } },
+      { email: 'ananya.editor@sanctum.app', name: 'Ananya R.', role: 'Team Editor', perms: { json: true, gk: true, toggles: false } },
+      { email: 'kiran.student@sanctum.app', name: 'Kiran K.', role: 'Public User', perms: { json: false, gk: false, toggles: false } },
+    ];
+
+    // ---------- PERSISTENT STATE ----------
+    let state = {
+      user: JSON.parse(localStorage.getItem('ss_user') || 'null'),
+      xp: Number(localStorage.getItem('ss_xp') || '420'),
+      solved: Number(localStorage.getItem('ss_solved') || '0'),
+      features: JSON.parse(localStorage.getItem('ss_features') || JSON.stringify(DEFAULT_FEATURES)),
+      questions: JSON.parse(localStorage.getItem('ss_questions') || JSON.stringify(DEFAULT_QUESTIONS)),
+      weakness: JSON.parse(localStorage.getItem('ss_weakness') || JSON.stringify({
+        'Machine Input Output': 78,
+        'Seating Arrangement': 72,
+        'Data Sufficiency': 64,
+        'Data Interpretation': 48,
+      })),
+      team: JSON.parse(localStorage.getItem('ss_team') || JSON.stringify(DEFAULT_TEAM)),
+    };
+
+    function saveState() {
+      localStorage.setItem('ss_user', JSON.stringify(state.user));
+      localStorage.setItem('ss_xp', String(state.xp));
+      localStorage.setItem('ss_solved', String(state.solved));
+      localStorage.setItem('ss_features', JSON.stringify(state.features));
+      localStorage.setItem('ss_questions', JSON.stringify(state.questions));
+      localStorage.setItem('ss_weakness', JSON.stringify(state.weakness));
+      localStorage.setItem('ss_team', JSON.stringify(state.team));
+    }
+
+    // ---------- TOAST HELPER ----------
+    function showToast(msg, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const bg = type === 'error' ? 'bg-red-700' : type === 'info' ? 'bg-walnut' : 'bg-sage-dark';
+      el.className = `${bg} text-white px-4 py-2.5 rounded-xl shadow-lg text-xs font-semibold pointer-events-auto transition-all duration-300 translate-y-2 opacity-0`;
+      el.textContent = msg;
+      container.appendChild(el);
+      requestAnimationFrame(() => el.classList.remove('translate-y-2', 'opacity-0'));
+      setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => el.remove(), 300);
+      }, 2800);
+    }
+
+    // ---------- PETAL SPAWNERS ----------
+    function spawnPetals(containerId, count, fullScreen = false) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      el.innerHTML = '';
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('span');
+        p.className = fullScreen ? 'petal-full' : 'petal';
+        p.style.left = `${Math.random() * 100}%`;
+        p.style.top = `${Math.random() * -20}%`;
+        p.style.animationDuration = `${7 + Math.random() * 8}s`;
+        p.style.animationDelay = `${Math.random() * 8}s`;
+        p.style.opacity = `${0.5 + Math.random() * 0.45}`;
+        el.appendChild(p);
+      }
+    }
+
+    // ---------- AUTH LOGIC ----------
+    function switchAuthTab(mode) {
+      const nameField = document.getElementById('name-field');
+      const tabIn = document.getElementById('tab-signin');
+      const tabUp = document.getElementById('tab-signup');
+      const btn = document.getElementById('auth-submit-btn');
+      if (mode === 'signup') {
+        nameField.classList.remove('hidden');
+        tabUp.className = 'flex-1 py-2 text-sm font-semibold rounded-xl bg-white text-sage-dark shadow-sm transition-all';
+        tabIn.className = 'flex-1 py-2 text-sm font-semibold rounded-xl text-[#5D7068] hover:text-sage-dark transition-all';
+        btn.textContent = 'Create Account & Enter';
+      } else {
+        nameField.classList.add('hidden');
+        tabIn.className = 'flex-1 py-2 text-sm font-semibold rounded-xl bg-white text-sage-dark shadow-sm transition-all';
+        tabUp.className = 'flex-1 py-2 text-sm font-semibold rounded-xl text-[#5D7068] hover:text-sage-dark transition-all';
+        btn.textContent = 'Enter Study Sanctum';
+      }
+    }
+
+    function handleAuthSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('auth-name').value.trim() || 'Sagittarius';
+      loginAsRole('super_admin', name);
+    }
+
+    function loginAsRole(role, customName) {
+      const profiles = {
+        super_admin: { name: customName || 'Sagittarius', role: 'super_admin', label: 'Super Admin', email: 'sagittarius@sanctum.app' },
+        team: { name: 'Ananya (Editor)', role: 'team', label: 'Team Member', email: 'ananya.editor@sanctum.app' },
+        student: { name: 'Kiran (Student)', role: 'student', label: 'Public Student', email: 'kiran.student@sanctum.app' },
+      };
+      state.user = profiles[role];
+      saveState();
+      enterApp();
+      showToast(`Signed in as ${state.user.label}`);
+    }
+
+    function logout() {
+      state.user = null;
+      saveState();
+      document.getElementById('app-shell').classList.add('hidden');
+      document.getElementById('auth-screen').classList.remove('hidden');
+    }
+
+    // ---------- APP BOOTSTRAP ----------
+    function enterApp() {
+      document.getElementById('auth-screen').classList.add('hidden');
+      document.getElementById('app-shell').classList.remove('hidden');
+
+      // User labels
+      document.getElementById('user-display-name').textContent = state.user.name;
+      document.getElementById('user-display-role').textContent = state.user.label;
+      document.getElementById('user-avatar').textContent = state.user.name.charAt(0).toUpperCase();
+      document.getElementById('mobile-role-badge').textContent = state.user.label;
+
+      // Greeting
+      const hr = new Date().getHours();
+      const timeWord = hr < 12 ? 'Good morning' : hr < 17 ? 'Good afternoon' : 'Good evening';
+      document.getElementById('hero-greeting').textContent = `${timeWord}, ${state.user.name}`;
+      document.getElementById('hero-date').textContent = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+      // RBAC Gate for Admin Control Tab
+      const adminNav = document.getElementById('nav-admin-btn');
+      const featureCard = document.getElementById('admin-feature-flags-card');
+      const teamCard = document.getElementById('admin-team-card');
+      if (state.user.role === 'super_admin') {
+        adminNav.classList.remove('hidden');
+        featureCard.classList.remove('hidden');
+        teamCard.classList.remove('hidden');
+      } else if (state.user.role === 'team') {
+        adminNav.classList.remove('hidden');
+        featureCard.classList.add('hidden');
+        teamCard.classList.add('hidden');
+      } else {
+        adminNav.classList.add('hidden');
+      }
+
+      spawnPetals('banner-petals', 14, false);
+      renderAll();
+      switchTab('home');
+    }
+
+    function renderAll() {
+      applyFeatureFlags();
+      renderXPStats();
+      renderBookshelf();
+      renderWeakTopics();
+      renderHeatmap();
+      renderGK('All');
+      renderAdminPanel();
+    }
+
+    function isFeatureEnabled(id) {
+      const f = state.features.find(x => x.id === id);
+      return f ? f.enabled : true;
+    }
+
+    function applyFeatureFlags() {
+      const map = {
+        bookshelf: 'widget-bookshelf',
+        nature_banner: 'widget-nature-banner',
+        weak_topics: 'widget-weak-topics',
+        forest_widget: 'widget-forest',
+        heatmap: 'widget-heatmap',
+        breathe_timer: 'widget-breathe',
+      };
+      Object.entries(map).forEach(([key, elId]) => {
+        const el = document.getElementById(elId);
+        if (el) el.classList.toggle('hidden', !isFeatureEnabled(key));
+      });
+      document.querySelectorAll('[data-feature]').forEach(btn => {
+        const key = btn.getAttribute('data-feature');
+        btn.classList.toggle('hidden', !isFeatureEnabled(key));
+      });
+    }
+
+    function renderXPStats() {
+      const level = Math.floor(state.xp / 100) + 1;
+      const inLevel = state.xp % 100;
+      document.getElementById('stat-xp').textContent = state.xp;
+      document.getElementById('forest-xp-val').textContent = state.xp;
+      document.getElementById('forest-solved-val').textContent = state.solved;
+      document.getElementById('forest-level-badge').textContent = `Level ${level}`;
+      document.getElementById('forest-xp-label').textContent = `${inLevel} / 100 XP to Level ${level + 1}`;
+      document.getElementById('forest-xp-bar').style.width = `${inLevel}%`;
+    }
+
+    // ---------- SIDEBAR & TABS ----------
+    function toggleMobileSidebar() {
+      document.getElementById('sidebar').classList.toggle('-translate-x-full');
+      document.getElementById('sidebar-backdrop').classList.toggle('hidden');
+    }
+
+    function switchTab(tabId) {
+      // Hide all views
+      ['home', 'bookshelf', 'gk', 'forest', 'breathe', 'admin'].forEach(v => {
+        const el = document.getElementById(`view-${v}`);
+        if (el) el.classList.toggle('hidden', v !== tabId);
+      });
+
+      // Slide active pill indicator
+      const btns = Array.from(document.querySelectorAll('.nav-btn'));
+      btns.forEach(btn => {
+        const active = btn.dataset.tab === tabId;
+        btn.classList.toggle('text-white', active);
+        btn.classList.toggle('text-emerald-100/75', !active);
+        if (active) {
+          document.getElementById('nav-active-pill').style.top = `${btn.offsetTop}px`;
+        }
+      });
+
+      // Close mobile drawer
+      if (window.innerWidth < 1024) {
+        document.getElementById('sidebar').classList.add('-translate-x-full');
+        document.getElementById('sidebar-backdrop').classList.add('hidden');
+      }
+    }
+
+    // ---------- BOOKSHELF RENDERING ----------
+    function renderBookshelf() {
+      const rack = document.getElementById('bookshelf-rack');
+      const cardsGrid = document.getElementById('bookshelf-cards-grid');
+      rack.innerHTML = '';
+      cardsGrid.innerHTML = '';
+
+      SUBJECTS.forEach((sub, idx) => {
+        const qCount = state.questions.filter(q => q.subject === sub.id).length;
+        const heightClass = idx % 2 === 0 ? 'h-48 sm:h-52' : 'h-44 sm:h-48';
+
+        // Vertical Spine on Wooden Shelf
+        const spine = document.createElement('button');
+        spine.onclick = () => openBookTest(sub.id);
+        spine.className = `book-spine ${heightClass} w-14 sm:w-16 rounded-t-md bg-gradient-to-b ${sub.color} text-white flex flex-col items-center justify-between py-3 px-1 relative shrink-0 cursor-pointer`;
+        spine.innerHTML = `
+          <span class="w-full h-1.5 ${sub.spineAccent} rounded-sm"></span>
+          <span class="book-vertical-text font-serif text-[11px] sm:text-xs font-semibold tracking-wide">${sub.short}</span>
+          <span class="text-[9px] font-semibold opacity-80">${qCount}Q</span>
+        `;
+        rack.appendChild(spine);
+
+        // Bookshelf Tab Cards
+        const card = document.createElement('div');
+        card.onclick = () => openBookTest(sub.id);
+        card.className = 'rounded-2xl bg-white/90 border border-[#E2EAE4] p-5 hover:shadow-lg hover:-translate-y-1 transition-all cursor-pointer flex items-center justify-between gap-4';
+        card.innerHTML = `
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-14 rounded-md bg-gradient-to-b ${sub.color} shadow-md shrink-0"></div>
+            <div>
+              <h3 class="font-serif text-base font-semibold text-[#1E2E28]">${sub.name}</h3>
+              <p class="text-xs text-[#64786F]">${sub.target} • ${qCount} questions</p>
+            </div>
+          </div>
+          <span class="text-sage-dark font-bold text-sm">→</span>
+        `;
+        cardsGrid.appendChild(card);
+      });
+    }
+
+    // ---------- WEAK TOPICS RENDERING ----------
+    function renderWeakTopics() {
+      const list = document.getElementById('weak-topics-list');
+      list.innerHTML = '';
+      const sorted = Object.entries(state.weakness).sort((a, b) => b[1] - a[1]).slice(0, 4);
+      sorted.forEach(([topic, score]) => {
+        const clamped = Math.max(10, Math.min(100, score));
+        const barColor = clamped >= 65 ? 'bg-coral' : clamped >= 45 ? 'bg-amber-400' : 'bg-sage';
+        const row = document.createElement('div');
+        row.innerHTML = `
+          <div class="flex justify-between text-xs font-medium mb-1">
+            <span class="text-[#273831]">${topic}</span>
+            <span class="font-semibold text-[#5B6F66]">${clamped}%</span>
+          </div>
+          <div class="w-full h-2 bg-[#ECF1EE] rounded-full overflow-hidden">
+            <div class="h-full ${barColor} rounded-full transition-all duration-500" style="width: ${clamped}%"></div>
+          </div>
+        `;
+        list.appendChild(row);
+      });
+    }
+
+    // ---------- HEATMAP RENDERING ----------
+    function renderHeatmap() {
+      const grid = document.getElementById('heatmap-grid');
+      grid.innerHTML = '';
+      const colors = ['bg-[#EDF2EE]', 'bg-[#F8D5DC]', 'bg-[#B7DEC5]', 'bg-[#4E8A70]'];
+      for (let i = 0; i < 48; i++) {
+        const lvl = i > 38 ? 3 : (i * 7 + 3) % 4;
+        const cell = document.createElement('div');
+        cell.className = `aspect-square rounded-sm ${colors[lvl]} transition-transform hover:scale-125`;
+        cell.title = `Day ${i + 1}: ${lvl * 15} mins studied`;
+        grid.appendChild(cell);
+      }
+    }
+
+    // ---------- DAILY GK & CONTEXTUAL STATIC ----------
+    function filterGK(tag) {
+      document.querySelectorAll('.gk-filter-btn').forEach(btn => {
+        const active = btn.dataset.gkFilter === tag;
+        btn.className = active
+          ? 'gk-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-sage-dark shadow-sm transition-all'
+          : 'gk-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold text-[#566C63] hover:text-sage-dark transition-all';
+      });
+      renderGK(tag);
+    }
+
+    function renderGK(filterTag) {
+      const container = document.getElementById('gk-cards-container');
+      container.innerHTML = '';
+      const items = filterTag === 'All' ? DEFAULT_GK_ITEMS : DEFAULT_GK_ITEMS.filter(i => i.tags.includes(filterTag));
+      items.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'rounded-2xl bg-white/90 border border-[#E2EAE4] p-5 transition-all hover:shadow-md';
+        const staticRows = Object.entries(item.static).map(([k, v]) => `
+          <div class="flex flex-col sm:flex-row sm:justify-between py-1.5 border-b border-[#EDF2EE] last:border-0 text-xs">
+            <span class="font-semibold text-sage-dark">${k}</span>
+            <span class="text-[#354840]">${v}</span>
+          </div>
+        `).join('');
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-100">${item.sector}</span>
+            <div class="flex gap-1.5">
+              ${item.tags.map(t => `<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#F1F5F2] text-[#4C6158]">${t}</span>`).join('')}
+            </div>
+          </div>
+          <h3 class="font-serif text-lg font-semibold text-[#1E2E28]">${item.title}</h3>
+          <p class="text-xs sm:text-sm text-[#586D64] mt-1">${item.summary}</p>
+          <button onclick="document.getElementById('gk-static-${item.id}').classList.toggle('hidden')" class="mt-3 text-xs font-semibold text-sage-dark hover:underline flex items-center gap-1">
+            <span>View Linked Static Facts</span> ↓
+          </button>
+          <div id="gk-static-${item.id}" class="hidden mt-3 p-4 rounded-xl bg-[#F5F9F6] border border-[#DCE8E0]">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-sage-dark mb-2">Contextual Static (No Overload)</div>
+            ${staticRows}
+            <div class="mt-3 pt-2 flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs italic text-[#4F645B]">Quick Check: ${item.quizQ}</span>
+              <button onclick="showToast('Answer: ${item.quizA}', 'info')" class="px-3 py-1 rounded-lg bg-sage-dark text-white text-[11px] font-semibold">Reveal Answer</button>
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    // ---------- 3D OPEN-BOOK TEST ENGINE ----------
+    let activeBookQuestions = [];
+    let currentBookIndex = 0;
+    let bookTimerInterval = null;
+    let bookSecondsLeft = 45;
+
+    function openBookTest(subjectId) {
+      const sub = SUBJECTS.find(s => s.id === subjectId) || SUBJECTS[0];
+      activeBookQuestions = state.questions.filter(q => q.subject === subjectId);
+      if (activeBookQuestions.length === 0) activeBookQuestions = state.questions.slice(0, 3);
+      currentBookIndex = 0;
+
+      document.getElementById('book-subject-title').textContent = sub.name;
+      document.getElementById('book-modal').classList.remove('hidden');
+      document.getElementById('book-modal').classList.add('flex');
+      renderBookPage();
+    }
+
+    function closeBookTest() {
+      clearInterval(bookTimerInterval);
+      document.getElementById('book-modal').classList.add('hidden');
+      document.getElementById('book-modal').classList.remove('flex');
+      renderAll();
+    }
+
+    function startBookTimer() {
+      clearInterval(bookTimerInterval);
+      bookSecondsLeft = 45;
+      updateTimerLabel();
+      bookTimerInterval = setInterval(() => {
+        if (bookSecondsLeft > 0) {
+          bookSecondsLeft--;
+          updateTimerLabel();
+        } else {
+          clearInterval(bookTimerInterval);
+        }
+      }, 1000);
+    }
+
+    function updateTimerLabel() {
+      const s = String(bookSecondsLeft).padStart(2, '0');
+      document.getElementById('book-timer').textContent = `00:${s}`;
+    }
+
+    function renderBookPage() {
+      const q = activeBookQuestions[currentBookIndex];
+      const total = activeBookQuestions.length;
+
+      document.getElementById('book-progress').textContent = `Q ${currentBookIndex + 1} / ${total}`;
+      document.getElementById('book-topic-badge').textContent = q.topic;
+      document.getElementById('book-question-text').textContent = q.question;
+      document.getElementById('book-page-num-left').textContent = `Page ${currentBookIndex * 2 + 1}`;
+      document.getElementById('book-prev-btn').disabled = currentBookIndex === 0;
+      document.getElementById('book-next-btn').textContent = currentBookIndex === total - 1 ? 'Finish Set ✓' : 'Next Page →';
+
+      const feedback = document.getElementById('book-feedback-box');
+      feedback.classList.add('hidden');
+
+      const optsList = document.getElementById('book-options-list');
+      optsList.innerHTML = '';
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.onclick = () => selectBookOption(idx, btn);
+        btn.className = 'book-opt-btn w-full text-left px-4 py-3 rounded-xl border border-[#DFD6C5] bg-white/80 hover:bg-[#F5EFE2] text-sm text-[#2E251E] transition-all flex items-center gap-3';
+        btn.innerHTML = `<span class="w-6 h-6 rounded-full bg-[#EFE7D8] text-[#5C4B3B] text-xs font-bold flex items-center justify-center shrink-0">${String.fromCharCode(65 + idx)}</span><span>${opt}</span>`;
+        optsList.appendChild(btn);
+      });
+
+      startBookTimer();
+    }
+
+    function selectBookOption(chosenIdx, btnEl) {
+      const q = activeBookQuestions[currentBookIndex];
+      const isCorrect = chosenIdx === q.correct_index;
+
+      // Lock options after selection
+      document.querySelectorAll('.book-opt-btn').forEach((b, i) => {
+        b.disabled = true;
+        if (i === q.correct_index) {
+          b.className = 'book-opt-btn w-full text-left px-4 py-3 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-sm text-emerald-900 font-medium flex items-center gap-3';
+        } else if (i === chosenIdx && !isCorrect) {
+          b.className = 'book-opt-btn w-full text-left px-4 py-3 rounded-xl border-2 border-coral bg-red-50 text-sm text-red-900 flex items-center gap-3';
+        }
+      });
+
+      // Update Adaptive Weakness Score & XP
+      const curWeak = state.weakness[q.topic] ?? 50;
+      state.weakness[q.topic] = isCorrect ? Math.max(10, curWeak - 5) : Math.min(100, curWeak + 10);
+      state.xp += 15;
+      state.solved += 1;
+      saveState();
+      renderXPStats();
+
+      const feedback = document.getElementById('book-feedback-box');
+      feedback.classList.remove('hidden');
+      feedback.className = isCorrect
+        ? 'mt-4 p-3.5 rounded-xl text-xs leading-relaxed bg-emerald-50 text-emerald-900 border border-emerald-200'
+        : 'mt-4 p-3.5 rounded-xl text-xs leading-relaxed bg-amber-50 text-amber-950 border border-amber-200';
+      feedback.innerHTML = `<strong>${isCorrect ? 'Correct! (+15 XP • Weakness -5)' : 'Needs Practice (+15 XP • Weakness +10)'}</strong><br>${q.explanation || ''}`;
+    }
+
+    function turnBookPage(dir) {
+      if (dir === 1 && currentBookIndex === activeBookQuestions.length - 1) {
+        showToast('Book set complete! Weakness scores updated.');
+        closeBookTest();
+        return;
+      }
+      const next = currentBookIndex + dir;
+      if (next < 0 || next >= activeBookQuestions.length) return;
+
+      const wrapper = document.getElementById('book-pages-wrapper');
+      const animClass = dir === 1 ? 'flip-next' : 'flip-prev';
+      wrapper.classList.remove('flip-next', 'flip-prev');
+      void wrapper.offsetWidth;
+      wrapper.classList.add(animClass);
+
+      setTimeout(() => {
+        currentBookIndex = next;
+        renderBookPage();
+      }, 240);
+    }
+
+    function toggleBookmarkCurrent() {
+      showToast('Question bookmarked to your study rack!', 'info');
+    }
+
+    // ---------- BREATHE TIMER ----------
+    let breatheInterval = null;
+    let breatheSeconds = 60;
+    let breatheRunning = false;
+
+    function toggleBreatheTimer() {
+      const btn = document.getElementById('breathe-start-btn');
+      const orb = document.getElementById('breathe-orb');
+      const inst = document.getElementById('breathe-instruction');
+
+      if (breatheRunning) {
+        clearInterval(breatheInterval);
+        breatheRunning = false;
+        btn.textContent = 'Resume';
+        orb.classList.remove('breathe-active');
+        inst.textContent = 'Paused';
+        return;
+      }
+
+      breatheRunning = true;
+      btn.textContent = 'Pause';
+      orb.classList.add('breathe-active');
+      breatheInterval = setInterval(() => {
+        breatheSeconds--;
+        const phase = Math.floor((60 - breatheSeconds) / 4) % 2;
+        inst.textContent = phase === 0 ? 'Inhale...' : 'Exhale...';
+        document.getElementById('breathe-countdown').textContent = `00:${String(Math.max(0, breatheSeconds)).padStart(2, '0')}`;
+        if (breatheSeconds <= 0) {
+          resetBreatheTimer();
+          showToast('1-Minute focus reset complete! +10 XP');
+          state.xp += 10;
+          saveState();
+          renderXPStats();
+        }
+      }, 1000);
+    }
+
+    function resetBreatheTimer() {
+      clearInterval(breatheInterval);
+      breatheRunning = false;
+      breatheSeconds = 60;
+      document.getElementById('breathe-start-btn').textContent = 'Begin 1 min';
+      document.getElementById('breathe-orb').classList.remove('breathe-active');
+      document.getElementById('breathe-instruction').textContent = 'Ready';
+      document.getElementById('breathe-countdown').textContent = '01:00';
+    }
+
+    // ---------- ADMIN PANEL & RBAC ----------
+    function renderAdminPanel() {
+      // Feature Flag Toggles
+      const fList = document.getElementById('feature-toggles-list');
+      if (fList) {
+        fList.innerHTML = '';
+        state.features.forEach(f => {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-3 py-2 border-b border-[#EEF3EF] last:border-0';
+          row.innerHTML = `
+            <div>
+              <div class="text-xs font-semibold text-[#1E2E28]">${f.label}</div>
+              <div class="text-[11px] text-[#6B7F77]">${f.desc}</div>
+            </div>
+            <label class="relative inline-flex items-center cursor-pointer shrink-0">
+              <input type="checkbox" ${f.enabled ? 'checked' : ''} onchange="toggleFeatureFlag('${f.id}')" class="sr-only peer">
+              <div class="w-10 h-5 bg-gray-300 rounded-full peer peer-checked:bg-sage transition-colors after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:after:translate-x-5"></div>
+            </label>
+          `;
+          fList.appendChild(row);
+        });
+      }
+
+      // Team Members
+      const tList = document.getElementById('team-members-list');
+      if (tList) {
+        tList.innerHTML = '';
+        state.team.forEach((m, i) => {
+          const card = document.createElement('div');
+          card.className = 'p-3 rounded-xl bg-[#F6F9F7] border border-[#E3ECE6]';
+          card.innerHTML = `
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <div>
+                <div class="text-xs font-semibold text-[#1E2E28]">${m.name}</div>
+                <div class="text-[10px] text-[#64786F]">${m.email}</div>
+              </div>
+              <select onchange="updateTeamRole(${i}, this.value)" class="text-[11px] font-semibold bg-white border border-[#D4DFD7] rounded-lg px-2 py-1">
+                <option ${m.role === 'Super Admin' ? 'selected' : ''}>Super Admin</option>
+                <option ${m.role === 'Team Editor' ? 'selected' : ''}>Team Editor</option>
+                <option ${m.role === 'Public User' ? 'selected' : ''}>Public User</option>
+              </select>
+            </div>
+            <div class="flex flex-wrap gap-3 text-[10px] text-[#4E635A]">
+              <label class="flex items-center gap-1 cursor-pointer"><input type="checkbox" ${m.perms.json ? 'checked' : ''} /> Upload JSON</label>
+              <label class="flex items-center gap-1 cursor-pointer"><input type="checkbox" ${m.perms.gk ? 'checked' : ''} /> Edit GK</label>
+              <label class="flex items-center gap-1 cursor-pointer"><input type="checkbox" ${m.perms.toggles ? 'checked' : ''} /> Feature Toggles</label>
+            </div>
+          `;
+          tList.appendChild(card);
+        });
+      }
+    }
+
+    function toggleFeatureFlag(id) {
+      const f = state.features.find(x => x.id === id);
+      if (f) {
+        f.enabled = !f.enabled;
+        saveState();
+        applyFeatureFlags();
+        showToast(`${f.label} turned ${f.enabled ? 'ON' : 'OFF'}`);
+      }
+    }
+
+    function updateTeamRole(index, newRole) {
+      state.team[index].role = newRole;
+      saveState();
+      showToast(`Updated ${state.team[index].name} to ${newRole}`);
+    }
+
+    function inviteTeamMember(e) {
+      e.preventDefault();
+      const input = document.getElementById('invite-email');
+      const email = input.value.trim();
+      if (!email) return;
+      state.team.unshift({
+        email,
+        name: email.split('@')[0],
+        role: 'Team Editor',
+        perms: { json: true, gk: true, toggles: false }
+      });
+      input.value = '';
+      saveState();
+      renderAdminPanel();
+      showToast(`Invited ${email} as Team Editor`);
+    }
+
+    function loadSampleJSON() {
+      const sample = [
+        {
+          subject: 'reasoning',
+          topic: 'Machine Input Output',
+          question: '[NEW] Input: 18 owl 42 ant 27 bat. Which element comes first when arranged in descending numerical order?',
+          options: ['18', '27', '42', 'ant'],
+          correct_index: 2,
+          explanation: '42 is the largest number and moves to the first position.'
+        },
+        {
+          subject: 'quant',
+          topic: 'Speed Maths',
+          question: '[NEW] What is 15% of 400 + 25% of 160?',
+          options: ['80', '90', '100', '110'],
+          correct_index: 2,
+          explanation: '15% of 400 = 60; 25% of 160 = 40; Total = 100.'
+        }
+      ];
+      document.getElementById('json-upload-textarea').value = JSON.stringify(sample, null, 2);
+      showToast('Sample JSON loaded!', 'info');
+    }
+
+    function uploadJSONQuestions() {
+      try {
+        const raw = document.getElementById('json-upload-textarea').value.trim();
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed)) throw new Error('JSON must be an array of question objects.');
+        state.questions = [...parsed, ...state.questions];
+        saveState();
+        renderBookshelf();
+        document.getElementById('json-upload-textarea').value = '';
+        showToast(`Uploaded ${parsed.length} new questions to the bookshelf!`);
+      } catch (err) {
+        showToast(`Invalid JSON: ${err.message}`, 'error');
+      }
+    }
+
+    // ---------- INIT ----------
+    window.addEventListener('DOMContentLoaded', () => {
+      spawnPetals('auth-petals', 16, true);
+      if (state.user) {
+        enterApp();
+      }
+    });
+  </script>
+</body>
+</html>

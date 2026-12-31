@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanctum Prep — Adaptive Exam Workspace</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232d5a47'/%3E%3Cpath d='M18 20h28v24H18z' fill='none' stroke='%23f4f9f6' stroke-width='4'/%3E%3Cpath d='M32 20v24' stroke='%23f4f9f6' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/animations/sky-and-sun.css" />
+  <link rel="stylesheet" href="styles/animations/trees-and-petals.css" />
+  <link rel="stylesheet" href="styles/animations/river-reflections.css" />
+  <link rel="stylesheet" href="styles/animations/bookshelf-physics.css" />
+  <link rel="stylesheet" href="styles/animations/book-flip-3d.css" />
+  <link rel="stylesheet" href="styles/animations/progress-tree.css" />
+  <link rel="stylesheet" href="styles/animations/module8-studio.css" />
+
+</head>
+<body>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- AUTH / SIGNUP / LOGIN SCREEN -->
+  <section id="auth-view" class="auth-view">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="auth-logo">SP</div>
+        <h1>Sanctum Prep</h1>
+        <p>Banking, SSC &amp; UPSC Adaptive Study Space</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" id="tab-login" class="auth-tab is-active" data-mode="login">Sign In</button>
+        <button type="button" id="tab-signup" class="auth-tab" data-mode="signup">Create Account</button>
+      </div>
+
+      <form id="auth-form" class="auth-form">
+        <div id="signup-name-group" class="field is-hidden">
+          <label for="auth-name">Full Name</label>
+          <input id="auth-name" type="text" placeholder="Bhanu Prakash Reddy" />
+        </div>
+        <div class="field">
+          <label for="auth-email">Email</label>
+          <input id="auth-email" type="text" required placeholder="name@example.com" autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="auth-password">Password</label>
+          <input id="auth-password" type="password" required placeholder="••••••••" autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="auth-submit">Enter Sanctum</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- MAIN SHELL -->
+  <div id="app-shell" class="app-shell is-hidden">
+    <!-- Straight Static Sidebar Rail -->
+    <aside id="rail" class="rail" aria-label="Primary Navigation">
+      <div class="rail-top">
+        <button type="button" class="rail-brand" data-route="home" title="Sanctum Home">
+          <span class="rail-logo">SP</span>
+          <span class="rail-label">Sanctum</span>
+        </button>
+
+        <nav class="rail-nav">
+          <button type="button" class="rail-item is-active" data-route="home" title="Dashboard">
+            <span class="rail-icon">⌂</span>
+            <span class="rail-label">Dashboard</span>
+          </button>
+          <button type="button" class="rail-item" data-route="bookshelf" title="Bookshelf">
+            <span class="rail-icon">▤</span>
+            <span class="rail-label">Bookshelf</span>
+          </button>
+          <button type="button" class="rail-item" data-route="gk" title="Daily GK &amp; Static">
+            <span class="rail-icon">◎</span>
+            <span class="rail-label">Daily GK</span>
+          </button>
+          <button type="button" class="rail-item" data-route="progress" title="Progress Tree">
+            <span class="rail-icon">▲</span>
+            <span class="rail-label">Progress Tree</span>
+          </button>
+          <button type="button" class="rail-item" data-route="breathe" title="Breathe Reset">
+            <span class="rail-icon">◐</span>
+            <span class="rail-label">Breathe</span>
+          </button>
+          <button type="button" class="rail-item is-hidden" id="nav-studio" data-route="studio" title="Studio &amp; JSON">
+            <span class="rail-icon">+</span>
+            <span class="rail-label">Studio &amp; JSON</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="rail-bottom">
+        <button type="button" class="rail-profile" data-route="profile" title="Profile &amp; Exam Target">
+          <img id="rail-avatar" class="avatar-img" alt="Profile" />
+          <span class="rail-label">
+            <strong id="rail-user-name">Bhanu</strong>
+            <small id="rail-user-role">Admin</small>
+          </span>
+        </button>
+        <button type="button" id="logout-btn" class="rail-item" title="Sign Out">
+          <span class="rail-icon">⎋</span>
+          <span class="rail-label">Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Static Pinned Page Workspace -->
+    <main class="workspace">
+      <header class="topbar">
+        <div>
+          <h1 id="greeting-title" class="greeting-title">Good evening, Bhanu</h1>
+          <p id="greeting-subtitle" class="greeting-sub">Target: RRB PO • Daily goal: 90m</p>
+        </div>
+        <div class="topbar-meta">
+          <label class="exam-picker-wrap">
+            <span>Target</span>
+            <select id="exam-picker">
+              <option value="RRB_PO">RRB PO</option>
+              <option value="RRB_CLERK">RRB Clerk</option>
+              <option value="IBPS_PO">IBPS PO</option>
+              <option value="SBI_PO">SBI PO</option>
+              <option value="RBI">RBI</option>
+              <option value="NABARD">NABARD</option>
+              <option value="SEBI">SEBI</option>
+              <option value="SIDBI">SIDBI</option>
+              <option value="EXIM">EXIM</option>
+              <option value="IRDAI">IRDAI</option>
+              <option value="LIC_AAO">LIC AAO</option>
+              <option value="SSC_CGL">SSC CGL</option>
+              <option value="SSC_CHSL">SSC CHSL</option>
+              <option value="SSC_CPO">SSC CPO</option>
+              <option value="SSC_AAO">SSC AAO</option>
+              <option value="UPSC_PRELIMS">UPSC Prelims</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <!-- Route 1: Home -->
+      <section id="route-home" class="route-panel is-active">
+        <div class="slot-card" id="slot-nature-banner">
+          <strong>Module 4 Slot:</strong> Living Nature Banner (Sky, Sun, Swaying Trees, Petals &amp; Flowing River Reflections)
+        </div>
+        <div class="grid-2">
+          <div class="slot-card" id="slot-bookshelf-preview">
+            <strong>Module 5 Slot:</strong> Exam-Specific Bookshelf Rack
+          </div>
+          <div class="slot-card" id="slot-progress-preview">
+            <strong>Module 7 Slot:</strong> Bottom-to-Top Role Tree + Consistency Blocks
+          </div>
+        </div>
+      </section>
+
+      <!-- Route 2: Bookshelf -->
+      <section id="route-bookshelf" class="route-panel">
+        <div class="slot-card">
+          <strong>Bookshelf View</strong> — Module 5 will mount interactive exam book spines &amp; Module 6 open-book test player.
+        </div>
+      </section>
+
+      <!-- Route 3: Daily GK -->
+      <section id="route-gk" class="route-panel">
+        <div class="slot-card">
+          <strong>Daily GK &amp; Static View</strong> — Module 8 will mount sector tags &amp; linked static cards.
+        </div>
+      </section>
+
+      <!-- Route 4: Progress Tree -->
+      <section id="route-progress" class="route-panel">
+        <div class="slot-card">
+          <strong>Progress Tree View</strong> — Module 7 will mount BANKER / SSC / UPSC vertical fill + day blocks.
+        </div>
+      </section>
+
+      <!-- Route 5: Breathe -->
+      <section id="route-breathe" class="route-panel">
+        <div class="slot-card">
+          <strong>Breathe Reset</strong> — Calm focus timer ready for Module 7/8 polish.
+        </div>
+      </section>
+
+      <!-- Route 6: Studio & JSON (Admin Only) -->
+      <section id="route-studio" class="route-panel">
+        <div class="slot-card">
+          <strong>Question Studio &amp; JSON Importer</strong> — Admin only: add, edit, delete, or import question JSON.
+        </div>
+      </section>
+
+      <!-- Route 7: Profile -->
+      <section id="route-profile" class="route-panel">
+        <div class="profile-card">
+          <h2>Profile &amp; Preferences</h2>
+          <div class="profile-row">
+            <img id="profile-avatar-preview" class="avatar-lg" alt="Profile Preview" />
+            <div>
+              <label class="btn btn-secondary">
+                Upload Profile Photo
+                <input type="file" id="avatar-input" accept="image/*" hidden />
+              </label>
+              <p class="hint">Stored locally in your browser (data URL).</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="profile-name-input">Display Name</label>
+            <input id="profile-name-input" type="text" />
+          </div>
+          <div class="field">
+            <label for="profile-target-input">Daily Practice Target (minutes)</label>
+            <input id="profile-target-input" type="number" min="15" max="480" />
+          </div>
+          <button type="button" id="save-profile-btn" class="btn btn-primary">Save Profile</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

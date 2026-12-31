@@ -1,0 +1,99 @@
+.nature-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  min-height: 238px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border-subtle);
+  background: linear-gradient(180deg, var(--sky-top, #9fd0ef) 0%, var(--sky-mid, #dceef8) 58%, var(--sky-low, #e4f0e1) 100%);
+}
+
+.nature-banner[data-phase="dawn"] {
+  --sky-top: #f3b59b;
+  --sky-mid: #f9dcc4;
+  --sky-low: #e6efe2;
+}
+
+.nature-banner[data-phase="day"] {
+  --sky-top: #9fd0ef;
+  --sky-mid: #dceef8;
+  --sky-low: #e4f0e1;
+}
+
+.nature-banner[data-phase="dusk"] {
+  --sky-top: #6d6f9e;
+  --sky-mid: #e6a89a;
+  --sky-low: #d9dfd6;
+}
+
+.nature-banner[data-phase="night"] {
+  --sky-top: #0c1729;
+  --sky-mid: #1a2d47;
+  --sky-low: #1f3938;
+}
+
+.nature-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@keyframes skyCloudDrift {
+  0%, 100% { transform: translateX(-42px); }
+  50% { transform: translateX(42px); }
+}
+
+@keyframes moonEclipsePass {
+  0%, 100% { transform: translateX(260px); opacity: 0.72; }
+  45% { transform: translateX(-125px); opacity: 0.96; }
+  55% { transform: translateX(-165px); opacity: 0.95; }
+}
+
+@keyframes nightDarknessPulse {
+  0%, 100% { opacity: 0.08; }
+  48%, 56% { opacity: 0.44; }
+}
+
+@keyframes balloonBob {
+  0%, 100% { transform: translate(780px, 52px) rotate(-1.5deg); }
+  50% { transform: translate(780px, 41px) rotate(1.8deg); }
+}
+
+.anim-cloud-slow { animation: skyCloudDrift 34s ease-in-out infinite; }
+.anim-cloud-mid { animation: skyCloudDrift 24s ease-in-out infinite reverse; }
+.anim-moon-cloud { animation: moonEclipsePass 22s ease-in-out infinite; }
+.night-eclipse-veil {
+  fill: #050b14;
+  opacity: 0;
+  pointer-events: none;
+}
+.nature-banner[data-phase="night"] .night-eclipse-veil {
+  animation: nightDarknessPulse 22s ease-in-out infinite;
+}
+.anim-balloon { animation: balloonBob 6.5s ease-in-out infinite; }
+
+.nature-banner-hud {
+  position: relative;
+  z-index: 4;
+  padding: 18px 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nature-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.84);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}

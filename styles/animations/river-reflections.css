@@ -1,0 +1,112 @@
+@keyframes riverFlow {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-180px); }
+}
+
+@keyframes moonBeamShimmer {
+  0%, 100% { opacity: 0.26; transform: scaleX(0.92); }
+  48%, 56% { opacity: 0.08; transform: scaleX(0.75); }
+  50% { opacity: 0.85; transform: scaleX(1.08); }
+}
+
+@keyframes fishLeapA {
+  0%, 62%, 100% {
+    transform: translate(310px, 214px) rotate(12deg) scale(0.8);
+    opacity: 0;
+  }
+  67% {
+    transform: translate(342px, 184px) rotate(-32deg) scale(1);
+    opacity: 0.96;
+  }
+  73% {
+    transform: translate(376px, 178px) rotate(6deg) scale(1);
+    opacity: 0.96;
+  }
+  80% {
+    transform: translate(410px, 216px) rotate(56deg) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes fishLeapB {
+  0%, 22%, 100% {
+    transform: translate(710px, 218px) rotate(10deg) scale(0.8);
+    opacity: 0;
+  }
+  27% {
+    transform: translate(740px, 189px) rotate(-30deg) scale(0.98);
+    opacity: 0.92;
+  }
+  33% {
+    transform: translate(770px, 185px) rotate(8deg) scale(0.98);
+    opacity: 0.92;
+  }
+  39% {
+    transform: translate(800px, 218px) rotate(54deg) scale(0.82);
+    opacity: 0;
+  }
+}
+
+@keyframes rippleExpandA {
+  0%, 63%, 100% {
+    transform: translate(310px, 214px) scale(0.2);
+    opacity: 0;
+  }
+  66% { opacity: 0.85; }
+  81% {
+    transform: translate(310px, 214px) scale(1.75);
+    opacity: 0;
+  }
+  82% {
+    transform: translate(410px, 216px) scale(0.25);
+    opacity: 0.82;
+  }
+  97% {
+    transform: translate(410px, 216px) scale(1.85);
+    opacity: 0;
+  }
+}
+
+@keyframes rippleExpandB {
+  0%, 23%, 100% {
+    transform: translate(710px, 218px) scale(0.2);
+    opacity: 0;
+  }
+  26% { opacity: 0.8; }
+  40% {
+    transform: translate(710px, 218px) scale(1.65);
+    opacity: 0;
+  }
+  41% {
+    transform: translate(800px, 218px) scale(0.25);
+    opacity: 0.78;
+  }
+  55% {
+    transform: translate(800px, 218px) scale(1.75);
+    opacity: 0;
+  }
+}
+
+.river-wave-primary { animation: riverFlow 8.5s linear infinite; }
+.river-wave-secondary { animation: riverFlow 13s linear infinite reverse; }
+
+.moon-reflection-band {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: moonBeamShimmer 4.2s ease-in-out infinite;
+}
+
+.fish-leaper-a { animation: fishLeapA 11s ease-in-out infinite; }
+.fish-leaper-b { animation: fishLeapB 13s ease-in-out infinite; }
+
+.fish-ripple-a {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: rippleExpandA 11s ease-out infinite;
+}
+
+.fish-ripple-b {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: rippleExpandB 13s ease-out infinite;
+}

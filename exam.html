@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExamPulse AI — Bookshelf & 3D Test</title>
+  <style>
+    :root {
+      --bg: #f5f1e8;
+      --panel: #fffdf9;
+      --ink: #1c242b;
+      --muted: #64707d;
+      --line: #e4ddd0;
+      --rail: #171d22;
+      --accent: #255c4b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      min-height: 100vh;
+    }
+    /* Fixed icon rail + floating hover label (no text clipping) */
+    .rail {
+      width: 68px;
+      flex: 0 0 68px;
+      background: var(--rail);
+      color: #eef3f7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px 0;
+      gap: 10px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      z-index: 30;
+    }
+    .rail-btn {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font-size: 18px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .rail-btn:hover, .rail-btn.active {
+      background: rgba(255,255,255,0.14);
+      transform: translateX(2px);
+    }
+    .rail-btn::after {
+      content: attr(data-label);
+      position: absolute;
+      left: 56px;
+      top: 50%;
+      transform: translateY(-50%) translateX(-6px);
+      background: #101519;
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+    }
+    .rail-btn:hover::after {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+    }
+    .main {
+      flex: 1;
+      min-width: 0;
+      padding: 24px 28px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 24px rgba(28,36,43,0.04);
+    }
+    /* Animated horizon greeting banner */
+    .sky {
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      padding: 28px 30px;
+      min-height: 156px;
+      color: #17232c;
+      background: linear-gradient(180deg, #8ec5e8 0%, #f7d9a8 78%, #87a97b 100%);
+      transition: background 0.8s ease, color 0.8s ease;
+      margin-bottom: 18px;
+    }
+    .sky.evening {
+      color: #f6f2ff;
+      background: linear-gradient(180deg, #1b2244 0%, #5c3d7a 68%, #273646 100%);
+    }
+    .orb {
+      position: absolute;
+      right: 14%;
+      top: 26px;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff6c2, #f5b041);
+      box-shadow: 0 0 36px rgba(255,214,102,0.85);
+      animation: floatOrb 6s ease-in-out infinite;
+    }
+    .sky.evening .orb {
+      background: radial-gradient(circle, #ffffff, #cfd8ff);
+      box-shadow: 0 0 28px rgba(207,216,255,0.7);
+    }
+    .cloud {
+      position: absolute;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.55);
+      animation: drift 24s linear infinite;
+    }
+    .cloud.c1 { width: 120px; top: 24px; animation-duration: 26s; }
+    .cloud.c2 { width: 84px; top: 64px; opacity: 0.7; animation-delay: -11s; animation-duration: 32s; }
+    .hills {
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 56px;
+      background:
+        radial-gradient(ellipse 65% 90% at 20% 100%, #5f8d68 60%, transparent 62%),
+        radial-gradient(ellipse 75% 100% at 78% 100%, #48735a 62%, transparent 64%);
+    }
+    .sky.evening .hills {
+      background:
+        radial-gradient(ellipse 65% 90% at 20% 100%, #23384a 60%, transparent 62%),
+        radial-gradient(ellipse 75% 100% at 78% 100%, #192938 62%, transparent 64%);
+    }
+    .sky-copy { position: relative; z-index: 2; max-width: 620px; }
+    @keyframes floatOrb {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes drift {
+      from { transform: translateX(-160px); }
+      to { transform: translateX(1100px); }
+    }
+    /* Wooden bookshelf with realistic spines */
+    .shelf-wrap {
+      background: linear-gradient(180deg, #5a3821 0%, #3d2414 100%);
+      border-radius: 16px;
+      padding: 26px 22px 0;
+      box-shadow: inset 0 10px 24px rgba(0,0,0,0.35);
+    }
+    .books {
+      display: flex;
+      align-items: flex-end;
+      gap: 10px;
+      min-height: 196px;
+      padding-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .spine {
+      width: 64px;
+      height: var(--h, 174px);
+      border: 0;
+      border-radius: 5px 8px 6px 4px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.18), transparent 22%, rgba(0,0,0,0.28)), var(--c);
+      color: #fff;
+      font-weight: 600;
+      font-size: 12.5px;
+      letter-spacing: 0.03em;
+      writing-mode: vertical-rl;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 3px 4px 10px rgba(0,0,0,0.28);
+      transition: transform 0.25s cubic-bezier(.2,.8,.2,1);
+    }
+    .spine:hover { transform: translateY(-14px) rotate(-1.5deg); }
+    .plank {
+      height: 18px;
+      margin: 0 -22px;
+      border-radius: 0 0 14px 14px;
+      background: linear-gradient(180deg, #8b5a36, #4b2d18);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    }
+    /* 3D spread */
+    .spread {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #23303d;
+      padding: 14px;
+      border-radius: 16px;
+      perspective: 1500px;
+    }
+    .leaf {
+      background: #fcfaf4;
+      border-radius: 10px;
+      padding: 24px;
+      min-height: 280px;
+      box-shadow: inset 0 0 0 1px #ebe4d5;
+      transition: transform 0.45s ease;
+    }
+    .leaf.turning { transform: rotateY(-14deg); }
+    .opt {
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: #fff;
+      cursor: pointer;
+    }
+    .opt.ok { border-color: #1f8a5b; background: #e8f7f0; }
+    .opt.no { border-color: #c93b3b; background: #fdecec; }
+    .hidden { display: none; }
+    select, input, .btn {
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .btn.primary { background: var(--accent); color: #fff; border: 0; cursor: pointer; }
+    .btn.ghost { background: #fff; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav class="rail" aria-label="Primary">
+    <button class="rail-btn active" data-view="dash" data-label="Dashboard">🏠</button>
+    <button class="rail-btn" data-view="test" data-label="3D Book Test">📖</button>
+    <button class="rail-btn" data-view="gk" data-label="Surgical GK">📰</button>
+    <button class="rail-btn" data-view="stats" data-label="Adaptive Stats">📈</button>
+    <button class="rail-btn" data-view="api" data-label="Backend & RSS">⚙️</button>
+  </nav>
+
+  <main class="main">
+    <div class="card" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input id="nameInput" value="Sagittarius" />
+        <select id="examInput">
+          <option>RRB PO</option>
+          <option>SBI PO</option>
+          <option>IBPS PO</option>
+          <option>NABARD</option>
+          <option>SEBI</option>
+          <option>SSC CGL</option>
+          <option>UPSC</option>
+        </select>
+        <button class="btn primary" onclick="renderShelf()">Update Shelf</button>
+      </div>
+      <button class="btn ghost" onclick="document.getElementById('sky').classList.toggle('evening')">🌗 Day / Evening</button>
+    </div>
+
+    <section id="view-dash">
+      <div class="sky" id="sky">
+        <div class="orb"></div>
+        <div class="cloud c1"></div>
+        <div class="cloud c2"></div>
+        <div class="hills"></div>
+        <div class="sky-copy">
+          <h2 id="greet" style="margin:0 0 6px;font-size:28px;">Good morning, Sagittarius</h2>
+          <p id="sub" style="margin:0;opacity:0.9;">Target: RRB PO • Click a spine to open its 3D test.</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 14px;">Subject Bookshelf</h3>
+        <div class="shelf-wrap">
+          <div class="books" id="books"></div>
+          <div class="plank"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-test" class="hidden">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <h3 id="testTitle" style="margin:0;">Open-Book Test</h3>
+          <button class="btn primary" onclick="flipPage()">Turn Page →</button>
+        </div>
+        <div class="spread">
+          <div class="leaf" id="leftLeaf">
+            <small id="qTag" style="color:var(--muted);"></small>
+            <h3 id="qBody" style="line-height:1.55;"></h3>
+          </div>
+          <div class="leaf" id="rightLeaf">
+            <div id="opts"></div>
+            <p id="note" style="color:var(--muted);font-size:13px;"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-gk" class="hidden">
+      <div class="card">
+        <h3 style="margin-top:0;">Surgical Current Affairs → Linked Static GK</h3>
+        <p>Only ministry, scheme, or regulator facts tied to the headline — no state-trivia dumps.</p>
+      </div>
+    </section>
+
+    <section id="view-stats" class="hidden">
+      <div class="card" id="statsBox"></div>
+    </section>
+
+    <section id="view-api" class="hidden">
+      <div class="card">
+        <h3 style="margin-top:0;">Backend Pipeline Rule</h3>
+        <p>Keep API keys in server/Edge Function environment variables (<code>GEMINI_API_KEY</code>) and run PIB/RBI RSS digests once daily into Supabase.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const SYLLABI = {
+      "RRB PO": ["Quant", "Reasoning", "Banking GK", "Computer", "English"],
+      "SBI PO": ["DI & Quant", "Reasoning", "Economy", "Descriptive", "English"],
+      "IBPS PO": ["Quant", "Reasoning", "GA", "Computer", "English"],
+      "NABARD": ["ARD", "ESI", "Quant", "Reasoning", "Decision Making"],
+      "SEBI": ["Finance", "Companies Act", "Costing", "Economy", "GA"],
+      "SSC CGL": ["Quant", "Reasoning", "Static GK", "English", "Computer"],
+      "UPSC": ["Polity", "Economy", "Environment", "History", "IR"]
+    };
+    const PALETTE = ["#355c7d", "#6c5b7b", "#2d6a4f", "#9b4d3f", "#455a64"];
+    const HEIGHTS = [176, 192, 166, 184, 170];
+    const BANK = [
+      { t: "Banking GK", q: "Which body supervises RRBs alongside RBI?", o: ["NABARD", "SIDBI", "SEBI", "EXIM"], a: 0 },
+      { t: "Quant", q: "After 5 tests, what should happen to a weak topic?", o: ["Drop it", "Raise its share", "Pause mocks", "Reset"], a: 1 },
+      { t: "Computer", q: "Which storage retains data without power?", o: ["SRAM", "DRAM", "SSD", "Cache"], a: 2 }
+    ];
+    let idx = 0;
+
+    document.querySelectorAll(".rail-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".rail-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const v = btn.dataset.view;
+        document.querySelectorAll("main section").forEach(s => s.classList.add("hidden"));
+        document.getElementById("view-" + v).classList.remove("hidden");
+        if (v === "stats") {
+          document.getElementById("statsBox").innerHTML =
+            "<h3 style='margin-top:0'>Adaptive Allocation</h3><p>Weakest topics automatically get higher weightage after each 5-test cycle.</p>";
+        }
+      });
+    });
+
+    function renderShelf() {
+      const name = document.getElementById("nameInput").value.trim() || "Aspirant";
+      const exam = document.getElementById("examInput").value;
+      const h = new Date().getHours();
+      const greet = h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
+      document.getElementById("greet").textContent = `${greet}, ${name}`;
+      document.getElementById("sub").textContent = `Target: ${exam} • Click a spine to open its 3D test.`;
+
+      const box = document.getElementById("books");
+      box.innerHTML = "";
+      (SYLLABI[exam] || SYLLABI["RRB PO"]).forEach((subj, i) => {
+        const b = document.createElement("button");
+        b.className = "spine";
+        b.style.setProperty("--c", PALETTE[i % PALETTE.length]);
+        b.style.setProperty("--h", HEIGHTS[i % HEIGHTS.length] + "px");
+        b.textContent = subj;
+        b.onclick = () => openTest(subj);
+        box.appendChild(b);
+      });
+    }
+
+    function openTest(subj) {
+      document.getElementById("testTitle").textContent = `${subj} — Open-Book Test`;
+      document.querySelectorAll(".rail-btn").forEach(b => b.classList.toggle("active", b.dataset.view === "test"));
+      document.querySelectorAll("main section").forEach(s => s.classList.add("hidden"));
+      document.getElementById("view-test").classList.remove("hidden");
+      drawQ();
+    }
+
+    function drawQ() {
+      const item = BANK[idx % BANK.length];
+      document.getElementById("qTag").textContent = `${item.t} • Spread ${(idx % BANK.length) + 1}`;
+      document.getElementById("qBody").textContent = item.q;
+      document.getElementById("note").textContent = "";
+      const opts = document.getElementById("opts");
+      opts.innerHTML = "";
+      item.o.forEach((txt, i) => {
+        const btn = document.createElement("button");
+        btn.className = "opt";
+        btn.textContent = `${String.fromCharCode(65 + i)}. ${txt}`;
+        btn.onclick = () => {
+          const ok = i === item.a;
+          btn.classList.add(ok ? "ok" : "no");
+          document.getElementById("note").textContent = ok
+            ? "Logged as strong for the next 5-test cycle."
+            : "Flagged as weak — weightage increases next cycle.";
+        };
+        opts.appendChild(btn);
+      });
+    }
+
+    function flipPage() {
+      idx++;
+      const leaves = [document.getElementById("leftLeaf"), document.getElementById("rightLeaf")];
+      leaves.forEach(l => l.classList.add("turning"));
+      setTimeout(() => {
+        drawQ();
+        leaves.forEach(l => l.classList.remove("turning"));
+      }, 220);
+    }
+
+    renderShelf();
+    drawQ();
+  </script>
+</body>
+</html>

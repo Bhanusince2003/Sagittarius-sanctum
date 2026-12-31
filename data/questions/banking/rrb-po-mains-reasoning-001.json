@@ -1,0 +1,33 @@
+{
+  "pack_id": "bank-rrb-reasoning-001",
+  "category": "banking",
+  "exams": ["RRB_PO", "RRB_CLERK", "IBPS_PO", "SBI_PO"],
+  "section": "reasoning",
+  "format": "set",
+  "topic": "Machine Input Output",
+  "target_sec": 90,
+  "passage": "A word and number arrangement machine rearranges input in steps. Input: 24 sky 12 blue 36 cloud. Step I: 36 24 sky 12 blue cloud. Step II: 36 blue 24 sky 12 cloud.",
+  "items": [
+    {
+      "id": "rrb-r-001",
+      "topic": "Machine Input Output",
+      "question": "Which element moves first in Step I?",
+      "options": ["12", "blue", "36", "cloud"],
+      "answer": 2,
+      "explanation": "Largest number (36) shifts to the leftmost slot in Step I."
+    },
+    {
+      "id": "rrb-r-002",
+      "topic": "Machine Input Output",
+      "question": "In Step II, what is the primary sorting rule applied after Step I?",
+      "options": [
+        "Smallest number moves right",
+        "Alphabetically earliest word shifts next",
+        "Reverse order of input",
+        "Alternate digits drop"
+      ],
+      "answer": 1,
+      "explanation": "Step II brings 'blue' (first alphabetically) next to 36."
+    }
+  ]
+}
