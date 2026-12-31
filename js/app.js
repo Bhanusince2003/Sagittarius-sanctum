@@ -136,6 +136,26 @@ const bookFlip = createBookFlipController({
   toast
 });
 
+function refreshDailyGk() {
+  renderDailyGk({
+    manifest: appManifest,
+    containerId: "route-gk",
+    onStartQuiz: (quizQuestions, batchDate) => {
+      if (!quizQuestions?.length) {
+        toast("No GK quiz questions available yet");
+        return;
+      }
+      bookFlip.open({
+        examCode: prefs.selectedExam,
+        section: "general_awareness",
+        title: `Daily GK Quiz • ${batchDate}`,
+        questions: quizQuestions,
+        manifest: appManifest
+      });
+    }
+  });
+}
+
 const router = createRouter({
   onRouteChange(route) {
     if (route === "studio") {
@@ -165,7 +185,7 @@ function showShell() {
   refreshProgressTree();
 
   if (!module8Mounted) {
-    renderDailyGk({ manifest: appManifest, containerId: "route-gk" });
+    refreshDailyGk();
     renderBreatheReset({ containerId: "route-breathe" });
     module8Mounted = true;
   }

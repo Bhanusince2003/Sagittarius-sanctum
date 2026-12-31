@@ -13,14 +13,26 @@ const STATIC_HINTS = {
 };
 
 function stripTags(xml = "") {
-  return xml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  return xml
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi, "$1")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 function parseItems(xml, sector) {
   const matches = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)].slice(0, 6);
   return matches.map((m, idx) => {
     const block = m[1];
-    const title = stripTags(block.match(/<title>([\s\S]*?)<\/title>/i)?.[1] || `Update ${idx + 1}`);
+    const rawTitle = stripTags(block.match(/<title>([\s\S]*?)<\/title>/i)?.[1] || "");
+    const rawDesc = stripTags(block.match(/<description>([\s\S]*?)<\/description>/i)?.[1] || "");
+    const headline = rawTitle || rawDesc.slice(0, 110) || `${sector} Update ${idx + 1}`;
     const link = stripTags(block.match(/<link>([\s\S]*?)<\/link>/i)?.[1] || "");
     const pubDate = stripTags(block.match(/<pubDate>([\s\S]*?)<\/pubDate>/i)?.[1] || new Date().toISOString());
     return {
@@ -29,8 +41,8 @@ function parseItems(xml, sector) {
       pubDate,
       sector,
       exams: sector === "BANKING" ? ["RBI", "NABARD", "SIDBI", "EXIM", "IBPS_PO", "SBI_PO"] : ["UPSC_PRELIMS", "SSC_CGL"],
-      headline: title,
-      summary: `${sector} brief synced from live feed.`,
+      headline,
+      summary: rawDesc ? rawDesc.slice(0, 220) : `${sector} brief synced from live feed.`,
       static_fact: STATIC_HINTS[sector],
       source_url: link
     };
