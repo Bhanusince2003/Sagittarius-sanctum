@@ -121,17 +121,66 @@ function hashCode(str = "") {
   return h;
 }
 
-async function fetchWithRetry(url, retries = 1) {
+async function fetchWithRetry(url, source, retries = 1) {
   for (let attempt = 0; attempt <= retries; attempt += 1) {
     try {
       const res = await fetch(url, {
-        signal: AbortSignal.timeout(12000),
-        headers: { "User-Agent": "SanctumPrepBot/1.0" }
+        signal: AbortSignal.timeout(15000),
+        headers: {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          "Accept": "application/rss+xml, application/xml, text/xml, */*"
+        }
       });
       if (res.ok) return await res.text();
-    } catch {}
+      console.warn(`[warn] ${source} HTTP ${res.status} (attempt ${attempt + 1})`);
+    } catch (err) {
+      console.warn(`[warn] ${source} ${err?.cause?.code || err?.message || "fetch failed"} (attempt ${attempt + 1})`);
+    }
   }
   return "";
+}
+
+async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString().slice(0, 10)) {
+  const urls = [
+    "https://m.rbi.org.in/Scripts/BS_PressreleaseDisplay.aspx",
+    "https://www.rbi.org.in/Scripts/BS_PressreleaseDisplay.aspx"
+  ];
+  for (const url of urls) {
+    const html = await fetchWithRetry(url, "RBI-HTML", 1);
+    if (!html) continue;
+
+    const matches = [...html.matchAll(/<a[^>]*href="[^"]*BS_PressReleaseDisplay\.aspx\?prid=\d+[^"]*"[^>]*>([\s\S]*?)<\/a>/gi)];
+    const items = [];
+    const seen = new Set();
+
+    for (const m of matches) {
+      const headline = decodeXmlEntities(m[1]);
+      if (!headline || headline.length < 15 || NOISE_RE.test(headline)) continue;
+      const key = headline.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+
+      const category = classifyCategory(headline, "BANKING");
+      const sector = normalizeSector(category, "BANKING");
+      items.push({
+        id: `gk-rbi-${items.length + 1}-${Math.abs(hashCode(headline)).toString(36)}`,
+        date: today,
+        pubDate: new Date().toISOString(),
+        source: "RBI",
+        sector,
+        category,
+        exams: examsFor(sector, category),
+        headline,
+        summary: "RBI press release synced from official bulletin.",
+        static_fact: pickStaticFact(category, headline),
+        source_url: url
+      });
+      if (items.length >= limit) break;
+    }
+
+    if (items.length) return items;
+  }
+  return [];
 }
 
 function parseItems(xml, feed, today) {
@@ -184,14 +233,40 @@ function buildQuizDistractors(correctFact) {
   return pool.slice(0, 3);
 }
 
+async function loadPreviousItems(outDir) {
+  try {
+    const prev = JSON.parse(await fs.readFile(path.join(outDir, "latest.json"), "utf8"));
+    return Array.isArray(prev?.items) ? prev.items : [];
+  } catch {
+    return [];
+  }
+}
+
 async function run() {
   const today = new Date().toISOString().slice(0, 10);
+  const outDir = path.resolve("data/gk");
+  const prevItems = await loadPreviousItems(outDir);
   const rawItems = [];
 
   for (const feed of FEEDS) {
-    const xml = await fetchWithRetry(feed.url, 1);
+    const xml = await fetchWithRetry(feed.url, feed.source, 1);
     if (!xml) {
+      if (feed.source === "RBI") {
+        const scraped = await fetchRbiPressReleases(feed.limit || 4, today);
+        if (scraped.length) {
+          console.log(`[ok] RBI (HTML fallback): ${scraped.length} items`);
+          rawItems.push(...scraped);
+          continue;
+        }
+      }
       console.log(`[skip] ${feed.source}`);
+      if (feed.source === "RBI" || feed.source === "PIB") {
+        const cached = prevItems.filter((it) => it.source === feed.source).slice(0, feed.limit);
+        if (cached.length) {
+          console.log(`[cache] ${feed.source}: ${cached.length} items retained`);
+          rawItems.push(...cached);
+        }
+      }
       continue;
     }
     const items = parseItems(xml, feed, today);
@@ -225,7 +300,6 @@ async function run() {
     };
   });
 
-  const outDir = path.resolve("data/gk");
   await fs.mkdir(outDir, { recursive: true });
   const payload = { date: today, items: all, quiz };
 
