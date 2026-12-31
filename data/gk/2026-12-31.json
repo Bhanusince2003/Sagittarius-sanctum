@@ -2,90 +2,6 @@
   "date": "2026-12-31",
   "items": [
     {
-      "id": "gk-upsc-1",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T14:35:18.334Z",
-      "sector": "UPSC",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL"
-      ],
-      "headline": "आईआईएमसी ने शैक्षणिक सत्र 2026-27 के लिए पीएचडी प्रवेश की घोषणा की; आवेदन 1 जनवरी से शुरू होंगे",
-      "summary": "UPSC brief synced from live feed.",
-      "static_fact": "Institutional framework, federalism, ecology & economic trade-offs.",
-      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357862"
-    },
-    {
-      "id": "gk-upsc-2",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T14:35:18.334Z",
-      "sector": "UPSC",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL"
-      ],
-      "headline": "भारत की राष्ट्रपति की नव वर्ष की पूर्व संध्या पर शुभकामनाएं",
-      "summary": "UPSC brief synced from live feed.",
-      "static_fact": "Institutional framework, federalism, ecology & economic trade-offs.",
-      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357811"
-    },
-    {
-      "id": "gk-upsc-3",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T14:35:18.334Z",
-      "sector": "UPSC",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL"
-      ],
-      "headline": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने एनडीडीटीसी (एम्स), गाजियाबाद की यात्रा के दौरान वर्ष 2026-29 के मादक द्रव्य नियंत्रण पर दृष्टि पत्र के अंतर्गत प्रगति की समीक्षा की",
-      "summary": "UPSC brief synced from live feed.",
-      "static_fact": "Institutional framework, federalism, ecology & economic trade-offs.",
-      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357847"
-    },
-    {
-      "id": "gk-upsc-4",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T14:35:18.334Z",
-      "sector": "UPSC",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL"
-      ],
-      "headline": "भारत की राष्ट्रपति भुवनेश्वर, ओड़िशा में 25वीं जनजाति राष्ट्रीय खेलकूद प्रतियोगिता के उद्घाटन समारोह में शामिल हुईं",
-      "summary": "UPSC brief synced from live feed.",
-      "static_fact": "Institutional framework, federalism, ecology & economic trade-offs.",
-      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357806"
-    },
-    {
-      "id": "gk-upsc-5",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T14:35:18.334Z",
-      "sector": "UPSC",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL"
-      ],
-      "headline": "हरियाणा एलएसए में अक्टूबर 2026 के दौरान चरखी दादरी और भिवानी सहित आसपास के क्षेत्रों में मोबाइल नेटवर्क की गुणवत्ता का ट्राई ने आकलन किया",
-      "summary": "UPSC brief synced from live feed.",
-      "static_fact": "Institutional framework, federalism, ecology & economic trade-offs.",
-      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843"
-    },
-    {
-      "id": "gk-upsc-6",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T14:35:18.334Z",
-      "sector": "UPSC",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL"
-      ],
-      "headline": "भारतीय विशिष्ट पहचान प्राधिकरण ने आधार मोबाइल ऐप के ज़रिए ईमेल एड्रेस अपडेट करने पर लगने वाले शुल्क की छूट 31 दिसंबर 2027 तक बढ़ाई",
-      "summary": "UPSC brief synced from live feed.",
-      "static_fact": "Institutional framework, federalism, ecology & economic trade-offs.",
-      "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357812"
-    },
-    {
       "id": "gk-banking-1",
       "date": "2026-12-31",
       "pubDate": "Thu, 31 Dec 2026 18:15:00",
@@ -98,9 +14,9 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "",
-      "summary": "BANKING brief synced from live feed.",
-      "static_fact": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
+      "headline": "Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final redemption of SGB 2018-19 Series-IV due on January 01, 2027",
+      "summary": "In terms of GOI notification F.No.4(22)-B(W&M)/2018 dated October 08, 2018 (SGB 2018-19 Series-IV-Issue date January 01, 2019) on Sovereign Gold Bond Scheme, the Gold Bond shall be repayable on the expiration of eight ye",
+      "static_fact": "SGB tenure is 8 years with exit option from 5th year; issued by RBI on behalf of GoI.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305"
     },
     {
@@ -116,9 +32,9 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "",
-      "summary": "BANKING brief synced from live feed.",
-      "static_fact": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
+      "headline": "Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra",
+      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 28, 2026, imposed a monetary penalty of ₹20.00 lakh (Rupees Twenty Lakh only) on Beed District Central Co-operative Bank Ltd., Maharashtra (the bank), for c",
+      "static_fact": "RBI enforces prudential/KYC norms via Banking Regulation Act, 1949 provisions.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64304"
     },
     {
@@ -134,9 +50,9 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "",
-      "summary": "BANKING brief synced from live feed.",
-      "static_fact": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
+      "headline": "Data on India’s Invisibles for Second Quarter (July-September) of 2026-27",
+      "summary": "The Reserve Bank today released data on India's invisibles as per the IMF's Balance of Payments and International Investment Position Manual (BPM6) format for July-September of 2026-27 . Ajit Prasad Deputy General Manage",
+      "static_fact": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64303"
     },
     {
@@ -152,9 +68,9 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "",
-      "summary": "BANKING brief synced from live feed.",
-      "static_fact": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
+      "headline": "Review of Ways and Means Advances to State Governments",
+      "summary": "The financial accommodation facilities extended by the Reserve Bank of India to State Governments/Union Territories (UTs) through Special Drawing Facility (SDF), Ways and Means Advances (WMA), and Overdraft (OD) were las",
+      "static_fact": "WMA & SDF are temporary liquidity facilities under Section 17(5) of the RBI Act, 1934.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
     },
     {
@@ -170,8 +86,8 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "",
-      "summary": "BANKING brief synced from live feed.",
+      "headline": "Lending and Deposit Rates of Scheduled Commercial Banks – December 2026",
+      "summary": "Data on lending and deposit rates of scheduled commercial banks (SCBs) (excluding regional rural banks and small finance banks) received during December 2026 are set out in Tables 1 to 9. Highlights: Lending Rates: The w",
       "static_fact": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64301"
     },
@@ -188,9 +104,9 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "",
-      "summary": "BANKING brief synced from live feed.",
-      "static_fact": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
+      "headline": "India’s International Investment Position (IIP), September 2026",
+      "summary": "The Reserve Bank releases the quarterly data on International Investment Position (IIP) of India, providing the stock of external assets and external liabilities as on end of the quarter, with the break-ups in terms of i",
+      "static_fact": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300"
     }
   ],
@@ -199,128 +115,96 @@
       "id": "gk-q-2026-12-31-1",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "UPSC Current + Static",
-      "question": "Based on today's UPSC brief (\"आईआईएमसी ने शैक्षणिक सत्र 2026-27 के लिए पीएचडी प्रवेश की घोषणा की; आवेदन 1 जनवरी से \"), which static anchor applies?",
+      "topic": "BANKING Current + Static",
+      "question": "Based on today's BANKING brief (\"Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final \"), which static anchor applies?",
       "options": [
-        "Institutional framework, federalism, ecology & economic trade-offs.",
+        "SGB tenure is 8 years with exit option from 5th year; issued by RBI on behalf of GoI.",
         "SEBI Act 1992 governs only commodity futures clearing",
         "Finance Commission is a statutory body under Article 356",
         "Repo rate is fixed solely by commercial bank boards"
       ],
       "answer": 0,
-      "explanation": "Institutional framework, federalism, ecology & economic trade-offs.",
+      "explanation": "SGB tenure is 8 years with exit option from 5th year; issued by RBI on behalf of GoI.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-2",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "UPSC Current + Static",
-      "question": "Based on today's UPSC brief (\"भारत की राष्ट्रपति की नव वर्ष की पूर्व संध्या पर शुभकामनाएं\"), which static anchor applies?",
+      "topic": "BANKING Current + Static",
+      "question": "Based on today's BANKING brief (\"Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative \"), which static anchor applies?",
       "options": [
-        "Institutional framework, federalism, ecology & economic trade-offs.",
         "SEBI Act 1992 governs only commodity futures clearing",
+        "RBI enforces prudential/KYC norms via Banking Regulation Act, 1949 provisions.",
         "Finance Commission is a statutory body under Article 356",
         "Repo rate is fixed solely by commercial bank boards"
       ],
-      "answer": 0,
-      "explanation": "Institutional framework, federalism, ecology & economic trade-offs.",
+      "answer": 1,
+      "explanation": "RBI enforces prudential/KYC norms via Banking Regulation Act, 1949 provisions.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-3",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "UPSC Current + Static",
-      "question": "Based on today's UPSC brief (\"केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने एनडीडीटीसी (एम्स), गाजियाबाद की या\"), which static anchor applies?",
+      "topic": "BANKING Current + Static",
+      "question": "Based on today's BANKING brief (\"Data on India’s Invisibles for Second Quarter (July-September) of 2026-27\"), which static anchor applies?",
       "options": [
-        "Institutional framework, federalism, ecology & economic trade-offs.",
         "SEBI Act 1992 governs only commodity futures clearing",
         "Finance Commission is a statutory body under Article 356",
+        "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
         "Repo rate is fixed solely by commercial bank boards"
       ],
-      "answer": 0,
-      "explanation": "Institutional framework, federalism, ecology & economic trade-offs.",
+      "answer": 2,
+      "explanation": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-4",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "UPSC Current + Static",
-      "question": "Based on today's UPSC brief (\"भारत की राष्ट्रपति भुवनेश्वर, ओड़िशा में 25वीं जनजाति राष्ट्रीय खेलकूद प्रतियोगिता के\"), which static anchor applies?",
+      "topic": "BANKING Current + Static",
+      "question": "Based on today's BANKING brief (\"Review of Ways and Means Advances to State Governments\"), which static anchor applies?",
       "options": [
-        "Institutional framework, federalism, ecology & economic trade-offs.",
         "SEBI Act 1992 governs only commodity futures clearing",
         "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards"
+        "Repo rate is fixed solely by commercial bank boards",
+        "WMA & SDF are temporary liquidity facilities under Section 17(5) of the RBI Act, 1934."
       ],
-      "answer": 0,
-      "explanation": "Institutional framework, federalism, ecology & economic trade-offs.",
+      "answer": 3,
+      "explanation": "WMA & SDF are temporary liquidity facilities under Section 17(5) of the RBI Act, 1934.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-5",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "UPSC Current + Static",
-      "question": "Based on today's UPSC brief (\"हरियाणा एलएसए में अक्टूबर 2026 के दौरान चरखी दादरी और भिवानी सहित आसपास के क्षेत्रों \"), which static anchor applies?",
+      "topic": "BANKING Current + Static",
+      "question": "Based on today's BANKING brief (\"Lending and Deposit Rates of Scheduled Commercial Banks – December 2026\"), which static anchor applies?",
       "options": [
-        "Institutional framework, federalism, ecology & economic trade-offs.",
+        "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
         "SEBI Act 1992 governs only commodity futures clearing",
         "Finance Commission is a statutory body under Article 356",
         "Repo rate is fixed solely by commercial bank boards"
       ],
       "answer": 0,
-      "explanation": "Institutional framework, federalism, ecology & economic trade-offs.",
+      "explanation": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-6",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "UPSC Current + Static",
-      "question": "Based on today's UPSC brief (\"भारतीय विशिष्ट पहचान प्राधिकरण ने आधार मोबाइल ऐप के ज़रिए ईमेल एड्रेस अपडेट करने पर ल\"), which static anchor applies?",
-      "options": [
-        "Institutional framework, federalism, ecology & economic trade-offs.",
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards"
-      ],
-      "answer": 0,
-      "explanation": "Institutional framework, federalism, ecology & economic trade-offs.",
-      "target_sec": 45
-    },
-    {
-      "id": "gk-q-2026-12-31-7",
-      "pack_id": "gk_2026-12-31",
-      "section": "general_awareness",
       "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"\"), which static anchor applies?",
+      "question": "Based on today's BANKING brief (\"India’s International Investment Position (IIP), September 2026\"), which static anchor applies?",
       "options": [
-        "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
         "SEBI Act 1992 governs only commodity futures clearing",
+        "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
         "Finance Commission is a statutory body under Article 356",
         "Repo rate is fixed solely by commercial bank boards"
       ],
-      "answer": 0,
-      "explanation": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
-      "target_sec": 45
-    },
-    {
-      "id": "gk-q-2026-12-31-8",
-      "pack_id": "gk_2026-12-31",
-      "section": "general_awareness",
-      "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"\"), which static anchor applies?",
-      "options": [
-        "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards"
-      ],
-      "answer": 0,
-      "explanation": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
+      "answer": 1,
+      "explanation": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
       "target_sec": 45
     }
   ]

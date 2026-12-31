@@ -28,23 +28,55 @@ const FALLBACK_GK = [
   }
 ];
 
+function decodeEntities(text = "") {
+  return String(text)
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&rsquo;|&lsquo;/gi, "'")
+    .replace(/&rdquo;|&ldquo;/gi, '"')
+    .replace(/&#8377;/gi, "₹")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function escapeHtml(text = "") {
+  return String(text)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 function buildFallbackQuiz(items, batchDate) {
-  return items.slice(0, 6).map((item, i) => ({
-    id: `gk-local-q-${batchDate}-${i + 1}`,
-    pack_id: `gk_${batchDate}`,
-    section: "general_awareness",
-    topic: `${item.sector || "GK"} Current + Static`,
-    question: `Based on "${(item.headline || "Current Affairs").slice(0, 85)}", which static reference links best?`,
-    options: [
-      item.static_fact || "Revise core constitutional & banking statutes.",
-      "SEBI Act 1992 governs only commodity futures clearing",
-      "Finance Commission is a statutory body under Article 356",
-      "Repo rate is fixed solely by commercial bank boards"
-    ],
-    answer: 0,
-    explanation: item.static_fact || "Core static anchor.",
-    target_sec: 45
-  }));
+  const distractors = [
+    "SEBI Act 1992 governs only commodity futures clearing",
+    "Finance Commission is a statutory body under Article 356",
+    "Repo rate is fixed solely by commercial bank boards"
+  ];
+
+  return items.slice(0, 6).map((item, i) => {
+    const correct = item.static_fact || "Revise core constitutional & banking statutes.";
+    const options = [...distractors];
+    const answer = i % 4;
+    options.splice(answer, 0, correct);
+
+    return {
+      id: `gk-local-q-${batchDate}-${i + 1}`,
+      pack_id: `gk_${batchDate}`,
+      section: "general_awareness",
+      topic: `${item.sector || "GK"} Current + Static`,
+      question: `Based on "${decodeEntities(item.headline || "Current Affairs").slice(0, 85)}", which static reference links best?`,
+      options,
+      answer,
+      explanation: correct,
+      target_sec: 45
+    };
+  });
 }
 
 export async function renderDailyGk({ manifest, containerId = "route-gk", onStartQuiz } = {}) {
@@ -81,7 +113,23 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
           }
         }
       }
-      if (loaded.length) items = loaded;
+
+      const seenKeys = new Set();
+      const deduped = [];
+      for (const row of loaded) {
+        const headline = decodeEntities(row.headline || "");
+        const summary = decodeEntities(row.summary || "");
+        const key = row.source_url || row.id || `${row.sector || ""}:${headline}`;
+        if (seenKeys.has(key)) continue;
+        seenKeys.add(key);
+        deduped.push({
+          ...row,
+          headline,
+          summary,
+          static_fact: decodeEntities(row.static_fact || "")
+        });
+      }
+      if (deduped.length) items = deduped;
     } catch {}
   }
 
@@ -113,10 +161,10 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
             .map(
               (row) => `
                 <article class="gk-item">
-                  <span class="m8-chip">${row.sector || "GENERAL"} • ${row.date || batchDate}</span>
-                  <h3>${row.headline || "Current Affairs Note"}</h3>
-                  <p>${row.summary || ""}</p>
-                  <div class="gk-static-box"><strong>Static Link:</strong> ${row.static_fact || "Revise core syllabus notes."}</div>
+                  <span class="m8-chip">${escapeHtml(row.sector || "GENERAL")} • ${escapeHtml(row.date || batchDate)}</span>
+                  <h3>${escapeHtml(row.headline || "Current Affairs Note")}</h3>
+                  <p>${escapeHtml(row.summary || "")}</p>
+                  <div class="gk-static-box"><strong>Static Link:</strong> ${escapeHtml(row.static_fact || "Revise core syllabus notes.")}</div>
                 </article>
               `
             )
