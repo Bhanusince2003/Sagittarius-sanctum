@@ -10,7 +10,7 @@ const FEEDS = [
   { url: "https://www.thehindu.com/entertainment/movies/feeder/default.rss", sector: "SSC", defaultCategory: "CULTURE_FILM", limit: 2 }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-drama|c-drama|anime|swiggy|zomato|new year's eve orders|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
 
 const CATEGORY_STATIC = {
   BANKING: "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
@@ -31,6 +31,7 @@ const CATEGORY_STATIC = {
 
 const CATEGORY_RULES = [
   { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf)\b/i },
+  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|nse|bse|stock market holiday|stocks to watch)\b/i },
   { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force)\b/i },
   { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security)\b/i },
   { category: "ENVIRONMENT", re: /\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission)\b/i },
@@ -41,8 +42,7 @@ const CATEGORY_RULES = [
   { category: "SPORTS", re: /\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl)\b/i },
   { category: "CULTURE_FILM", re: /\b(national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival)\b/i },
   { category: "INVESTMENTS", re: /\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex|stake sale|funding round)\b/i },
-  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff)\b/i },
-  { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry)\b/i },
+  { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|maldives|china|taiwan|iran)\b/i },
   { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare)\b/i }
 ];
 
@@ -121,6 +121,19 @@ function hashCode(str = "") {
   return h;
 }
 
+async function fetchWithRetry(url, retries = 1) {
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    try {
+      const res = await fetch(url, {
+        signal: AbortSignal.timeout(12000),
+        headers: { "User-Agent": "SanctumPrepBot/1.0" }
+      });
+      if (res.ok) return await res.text();
+    } catch {}
+  }
+  return "";
+}
+
 function parseItems(xml, feed, today) {
   const matches = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)];
   const parsed = [];
@@ -175,15 +188,9 @@ async function run() {
   const rawItems = [];
 
   for (const feed of FEEDS) {
-    try {
-      const res = await fetch(feed.url, {
-        signal: AbortSignal.timeout(10000),
-        headers: { "User-Agent": "SanctumPrepBot/1.0" }
-      });
-      if (!res.ok) continue;
-      const xml = await res.text();
-      rawItems.push(...parseItems(xml, feed, today));
-    } catch {}
+    const xml = await fetchWithRetry(feed.url, 1);
+    if (!xml) continue;
+    rawItems.push(...parseItems(xml, feed, today));
   }
 
   const seen = new Set();

@@ -31,7 +31,7 @@ const FALLBACK_GK = [
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-drama|c-drama|anime|swiggy|zomato|new year's eve orders|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
 
 const CATEGORIES = [
   "ALL",
@@ -98,6 +98,7 @@ function escapeHtml(text = "") {
 function inferCategory(row) {
   const text = `${row.headline || ""} ${row.summary || ""}`.toLowerCase();
   if (/\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf)\b/.test(text)) return "BANKING";
+  if (/\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|exports|imports|nse|bse|stock market holiday|stocks to watch)\b/.test(text)) return "ECONOMY";
   if (row.category && CATEGORIES.includes(String(row.category).toUpperCase())) {
     return String(row.category).toUpperCase();
   }
@@ -111,8 +112,7 @@ function inferCategory(row) {
   if (/\b(cricket|football|tennis|badminton|chess|olympic|world cup|medal|icc|fide|ipl)\b/.test(text)) return "SPORTS";
   if (/\b(national film|iffi|unesco|world heritage|gi tag)\b/.test(text)) return "CULTURE_FILM";
   if (/\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex)\b/.test(text)) return "INVESTMENTS";
-  if (/\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|exports|imports)\b/.test(text)) return "ECONOMY";
-  if (/\b(united nations|unsc|summit|bilateral|mou\b|treaty|g20|brics|asean|quad)\b/.test(text)) return "INTERNATIONAL";
+  if (/\b(united nations|unsc|summit|bilateral|mou\b|treaty|g20|brics|asean|quad|maldives|china|taiwan|iran)\b/.test(text)) return "INTERNATIONAL";
   if (/\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|welfare)\b/.test(text)) return "SCHEMES";
   return String(row.sector || "SCHEMES").toUpperCase();
 }
