@@ -7,12 +7,15 @@ import { createBookFlipController } from "./modules/book-flip-controller.js";
 import { renderProgressTree } from "./modules/progress-tree.js";
 import { renderDailyGk } from "./modules/daily-gk.js";
 import { renderBreatheReset } from "./modules/breathe-reset.js";
+import { createInterviewBoard } from "./modules/interview-board.js";
 import { renderQuestionStudio } from "./modules/question-studio.js";
 
 let prefs = prefsStore.load();
 let appManifest = { question_packs: [], gk_batches: [] };
 let bannerMounted = false;
 let module8Mounted = false;
+let interviewBoard = null;
+let interviewMounted = false;
 
 const ROUTE_PEEK_META = {
   home: {
@@ -39,6 +42,11 @@ const ROUTE_PEEK_META = {
     title: "Breathe Reset",
     desc: "1-minute calm focus timer between sections.",
     items: ["Inhale / Exhale", "60s Timer", "Section Reset"]
+  },
+  interview: {
+    title: "Interview Board",
+    desc: "CA + static questions, webcam gaze/posture cues & coach.",
+    items: ["Webcam Cues", "Follow-up Qs", "Rubric Score"]
   },
   studio: {
     title: "Studio & JSON",
@@ -156,8 +164,46 @@ function refreshDailyGk() {
   });
 }
 
+async function buildInterviewTopics() {
+  const topics = [];
+  const latestPath = appManifest?.gk_latest || appManifest?.gk_batches?.[0]?.path;
+  if (latestPath) {
+    try {
+      const res = await fetch(latestPath);
+      if (res.ok) {
+        const json = await res.json();
+        const items = Array.isArray(json) ? json : json.items || [];
+        for (const row of items.slice(0, 4)) {
+          if (row?.headline) {
+            topics.push(`Discuss today's ${row.sector || "GK"} brief: "${row.headline}" — what is the core static rule and impact?`);
+          }
+        }
+      }
+    } catch {}
+  }
+  return topics;
+}
+
+async function mountInterviewRoute(force = false) {
+  if (interviewMounted && !force) return;
+  interviewBoard = createInterviewBoard({
+    containerId: "route-interview",
+    examCode: prefs.selectedExam || "RRB_PO",
+    toast
+  });
+  const topics = await buildInterviewTopics();
+  interviewBoard.mount(topics);
+  interviewMounted = true;
+}
+
 const router = createRouter({
   onRouteChange(route) {
+    if (route !== "interview") {
+      interviewBoard?.stopCamera();
+    } else {
+      mountInterviewRoute(false);
+    }
+
     if (route === "studio") {
       if (!canManageQuestions(prefs)) {
         router.navigate("home");
@@ -197,6 +243,7 @@ function showShell() {
 }
 
 function showAuth() {
+  interviewBoard?.stopCamera();
   document.getElementById("app-shell")?.classList.add("is-hidden");
   document.getElementById("auth-view")?.classList.remove("is-hidden");
 }
@@ -255,6 +302,9 @@ async function boot() {
     syncBannerTarget(e.target.value);
     refreshBookshelf();
     refreshProgressTree();
+    if (interviewMounted) {
+      mountInterviewRoute(true);
+    }
     toast(`Target switched to ${e.target.value.replaceAll("_", " ")}`);
   });
 
