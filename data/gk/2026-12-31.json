@@ -2,10 +2,11 @@
   "date": "2026-12-31",
   "items": [
     {
-      "id": "gk-banking-1",
+      "id": "gk-investments-1-sokghp",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 18:15:00",
+      "pubDate": "Fri, 01 Jan 2027 00:11:36 +0530",
       "sector": "BANKING",
+      "category": "INVESTMENTS",
       "exams": [
         "RBI",
         "NABARD",
@@ -14,16 +15,17 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final redemption of SGB 2018-19 Series-IV due on January 01, 2027",
-      "summary": "In terms of GOI notification F.No.4(22)-B(W&M)/2018 dated October 08, 2018 (SGB 2018-19 Series-IV-Issue date January 01, 2019) on Sovereign Gold Bond Scheme, the Gold Bond shall be repayable on the expiration of eight ye",
-      "static_fact": "SGB tenure is 8 years with exit option from 5th year; issued by RBI on behalf of GoI.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305"
+      "headline": "Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?",
+      "summary": "According to the holiday calendars released by the NSE and BSE, the exchanges will remain closed for regular trading on the following 10 weekdays in 2027.",
+      "static_fact": "FDI flows via automatic or government route under FEMA 1999 & DPIIT sector caps.",
+      "source_url": "https://www.ndtvprofit.com/markets/stock-market-holiday-tomorrow-are-bse-and-nse-closed-on-january-1-new-years-day-12525934#publisher=newsstand"
     },
     {
-      "id": "gk-banking-2",
+      "id": "gk-investments-2-f0za7r",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 18:10:00",
+      "pubDate": "Fri, 01 Jan 2027 00:00:01 +0530",
       "sector": "BANKING",
+      "category": "INVESTMENTS",
       "exams": [
         "RBI",
         "NABARD",
@@ -32,82 +34,106 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra",
-      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 28, 2026, imposed a monetary penalty of ₹20.00 lakh (Rupees Twenty Lakh only) on Beed District Central Co-operative Bank Ltd., Maharashtra (the bank), for c",
-      "static_fact": "RBI enforces prudential/KYC norms via Banking Regulation Act, 1949 provisions.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64304"
+      "headline": "Stocks To Watch Today: Petronet LNG, Larsen & Tourbo, NCC, Indian Bank, Spicejet And Punjab National Bank",
+      "summary": "Here's a look at stocks that are likely to be in focus during the trading session on Friday.",
+      "static_fact": "FDI flows via automatic or government route under FEMA 1999 & DPIIT sector caps.",
+      "source_url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-petronet-lng-larsen-tourbo-ncc-indian-bank-spicejet-and-punjab-national-bank-12536251#publisher=newsstand"
     },
     {
-      "id": "gk-banking-3",
+      "id": "gk-international-1-r0c7y9",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 17:55:00",
-      "sector": "BANKING",
+      "pubDate": "Fri, 01 Jan 2027 00:56:29 +0530",
+      "sector": "UPSC",
+      "category": "INTERNATIONAL",
       "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
       ],
-      "headline": "Data on India’s Invisibles for Second Quarter (July-September) of 2026-27",
-      "summary": "The Reserve Bank today released data on India's invisibles as per the IMF's Balance of Payments and International Investment Position Manual (BPM6) format for July-September of 2026-27 . Ajit Prasad Deputy General Manage",
-      "static_fact": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64303"
+      "headline": "Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at India",
+      "summary": "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
+      "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+      "source_url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece"
     },
     {
-      "id": "gk-banking-4",
+      "id": "gk-international-2-wjp3io",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 17:45:00",
-      "sector": "BANKING",
+      "pubDate": "Fri, 01 Jan 2027 00:51:17 +0530",
+      "sector": "UPSC",
+      "category": "INTERNATIONAL",
       "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
       ],
-      "headline": "Review of Ways and Means Advances to State Governments",
-      "summary": "The financial accommodation facilities extended by the Reserve Bank of India to State Governments/Union Territories (UTs) through Special Drawing Facility (SDF), Ways and Means Advances (WMA), and Overdraft (OD) were las",
-      "static_fact": "WMA & SDF are temporary liquidity facilities under Section 17(5) of the RBI Act, 1934.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
+      "headline": "New Year celebrations LIVE: India rings in 2027",
+      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+      "source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
     },
     {
-      "id": "gk-banking-5",
+      "id": "gk-sports-1-bxufow",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 17:35:00",
-      "sector": "BANKING",
+      "pubDate": "Fri, 01 Jan 2027 00:07:37 +0530",
+      "sector": "SSC",
+      "category": "SPORTS",
       "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
+        "SSC_CGL",
+        "SSC_CHSL",
+        "RRB_PO"
       ],
-      "headline": "Lending and Deposit Rates of Scheduled Commercial Banks – December 2026",
-      "summary": "Data on lending and deposit rates of scheduled commercial banks (SCBs) (excluding regional rural banks and small finance banks) received during December 2026 are set out in Tables 1 to 9. Highlights: Lending Rates: The w",
-      "static_fact": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64301"
+      "headline": "‘King’ Carlsen and drama remain inseparable",
+      "summary": "SPORTS update synced from live feed.",
+      "static_fact": "Track host venue, governing federation, trophy format & major records.",
+      "source_url": "https://www.thehindu.com/sport/king-carlsen-and-drama-remain-inseparable/article71877796.ece"
     },
     {
-      "id": "gk-banking-6",
+      "id": "gk-sports-2-fjs7a0",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 17:30:00",
-      "sector": "BANKING",
+      "pubDate": "Fri, 01 Jan 2027 00:07:12 +0530",
+      "sector": "SSC",
+      "category": "SPORTS",
       "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
+        "SSC_CGL",
+        "SSC_CHSL",
+        "RRB_PO"
       ],
-      "headline": "India’s International Investment Position (IIP), September 2026",
-      "summary": "The Reserve Bank releases the quarterly data on International Investment Position (IIP) of India, providing the stock of external assets and external liabilities as on end of the quarter, with the break-ups in terms of i",
-      "static_fact": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300"
+      "headline": "An unfortunate end to Bodhana’s extraordinary run",
+      "summary": "SPORTS update synced from live feed.",
+      "static_fact": "Track host venue, governing federation, trophy format & major records.",
+      "source_url": "https://www.thehindu.com/sport/an-unfortunate-end-to-bodhanas-extraordinary-run/article71877799.ece"
+    },
+    {
+      "id": "gk-culture_film-1-6q5e8u",
+      "date": "2026-12-31",
+      "pubDate": "Thu, 31 Dec 2026 14:52:05 +0530",
+      "sector": "SSC",
+      "category": "CULTURE_FILM",
+      "exams": [
+        "SSC_CGL",
+        "SSC_CHSL",
+        "RRB_PO"
+      ],
+      "headline": "Best K-Dramas of 2026: ‘100 Days Of Deception,’ ‘Teach You A Lesson,’ ‘Make Me Tingle,’ and more",
+      "summary": "From period dramas and political thrillers holding their ground to messy romances and old-school action finding new fans, we round up the best K-Dramas of 2026 across genres (at least the ones streaming in India)",
+      "static_fact": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
+      "source_url": "https://www.thehindu.com/entertainment/movies/best-k-dramas-2026-100-days-of-deception-jinyoung-teach-you-a-lesson-gong-yoo-song-hye-kyo-tantara-kdrama/article71875346.ece"
+    },
+    {
+      "id": "gk-culture_film-2-4vddw",
+      "date": "2026-12-31",
+      "pubDate": "Thu, 31 Dec 2026 12:38:29 +0530",
+      "sector": "SSC",
+      "category": "CULTURE_FILM",
+      "exams": [
+        "SSC_CGL",
+        "SSC_CHSL",
+        "RRB_PO"
+      ],
+      "headline": "The 15 Best International Films of 2026",
+      "summary": "A year of audacious visions and unforgettable storytelling, distilled into the 15 films from around the world that defined 2026",
+      "static_fact": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
+      "source_url": "https://www.thehindu.com/entertainment/movies/the-15-best-international-films-of-2026/article71867624.ece"
     }
   ],
   "quiz": [
@@ -115,96 +141,128 @@
       "id": "gk-q-2026-12-31-1",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final \"), which static anchor applies?",
+      "topic": "INVESTMENTS • BANKING",
+      "question": "Based on today's INVESTMENTS brief (\"Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?\"), which static anchor applies?",
       "options": [
-        "SGB tenure is 8 years with exit option from 5th year; issued by RBI on behalf of GoI.",
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards"
+        "FDI flows via automatic or government route under FEMA 1999 & DPIIT sector caps.",
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 0,
-      "explanation": "SGB tenure is 8 years with exit option from 5th year; issued by RBI on behalf of GoI.",
+      "explanation": "FDI flows via automatic or government route under FEMA 1999 & DPIIT sector caps.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-2",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative \"), which static anchor applies?",
+      "topic": "INVESTMENTS • BANKING",
+      "question": "Based on today's INVESTMENTS brief (\"Stocks To Watch Today: Petronet LNG, Larsen & Tourbo, NCC, Indian Bank, Spicejet And \"), which static anchor applies?",
       "options": [
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "RBI enforces prudential/KYC norms via Banking Regulation Act, 1949 provisions.",
-        "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards"
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "FDI flows via automatic or government route under FEMA 1999 & DPIIT sector caps.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 1,
-      "explanation": "RBI enforces prudential/KYC norms via Banking Regulation Act, 1949 provisions.",
+      "explanation": "FDI flows via automatic or government route under FEMA 1999 & DPIIT sector caps.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-3",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"Data on India’s Invisibles for Second Quarter (July-September) of 2026-27\"), which static anchor applies?",
+      "topic": "INTERNATIONAL • UPSC",
+      "question": "Based on today's INTERNATIONAL brief (\"Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at\"), which static anchor applies?",
       "options": [
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "Finance Commission is a statutory body under Article 356",
-        "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
-        "Repo rate is fixed solely by commercial bank boards"
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 2,
-      "explanation": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
+      "explanation": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-4",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"Review of Ways and Means Advances to State Governments\"), which static anchor applies?",
+      "topic": "INTERNATIONAL • UPSC",
+      "question": "Based on today's INTERNATIONAL brief (\"New Year celebrations LIVE: India rings in 2027\"), which static anchor applies?",
       "options": [
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards",
-        "WMA & SDF are temporary liquidity facilities under Section 17(5) of the RBI Act, 1934."
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter.",
+        "Track organization HQ, founding year, member count & India's bilateral/multilateral role."
       ],
       "answer": 3,
-      "explanation": "WMA & SDF are temporary liquidity facilities under Section 17(5) of the RBI Act, 1934.",
+      "explanation": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-5",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"Lending and Deposit Rates of Scheduled Commercial Banks – December 2026\"), which static anchor applies?",
+      "topic": "SPORTS • SSC",
+      "question": "Based on today's SPORTS brief (\"‘King’ Carlsen and drama remain inseparable\"), which static anchor applies?",
       "options": [
-        "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards"
+        "Track host venue, governing federation, trophy format & major records.",
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 0,
-      "explanation": "RBI Act 1934, MPC 6 members, LAF corridor & priority sector norms.",
+      "explanation": "Track host venue, governing federation, trophy format & major records.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2026-12-31-6",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "BANKING Current + Static",
-      "question": "Based on today's BANKING brief (\"India’s International Investment Position (IIP), September 2026\"), which static anchor applies?",
+      "topic": "SPORTS • SSC",
+      "question": "Based on today's SPORTS brief (\"An unfortunate end to Bodhana’s extraordinary run\"), which static anchor applies?",
       "options": [
-        "SEBI Act 1992 governs only commodity futures clearing",
-        "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
-        "Finance Commission is a statutory body under Article 356",
-        "Repo rate is fixed solely by commercial bank boards"
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Track host venue, governing federation, trophy format & major records.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 1,
-      "explanation": "BoP & IIP follow IMF BPM6 standards; invisibles cover services, income & transfers.",
+      "explanation": "Track host venue, governing federation, trophy format & major records.",
+      "target_sec": 45
+    },
+    {
+      "id": "gk-q-2026-12-31-7",
+      "pack_id": "gk_2026-12-31",
+      "section": "general_awareness",
+      "topic": "CULTURE_FILM • SSC",
+      "question": "Based on today's CULTURE_FILM brief (\"Best K-Dramas of 2026: ‘100 Days Of Deception,’ ‘Teach You A Lesson,’ ‘Make Me Tingle\"), which static anchor applies?",
+      "options": [
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
+        "Repo rate is fixed independently by commercial bank boards every quarter."
+      ],
+      "answer": 2,
+      "explanation": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
+      "target_sec": 45
+    },
+    {
+      "id": "gk-q-2026-12-31-8",
+      "pack_id": "gk_2026-12-31",
+      "section": "general_awareness",
+      "topic": "CULTURE_FILM • SSC",
+      "question": "Based on today's CULTURE_FILM brief (\"The 15 Best International Films of 2026\"), which static anchor applies?",
+      "options": [
+        "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+        "Finance Commission is a statutory body constituted under Article 356.",
+        "Repo rate is fixed independently by commercial bank boards every quarter.",
+        "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags."
+      ],
+      "answer": 3,
+      "explanation": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
       "target_sec": 45
     }
   ]

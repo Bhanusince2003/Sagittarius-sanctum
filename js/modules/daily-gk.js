@@ -31,6 +31,8 @@ const FALLBACK_GK = [
   }
 ];
 
+const NOISE_RE = /\b(movie review|box office|k-drama|c-drama|anime|swiggy|zomato|new year's eve orders|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+
 const CATEGORIES = [
   "ALL",
   "BANKING",
@@ -94,32 +96,32 @@ function escapeHtml(text = "") {
 }
 
 function inferCategory(row) {
+  const text = `${row.headline || ""} ${row.summary || ""}`.toLowerCase();
+  if (/\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf)\b/.test(text)) return "BANKING";
   if (row.category && CATEGORIES.includes(String(row.category).toUpperCase())) {
     return String(row.category).toUpperCase();
   }
-  const text = `${row.headline || ""} ${row.summary || ""}`.toLowerCase();
-  if (/\b(exercise|drdo|missile|naval|army|air force|submarine|defence|defense)\b/.test(text)) return "DEFENCE";
-  if (/\b(isro|space|satellite|ai\b|quantum|biotech|semiconductor|cyber)\b/.test(text)) return "SCIENCE_TECH";
-  if (/\b(ramsar|wetland|climate|cop\d+|emission|renewable|biodiversity|tiger|forest)\b/.test(text)) return "ENVIRONMENT";
-  if (/\b(index|ranking|report|survey|outlook|ease of doing)\b/.test(text)) return "REPORTS_INDICES";
-  if (/\b(book|author|memoir|world .* day|national .* day|theme of)\b/.test(text)) return "BOOKS_DAYS";
-  if (/\b(appoint|takes charge|assume charge|ceo|md\b|chairman|governor|director general)\b/.test(text)) return "APPOINTMENTS";
+  if (/\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|indian navy|indian army|air force)\b/.test(text)) return "DEFENCE";
+  if (/\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence)\b/.test(text)) return "SCIENCE_TECH";
+  if (/\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve)\b/.test(text)) return "ENVIRONMENT";
+  if (/\b(index|ranking|survey|economic outlook|ease of doing business)\b/.test(text)) return "REPORTS_INDICES";
+  if (/\b(authored|memoir|world .* day|national .* day)\b/.test(text)) return "BOOKS_DAYS";
+  if (/\b(appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general)\b/.test(text)) return "APPOINTMENTS";
   if (/\b(award|prize|nobel|bharat ratna|padma|honour|laureate)\b/.test(text)) return "AWARDS";
-  if (/\b(cricket|football|tennis|badminton|chess|olympic|world cup|medal|icc|fide)\b/.test(text)) return "SPORTS";
-  if (/\b(film|movie|cinema|iffi|unesco|heritage|festival|gi tag)\b/.test(text)) return "CULTURE_FILM";
-  if (/\b(invest|fdi|stake|funding|bond|sgb|acquisition|merger|capex)\b/.test(text)) return "INVESTMENTS";
-  if (/\b(gdp|inflation|cpi|wpi|fiscal|gst|budget|tax|export|import)\b/.test(text)) return "ECONOMY";
-  if (/\b(un\b|summit|bilateral|mou\b|treaty|g20|brics|asean|quad)\b/.test(text)) return "INTERNATIONAL";
+  if (/\b(cricket|football|tennis|badminton|chess|olympic|world cup|medal|icc|fide|ipl)\b/.test(text)) return "SPORTS";
+  if (/\b(national film|iffi|unesco|world heritage|gi tag)\b/.test(text)) return "CULTURE_FILM";
+  if (/\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex)\b/.test(text)) return "INVESTMENTS";
+  if (/\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|exports|imports)\b/.test(text)) return "ECONOMY";
+  if (/\b(united nations|unsc|summit|bilateral|mou\b|treaty|g20|brics|asean|quad)\b/.test(text)) return "INTERNATIONAL";
   if (/\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|welfare)\b/.test(text)) return "SCHEMES";
-  if (/\b(rbi|repo|mpc|bank|npa|sebi|nabard|irdai|liquidity)\b/.test(text)) return "BANKING";
   return String(row.sector || "SCHEMES").toUpperCase();
 }
 
 function buildFallbackQuiz(items, batchDate) {
   const distractors = [
-    "SEBI Act 1992 governs only commodity futures clearing",
-    "Finance Commission is a statutory body under Article 356",
-    "Repo rate is fixed solely by commercial bank boards"
+    "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
+    "Finance Commission is a statutory body constituted under Article 356.",
+    "Repo rate is fixed independently by commercial bank boards every quarter."
   ];
 
   return items.slice(0, 6).map((item, i) => {
@@ -182,6 +184,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
       for (const row of loaded) {
         const headline = decodeEntities(row.headline || "");
         const summary = decodeEntities(row.summary || "");
+        if (NOISE_RE.test(`${headline} ${summary}`)) continue;
         const key = row.source_url || row.id || `${row.sector || ""}:${headline}`;
         if (seenKeys.has(key)) continue;
         seenKeys.add(key);
