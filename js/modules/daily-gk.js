@@ -2,6 +2,7 @@ const FALLBACK_GK = [
   {
     id: "gk-1",
     date: "2026-12-30",
+    source: "RBI",
     sector: "BANKING",
     category: "BANKING",
     exams: ["RBI", "NABARD", "IBPS_PO", "SBI_PO"],
@@ -12,6 +13,7 @@ const FALLBACK_GK = [
   {
     id: "gk-2",
     date: "2026-12-30",
+    source: "PIB",
     sector: "SSC",
     category: "SCHEMES",
     exams: ["SSC_CGL", "SSC_CHSL", "SSC_CPO"],
@@ -22,6 +24,7 @@ const FALLBACK_GK = [
   {
     id: "gk-3",
     date: "2026-12-30",
+    source: "PIB",
     sector: "UPSC",
     category: "ENVIRONMENT",
     exams: ["UPSC_PRELIMS", "NABARD"],
@@ -31,7 +34,7 @@ const FALLBACK_GK = [
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
 
 const CATEGORIES = [
   "ALL",
@@ -102,7 +105,7 @@ function inferCategory(row) {
   if (row.category && CATEGORIES.includes(String(row.category).toUpperCase())) {
     return String(row.category).toUpperCase();
   }
-  if (/\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|indian navy|indian army|air force)\b/.test(text)) return "DEFENCE";
+  if (/\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|indian navy|indian army|air force|security operations|terrorists)\b/.test(text)) return "DEFENCE";
   if (/\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence)\b/.test(text)) return "SCIENCE_TECH";
   if (/\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve)\b/.test(text)) return "ENVIRONMENT";
   if (/\b(index|ranking|survey|economic outlook|ease of doing business)\b/.test(text)) return "REPORTS_INDICES";
@@ -239,7 +242,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
                   .map(
                     (row) => `
                       <article class="gk-item">
-                        <span class="m8-chip">${escapeHtml(CATEGORY_LABELS[row.category] || row.category || "GENERAL")} • ${escapeHtml(row.sector || "GENERAL")} • ${escapeHtml(row.date || batchDate)}</span>
+                        <span class="m8-chip">${escapeHtml(CATEGORY_LABELS[row.category] || row.category || "GENERAL")} • ${escapeHtml(row.source || row.sector || "GENERAL")} • ${escapeHtml(row.date || batchDate)}</span>
                         <h3>${escapeHtml(row.headline || "Current Affairs Note")}</h3>
                         <p>${escapeHtml(row.summary || "")}</p>
                         <div class="gk-static-box"><strong>Static Link:</strong> ${escapeHtml(row.static_fact || "Revise core syllabus notes.")}</div>

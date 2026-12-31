@@ -2,15 +2,15 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const FEEDS = [
-  { url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", sector: "UPSC", defaultCategory: "SCHEMES", limit: 4 },
-  { url: "https://rbi.org.in/pressreleases_rss.xml", sector: "BANKING", defaultCategory: "BANKING", limit: 3 },
-  { url: "https://feeds.feedburner.com/ndtvprofit-latest", sector: "BANKING", defaultCategory: "INVESTMENTS", limit: 2 },
-  { url: "https://www.thehindu.com/news/international/feeder/default.rss", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 2 },
-  { url: "https://www.thehindu.com/sport/feeder/default.rss", sector: "SSC", defaultCategory: "SPORTS", limit: 2 },
-  { url: "https://www.thehindu.com/entertainment/movies/feeder/default.rss", sector: "SSC", defaultCategory: "CULTURE_FILM", limit: 2 }
+  { url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", source: "PIB", sector: "UPSC", defaultCategory: "SCHEMES", limit: 5 },
+  { url: "https://rbi.org.in/pressreleases_rss.xml", source: "RBI", sector: "BANKING", defaultCategory: "BANKING", limit: 4 },
+  { url: "https://feeds.feedburner.com/ndtvprofit-latest", source: "NDTV Profit", sector: "BANKING", defaultCategory: "INVESTMENTS", limit: 2 },
+  { url: "https://www.thehindu.com/news/international/feeder/default.rss", source: "TH-Intl", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 2 },
+  { url: "https://www.thehindu.com/sport/feeder/default.rss", source: "TH-Sport", sector: "SSC", defaultCategory: "SPORTS", limit: 2 },
+  { url: "https://www.thehindu.com/entertainment/movies/feeder/default.rss", source: "TH-Culture", sector: "SSC", defaultCategory: "CULTURE_FILM", limit: 2 }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
 
 const CATEGORY_STATIC = {
   BANKING: "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
@@ -32,7 +32,7 @@ const CATEGORY_STATIC = {
 const CATEGORY_RULES = [
   { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf)\b/i },
   { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|nse|bse|stock market holiday|stocks to watch)\b/i },
-  { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force)\b/i },
+  { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force|security operations|terrorists)\b/i },
   { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security)\b/i },
   { category: "ENVIRONMENT", re: /\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission)\b/i },
   { category: "REPORTS_INDICES", re: /\b(index|ranking|survey|economic outlook|ease of doing business|global report)\b/i },
@@ -158,6 +158,7 @@ function parseItems(xml, feed, today) {
       id: `gk-${category.toLowerCase()}-${parsed.length + 1}-${Math.abs(hashCode(link || headline)).toString(36)}`,
       date: today,
       pubDate,
+      source: feed.source || feed.sector,
       sector,
       category,
       exams: examsFor(sector, category),
@@ -189,8 +190,13 @@ async function run() {
 
   for (const feed of FEEDS) {
     const xml = await fetchWithRetry(feed.url, 1);
-    if (!xml) continue;
-    rawItems.push(...parseItems(xml, feed, today));
+    if (!xml) {
+      console.log(`[skip] ${feed.source}`);
+      continue;
+    }
+    const items = parseItems(xml, feed, today);
+    console.log(`[ok] ${feed.source}: ${items.length} items`);
+    rawItems.push(...items);
   }
 
   const seen = new Set();

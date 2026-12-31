@@ -5,6 +5,7 @@
       "id": "gk-economy-1-sokghp",
       "date": "2026-12-31",
       "pubDate": "Fri, 01 Jan 2027 00:11:36 +0530",
+      "source": "NDTV Profit",
       "sector": "BANKING",
       "category": "ECONOMY",
       "exams": [
@@ -24,6 +25,7 @@
       "id": "gk-economy-2-f0za7r",
       "date": "2026-12-31",
       "pubDate": "Fri, 01 Jan 2027 00:00:01 +0530",
+      "source": "NDTV Profit",
       "sector": "BANKING",
       "category": "ECONOMY",
       "exams": [
@@ -43,6 +45,7 @@
       "id": "gk-international-1-r0c7y9",
       "date": "2026-12-31",
       "pubDate": "Fri, 01 Jan 2027 00:56:29 +0530",
+      "source": "TH-Intl",
       "sector": "UPSC",
       "category": "INTERNATIONAL",
       "exams": [
@@ -56,11 +59,12 @@
       "source_url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece"
     },
     {
-      "id": "gk-international-2-xi0vle",
+      "id": "gk-defence-2-xi0vle",
       "date": "2026-12-31",
       "pubDate": "Thu, 31 Dec 2026 23:13:44 +0530",
+      "source": "TH-Intl",
       "sector": "UPSC",
-      "category": "INTERNATIONAL",
+      "category": "DEFENCE",
       "exams": [
         "UPSC_PRELIMS",
         "SSC_CGL",
@@ -68,13 +72,14 @@
       ],
       "headline": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
       "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
-      "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+      "static_fact": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
       "source_url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
     },
     {
       "id": "gk-sports-1-bxufow",
       "date": "2026-12-31",
       "pubDate": "Fri, 01 Jan 2027 00:07:37 +0530",
+      "source": "TH-Sport",
       "sector": "SSC",
       "category": "SPORTS",
       "exams": [
@@ -91,6 +96,7 @@
       "id": "gk-sports-2-fjs7a0",
       "date": "2026-12-31",
       "pubDate": "Fri, 01 Jan 2027 00:07:12 +0530",
+      "source": "TH-Sport",
       "sector": "SSC",
       "category": "SPORTS",
       "exams": [
@@ -104,9 +110,10 @@
       "source_url": "https://www.thehindu.com/sport/an-unfortunate-end-to-bodhanas-extraordinary-run/article71877799.ece"
     },
     {
-      "id": "gk-culture_film-1-4vddw",
+      "id": "gk-culture_film-1-tepppo",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 12:38:29 +0530",
+      "pubDate": "Thu, 31 Dec 2026 09:39:40 +0530",
+      "source": "TH-Culture",
       "sector": "SSC",
       "category": "CULTURE_FILM",
       "exams": [
@@ -114,15 +121,16 @@
         "SSC_CHSL",
         "RRB_PO"
       ],
-      "headline": "The 15 Best International Films of 2026",
-      "summary": "A year of audacious visions and unforgettable storytelling, distilled into the 15 films from around the world that defined 2026",
+      "headline": "Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance",
+      "summary": "Following the release of ‘Can This Love Be Translated?,’ actor Kim Seon-ho reflects on what it takes to be a romantic lead, preparing to play a polyglot, and his chemistry with co-star Go Youn-jung",
       "static_fact": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
-      "source_url": "https://www.thehindu.com/entertainment/movies/the-15-best-international-films-of-2026/article71867624.ece"
+      "source_url": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece"
     },
     {
-      "id": "gk-culture_film-2-qqdzos",
+      "id": "gk-culture_film-2-laz7pu",
       "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 11:18:30 +0530",
+      "pubDate": "Wed, 30 Dec 2026 22:06:28 +0530",
+      "source": "TH-Culture",
       "sector": "SSC",
       "category": "CULTURE_FILM",
       "exams": [
@@ -130,10 +138,10 @@
         "SSC_CHSL",
         "RRB_PO"
       ],
-      "headline": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
-      "summary": "2026 was a drought year for Malayalam cinema with few decent titles to make a top 10 list. Yet, once in a while, the industry managed to throw up gems which will stand the test of time",
+      "headline": "Biopic will be made on Sharad Pawar, party reveals first look",
+      "summary": "According to the NCP-SP, the initiative was led by the party’s State Vice-President Dr. Ashatai Mirage and the film will be directed by Nilesh Jalamkar",
       "static_fact": "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags.",
-      "source_url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece"
+      "source_url": "https://www.thehindu.com/entertainment/movies/ncp-sp-chief-sharad-pawars-official-biopic-announced-supriya-sule-unveils-first-look/article71872192.ece"
     }
   ],
   "quiz": [
@@ -189,16 +197,16 @@
       "id": "gk-q-2026-12-31-4",
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
-      "topic": "INTERNATIONAL • UPSC",
-      "question": "Based on today's INTERNATIONAL brief (\"23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Arm\"), which static anchor applies?",
+      "topic": "DEFENCE • UPSC",
+      "question": "Based on today's DEFENCE brief (\"23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Arm\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
         "Repo rate is fixed independently by commercial bank boards every quarter.",
-        "Track organization HQ, founding year, member count & India's bilateral/multilateral role."
+        "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform."
       ],
       "answer": 3,
-      "explanation": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+      "explanation": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
       "target_sec": 45
     },
     {
@@ -238,7 +246,7 @@
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
       "topic": "CULTURE_FILM • SSC",
-      "question": "Based on today's CULTURE_FILM brief (\"The 15 Best International Films of 2026\"), which static anchor applies?",
+      "question": "Based on today's CULTURE_FILM brief (\"Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
@@ -254,7 +262,7 @@
       "pack_id": "gk_2026-12-31",
       "section": "general_awareness",
       "topic": "CULTURE_FILM • SSC",
-      "question": "Based on today's CULTURE_FILM brief (\"Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more\"), which static anchor applies?",
+      "question": "Based on today's CULTURE_FILM brief (\"Biopic will be made on Sharad Pawar, party reveals first look\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
