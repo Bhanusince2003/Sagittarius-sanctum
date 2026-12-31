@@ -3,6 +3,7 @@ const FALLBACK_GK = [
     id: "gk-1",
     date: "2026-12-30",
     sector: "BANKING",
+    category: "BANKING",
     exams: ["RBI", "NABARD", "IBPS_PO", "SBI_PO"],
     headline: "RBI Liquidity & Repo Framework Review",
     summary: "Standing Deposit Facility and LAF corridor adjustments keep overnight rates anchored.",
@@ -12,6 +13,7 @@ const FALLBACK_GK = [
     id: "gk-2",
     date: "2026-12-30",
     sector: "SSC",
+    category: "SCHEMES",
     exams: ["SSC_CGL", "SSC_CHSL", "SSC_CPO"],
     headline: "Parliamentary Committees & Budget Scrutiny",
     summary: "Department-related standing committees review demand for grants before session votes.",
@@ -21,12 +23,51 @@ const FALLBACK_GK = [
     id: "gk-3",
     date: "2026-12-30",
     sector: "UPSC",
+    category: "ENVIRONMENT",
     exams: ["UPSC_PRELIMS", "NABARD"],
     headline: "Wetland Conservation & Ramsar Buffer Zones",
     summary: "Eco-sensitive catchment rules aim to curb siltation and preserve migratory habitats.",
     static_fact: "Ramsar Convention was adopted in 1971; Montreux Record tracks ecological change."
   }
 ];
+
+const CATEGORIES = [
+  "ALL",
+  "BANKING",
+  "ECONOMY",
+  "SCHEMES",
+  "INTERNATIONAL",
+  "INVESTMENTS",
+  "APPOINTMENTS",
+  "DEFENCE",
+  "SCIENCE_TECH",
+  "ENVIRONMENT",
+  "REPORTS_INDICES",
+  "BOOKS_DAYS",
+  "AWARDS",
+  "SPORTS",
+  "CULTURE_FILM",
+  "STATES"
+];
+
+const CATEGORY_LABELS = {
+  ALL: "All Categories",
+  BANKING: "Banking",
+  ECONOMY: "Economy & Budget",
+  SCHEMES: "Ministries & Schemes",
+  INTERNATIONAL: "International Affairs",
+  INVESTMENTS: "Investments & M&A",
+  APPOINTMENTS: "Appointments & Charge",
+  DEFENCE: "Defence & Exercises",
+  SCIENCE_TECH: "Science, Space & Tech",
+  ENVIRONMENT: "Environment & Climate",
+  REPORTS_INDICES: "Reports & Indices",
+  BOOKS_DAYS: "Books & Important Days",
+  AWARDS: "Awards & Honours",
+  SPORTS: "Sports",
+  CULTURE_FILM: "Culture & Film",
+  STATES: "State News"
+};
 
 function decodeEntities(text = "") {
   return String(text)
@@ -52,6 +93,28 @@ function escapeHtml(text = "") {
     .replace(/'/g, "&#39;");
 }
 
+function inferCategory(row) {
+  if (row.category && CATEGORIES.includes(String(row.category).toUpperCase())) {
+    return String(row.category).toUpperCase();
+  }
+  const text = `${row.headline || ""} ${row.summary || ""}`.toLowerCase();
+  if (/\b(exercise|drdo|missile|naval|army|air force|submarine|defence|defense)\b/.test(text)) return "DEFENCE";
+  if (/\b(isro|space|satellite|ai\b|quantum|biotech|semiconductor|cyber)\b/.test(text)) return "SCIENCE_TECH";
+  if (/\b(ramsar|wetland|climate|cop\d+|emission|renewable|biodiversity|tiger|forest)\b/.test(text)) return "ENVIRONMENT";
+  if (/\b(index|ranking|report|survey|outlook|ease of doing)\b/.test(text)) return "REPORTS_INDICES";
+  if (/\b(book|author|memoir|world .* day|national .* day|theme of)\b/.test(text)) return "BOOKS_DAYS";
+  if (/\b(appoint|takes charge|assume charge|ceo|md\b|chairman|governor|director general)\b/.test(text)) return "APPOINTMENTS";
+  if (/\b(award|prize|nobel|bharat ratna|padma|honour|laureate)\b/.test(text)) return "AWARDS";
+  if (/\b(cricket|football|tennis|badminton|chess|olympic|world cup|medal|icc|fide)\b/.test(text)) return "SPORTS";
+  if (/\b(film|movie|cinema|iffi|unesco|heritage|festival|gi tag)\b/.test(text)) return "CULTURE_FILM";
+  if (/\b(invest|fdi|stake|funding|bond|sgb|acquisition|merger|capex)\b/.test(text)) return "INVESTMENTS";
+  if (/\b(gdp|inflation|cpi|wpi|fiscal|gst|budget|tax|export|import)\b/.test(text)) return "ECONOMY";
+  if (/\b(un\b|summit|bilateral|mou\b|treaty|g20|brics|asean|quad)\b/.test(text)) return "INTERNATIONAL";
+  if (/\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|welfare)\b/.test(text)) return "SCHEMES";
+  if (/\b(rbi|repo|mpc|bank|npa|sebi|nabard|irdai|liquidity)\b/.test(text)) return "BANKING";
+  return String(row.sector || "SCHEMES").toUpperCase();
+}
+
 function buildFallbackQuiz(items, batchDate) {
   const distractors = [
     "SEBI Act 1992 governs only commodity futures clearing",
@@ -69,7 +132,7 @@ function buildFallbackQuiz(items, batchDate) {
       id: `gk-local-q-${batchDate}-${i + 1}`,
       pack_id: `gk_${batchDate}`,
       section: "general_awareness",
-      topic: `${item.sector || "GK"} Current + Static`,
+      topic: `${item.category || item.sector || "GK"} Current + Static`,
       question: `Based on "${decodeEntities(item.headline || "Current Affairs").slice(0, 85)}", which static reference links best?`,
       options,
       answer,
@@ -83,7 +146,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
   const host = document.getElementById(containerId);
   if (!host) return;
 
-  let items = [...FALLBACK_GK];
+  let items = FALLBACK_GK.map((row) => ({ ...row, category: inferCategory(row) }));
   let quiz = [];
   let batchDate = new Date().toISOString().slice(0, 10);
 
@@ -122,12 +185,14 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         const key = row.source_url || row.id || `${row.sector || ""}:${headline}`;
         if (seenKeys.has(key)) continue;
         seenKeys.add(key);
-        deduped.push({
+        const normalized = {
           ...row,
           headline,
           summary,
           static_fact: decodeEntities(row.static_fact || "")
-        });
+        };
+        normalized.category = inferCategory(normalized);
+        deduped.push(normalized);
       }
       if (deduped.length) items = deduped;
     } catch {}
@@ -138,37 +203,49 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
   }
 
   let activeSector = "ALL";
+  let activeCategory = "ALL";
 
   function draw() {
     const sectors = ["ALL", "BANKING", "SSC", "UPSC"];
-    const filtered = activeSector === "ALL"
-      ? items
-      : items.filter((x) => String(x.sector || "").toUpperCase() === activeSector);
+    const filtered = items.filter((x) => {
+      const sectorOk = activeSector === "ALL" || String(x.sector || "").toUpperCase() === activeSector;
+      const catOk = activeCategory === "ALL" || String(x.category || "").toUpperCase() === activeCategory;
+      return sectorOk && catOk;
+    });
 
     host.innerHTML = `
       <div class="m8-card">
         <div class="m8-head">
           <h2>Daily GK &amp; Linked Static</h2>
-          <div class="m8-filters">
+          <div class="m8-filters" style="flex-wrap:wrap;gap:8px;align-items:center;">
             ${sectors
               .map((s) => `<button type="button" class="m8-chip ${activeSector === s ? "is-active" : ""}" data-sector="${s}">${s}</button>`)
               .join("")}
+            <select id="gk-category-select" class="m8-chip" style="padding:6px 10px;cursor:pointer;">
+              ${CATEGORIES.map(
+                (c) => `<option value="${c}" ${activeCategory === c ? "selected" : ""}>${CATEGORY_LABELS[c] || c}</option>`
+              ).join("")}
+            </select>
             <button type="button" class="btn btn-primary" id="gk-quiz-btn">Take Today's GK Quiz (${quiz.length})</button>
           </div>
         </div>
         <div class="gk-grid">
-          ${filtered
-            .map(
-              (row) => `
-                <article class="gk-item">
-                  <span class="m8-chip">${escapeHtml(row.sector || "GENERAL")} • ${escapeHtml(row.date || batchDate)}</span>
-                  <h3>${escapeHtml(row.headline || "Current Affairs Note")}</h3>
-                  <p>${escapeHtml(row.summary || "")}</p>
-                  <div class="gk-static-box"><strong>Static Link:</strong> ${escapeHtml(row.static_fact || "Revise core syllabus notes.")}</div>
-                </article>
-              `
-            )
-            .join("")}
+          ${
+            filtered.length
+              ? filtered
+                  .map(
+                    (row) => `
+                      <article class="gk-item">
+                        <span class="m8-chip">${escapeHtml(CATEGORY_LABELS[row.category] || row.category || "GENERAL")} • ${escapeHtml(row.sector || "GENERAL")} • ${escapeHtml(row.date || batchDate)}</span>
+                        <h3>${escapeHtml(row.headline || "Current Affairs Note")}</h3>
+                        <p>${escapeHtml(row.summary || "")}</p>
+                        <div class="gk-static-box"><strong>Static Link:</strong> ${escapeHtml(row.static_fact || "Revise core syllabus notes.")}</div>
+                      </article>
+                    `
+                  )
+                  .join("")
+              : `<div class="gk-static-box">Ee filter ki ippatiki items levu — "All Categories" leda "ALL" select cheyyi.</div>`
+          }
         </div>
       </div>
     `;
@@ -178,6 +255,11 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         activeSector = btn.dataset.sector;
         draw();
       });
+    });
+
+    host.querySelector("#gk-category-select")?.addEventListener("change", (e) => {
+      activeCategory = e.target.value;
+      draw();
     });
 
     host.querySelector("#gk-quiz-btn")?.addEventListener("click", () => {
