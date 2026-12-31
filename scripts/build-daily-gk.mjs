@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const FEEDS = [
-  { url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", source: "PIB", sector: "UPSC", defaultCategory: "SCHEMES", limit: 5 },
+  { url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", source: "PIB", sector: "UPSC", defaultCategory: "SCHEMES", limit: 5, requireEnglish: true },
   { url: "https://rbi.org.in/pressreleases_rss.xml", source: "RBI", sector: "BANKING", defaultCategory: "BANKING", limit: 4 },
   { url: "https://feeds.feedburner.com/ndtvprofit-latest", source: "NDTV Profit", sector: "BANKING", defaultCategory: "INVESTMENTS", limit: 2 },
   { url: "https://www.thehindu.com/news/international/feeder/default.rss", source: "TH-Intl", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 2 },
@@ -10,7 +10,9 @@ const FEEDS = [
   { url: "https://www.thehindu.com/entertainment/movies/feeder/default.rss", source: "TH-Culture", sector: "SSC", defaultCategory: "CULTURE_FILM", limit: 2 }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const DEVANAGARI_RE = /[\u0900-\u097F]/;
+
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
 
 const CATEGORY_STATIC = {
   BANKING: "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
@@ -155,7 +157,7 @@ async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString()
 
     for (const m of matches) {
       const headline = decodeXmlEntities(m[1]);
-      if (!headline || headline.length < 15 || NOISE_RE.test(headline)) continue;
+      if (!headline || headline.length < 15 || NOISE_RE.test(headline) || DEVANAGARI_RE.test(headline)) continue;
       const key = headline.toLowerCase();
       if (seen.has(key)) continue;
       seen.add(key);
@@ -196,6 +198,7 @@ function parseItems(xml, feed, today) {
 
     const combined = `${headline} ${rawDesc}`;
     if (NOISE_RE.test(combined)) continue;
+    if (feed.requireEnglish && DEVANAGARI_RE.test(headline)) continue;
 
     const link = decodeXmlEntities(block.match(/<link>([\s\S]*?)<\/link>/i)?.[1] || "");
     const pubDate = decodeXmlEntities(block.match(/<pubDate>([\s\S]*?)<\/pubDate>/i)?.[1] || new Date().toISOString());
@@ -261,7 +264,9 @@ async function run() {
       }
       console.log(`[skip] ${feed.source}`);
       if (feed.source === "RBI" || feed.source === "PIB") {
-        const cached = prevItems.filter((it) => it.source === feed.source).slice(0, feed.limit);
+        const cached = prevItems
+          .filter((it) => it.source === feed.source && (!feed.requireEnglish || !DEVANAGARI_RE.test(it.headline || "")))
+          .slice(0, feed.limit);
         if (cached.length) {
           console.log(`[cache] ${feed.source}: ${cached.length} items retained`);
           rawItems.push(...cached);
