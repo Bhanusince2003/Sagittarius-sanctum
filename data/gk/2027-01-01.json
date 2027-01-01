@@ -4,7 +4,7 @@
     {
       "id": "gk-rbi-1-9x9sjz",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:40:25.938Z",
+      "pubDate": "2027-01-01T13:11:03.653Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -24,7 +24,7 @@
     {
       "id": "gk-rbi-2-9x9sjx",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:40:25.941Z",
+      "pubDate": "2027-01-01T13:11:03.656Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -44,7 +44,7 @@
     {
       "id": "gk-rbi-3-9x9sjv",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:40:25.942Z",
+      "pubDate": "2027-01-01T13:11:03.657Z",
       "source": "RBI",
       "sector": "UPSC",
       "category": "APPOINTMENTS",
@@ -61,7 +61,7 @@
     {
       "id": "gk-rbi-4-9x9sju",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:40:25.943Z",
+      "pubDate": "2027-01-01T13:11:03.658Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -81,7 +81,7 @@
     {
       "id": "gk-rbi-5-jbwtdt",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:40:25.944Z",
+      "pubDate": "2027-01-01T13:11:03.659Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -99,9 +99,9 @@
       "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
     },
     {
-      "id": "gk-schemes-1-akntdm",
+      "id": "gk-schemes-1-pf3f9i",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 18:00:32 +0530",
+      "pubDate": "Fri, 01 Jan 2027 18:33:09 +0530",
       "source": "TH-National",
       "sector": "UPSC",
       "category": "SCHEMES",
@@ -110,32 +110,15 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Government notifies Telecommunications Rules, 2026",
-      "summary": "The Telecommunications Act was passed by Parliament in 2023, replacing the Indian Telegraph Act, 1885",
-      "static_fact": "Statute/Ref: Government notifies Telecommunications Rules, 2026 • Verify institutional authority, policy/legal basis & India exam relevance",
-      "source_url": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece"
+      "headline": "Announce special scheme to improve T.N. government-run schools: Anbumani",
+      "summary": "He says Union government data shows enrolment in State government schools has fallen from 53.14 lakh in 2021-22 to 43.03 lakh in 2025-26",
+      "static_fact": "Nodal ministry, launch year, target group, funding pattern & key features",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/announce-special-scheme-to-improve-tn-government-run-schools-anbumani/article71879684.ece"
     },
     {
-      "id": "gk-science_tech-2-l03f3k",
+      "id": "gk-schemes-2-f2m90e",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:39:47 +0530",
-      "source": "TH-National",
-      "sector": "UPSC",
-      "category": "SCIENCE_TECH",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "Kerala State Electricity Board creates dedicated team for speedy BESS development",
-      "summary": "The decision comes at a time when the KSEB has commissioned one large BESS unit, at Mulleria in Kasaragod, and is hoping to have four more ready by March this year for the summer months",
-      "static_fact": "Grid-scale BESS, peak load balancing & State electricity/clean energy targets",
-      "source_url": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-creates-dedicated-team-for-speedy-bess-development/article71880047.ece"
-    },
-    {
-      "id": "gk-schemes-3-1sfdxh",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:35:15 +0530",
+      "pubDate": "Fri, 01 Jan 2027 18:32:45 +0530",
       "source": "TH-National",
       "sector": "UPSC",
       "category": "SCHEMES",
@@ -144,44 +127,61 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Mahanadi Water Disputes Tribunal completes hearing, reserves order",
-      "summary": "Odisha Advocate General Pitambar Acharya, who attended the tribunal's hearing on the concluding day, said both states have submitted their affidavits to resolve the issue amicably and agreed to abide by its decision",
-      "static_fact": "Article 262 & Inter-State River Water Disputes Act, 1956 — riparian states & basin",
-      "source_url": "https://www.thehindu.com/news/national/mahanadi-water-disputes-tribunal-completes-hearing-reserves-order/article71880098.ece"
-    },
-    {
-      "id": "gk-schemes-4-mdle3v",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:31:19 +0530",
-      "source": "TH-National",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along with host of security features",
-      "summary": "New additions include UV fibres and anti-counterfeiting/copying mechanism",
-      "static_fact": "Land records modernization, digital survey/unique IDs & state revenue rules",
-      "source_url": "https://www.thehindu.com/news/national/telangana/telanganas-new-pattadar-passbooks-to-have-land-parcel-map-bhu-dhar-number-along-with-host-of-security-features/article71879665.ece"
-    },
-    {
-      "id": "gk-schemes-5-yvwq5n",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:27:08 +0530",
-      "source": "TH-National",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "Government not serious about protecting India’s digital sovereignty: Congress on dominance of U.S. firms in UPI",
-      "summary": "Jairam Ramesh said a seven-year transition for PhonePe and Google Pay shows a lack of seriousness, after the NPCI extended the deadline for its 30% market share cap on UPI apps to December 31, 2027",
+      "headline": "Andhra Pradesh Revenue Minister Satya Prasad promises faster reforms this year",
+      "summary": "Outlining the achievements on the welfare and development fronts in 2026, the Minister says that the government is committed to completing the Polavaram project before the Godavari Pushkarams",
       "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
-      "source_url": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece"
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-revenue-minister-satya-prasad-promises-faster-reforms-this-year/article71880055.ece"
+    },
+    {
+      "id": "gk-schemes-3-rp3q5r",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 18:28:32 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Supriya Sule seeks Centre’s intervention over Maharashtra man ‘recruited’ into Russian military",
+      "summary": "In a post on X, Ms. Sule said she had received a representation from the family of Rohit Dnyaneshwar Somvanshi, a resident of Niphad in Nashik district, who was reportedly taken to Russia for employment.",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/news/national/maharashtra/supriya-sule-seeks-centres-intervention-over-maharashtra-man-recruited-into-russian-military/article71879077.ece"
+    },
+    {
+      "id": "gk-schemes-4-vd68zc",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 18:26:10 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Mallikarjun Kharge calls for collective resolve to safeguard Constitution",
+      "summary": "In his New Year message, Congress president says the year ahead brings both hope and challenges and calls for upholding the fundamental rights of every citizen",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/news/national/mallikarjun-kharge-calls-for-collective-resolve-to-safeguard-constitution/article71880208.ece"
+    },
+    {
+      "id": "gk-schemes-5-6zhlmv",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 18:25:29 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Delimitation panel chief writes to Lok Sabha speakers, States/UTs Assemblies to nominate associate members",
+      "summary": "The nominated associated members will be five MPs and five MLAs from each State",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/news/national/delimitation-panel-chief-writes-to-lok-sabha-speakers-statesuts-assemblies-to-nominate-associate-members/article71880229.ece"
     },
     {
       "id": "gk-banking-1-6dg298",
@@ -315,7 +315,24 @@
       "source_url": "https://www.thehindu.com/data/indonesias-wildfires-scorch-19-million-hectares/article71659435.ece"
     },
     {
-      "id": "gk-international-1-8u679",
+      "id": "gk-international-1-maeryv",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 18:35:22 +0530",
+      "source": "TH-Intl",
+      "sector": "UPSC",
+      "category": "INTERNATIONAL",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Pakistan warns Afghan Taliban of 'retribution' if it continues to harbour terrorist groups",
+      "summary": "Slamming the recent terror attacks on Wana Cadet College and the Reko Diq mine, Lt. Gen Ahmed Sharif Chaudhry said the Afghan rulers were not safeguarding the Muslims and instead looking after the “interest of the proxy,",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/news/international/pakistan-warns-afghan-taliban-of-retribution-if-it-continues-to-harbour-terrorist-groups/article71880205.ece"
+    },
+    {
+      "id": "gk-international-2-8u679",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 18:04:41 +0530",
       "source": "TH-Intl",
@@ -332,7 +349,7 @@
       "source_url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece"
     },
     {
-      "id": "gk-international-2-si3h8g",
+      "id": "gk-international-3-si3h8g",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 15:24:04 +0530",
       "source": "TH-Intl",
@@ -347,23 +364,6 @@
       "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
       "static_fact": "UN Charter / international law principles, diplomatic forum & India's stance",
       "source_url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece"
-    },
-    {
-      "id": "gk-international-3-czyube",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 13:47:45 +0530",
-      "source": "TH-Intl",
-      "sector": "UPSC",
-      "category": "INTERNATIONAL",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "Did U.S. strikes on Cuba cross the line under International Law | Explained",
-      "summary": "Did the strikes violate the UN Charter? What does customary law say about force and weapons? Do regional pacts limit Washington? Did Trump need congressional approval? Can anyone hold Washington accountable?",
-      "static_fact": "UN Charter / international law principles, diplomatic forum & India's stance",
-      "source_url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece"
     },
     {
       "id": "gk-sports-1-i2pyci",
@@ -503,31 +503,31 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Government notifies Telecommunications Rules, 2026\"), which static focus applies?",
+      "question": "Based on today's SCHEMES brief (\"Announce special scheme to improve T.N. government-run schools: Anbumani\"), which static focus applies?",
       "options": [
         "Verify institutional authority, policy/legal basis & India exam relevance",
-        "Statute/Ref: Government notifies Telecommunications Rules, 2026 • Verify institutional authority, policy/legal basis & India exam relevance",
+        "Nodal ministry, launch year, target group, funding pattern & key features",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
         "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 1,
-      "explanation": "Statute/Ref: Government notifies Telecommunications Rules, 2026 • Verify institutional authority, policy/legal basis & India exam relevance",
+      "explanation": "Nodal ministry, launch year, target group, funding pattern & key features",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-7",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "SCIENCE_TECH • UPSC",
-      "question": "Based on today's SCIENCE_TECH brief (\"Kerala State Electricity Board creates dedicated team for speedy BESS development\"), which static focus applies?",
+      "topic": "SCHEMES • UPSC",
+      "question": "Based on today's SCHEMES brief (\"Andhra Pradesh Revenue Minister Satya Prasad promises faster reforms this year\"), which static focus applies?",
       "options": [
-        "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
-        "Grid-scale BESS, peak load balancing & State electricity/clean energy targets",
-        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "Verify institutional authority, policy/legal basis & India exam relevance",
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics"
       ],
       "answer": 2,
-      "explanation": "Grid-scale BESS, peak load balancing & State electricity/clean energy targets",
+      "explanation": "Verify institutional authority, policy/legal basis & India exam relevance",
       "target_sec": 45
     },
     {
@@ -535,15 +535,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Mahanadi Water Disputes Tribunal completes hearing, reserves order\"), which static focus applies?",
+      "question": "Based on today's SCHEMES brief (\"Supriya Sule seeks Centre’s intervention over Maharashtra man ‘recruited’ into Russia\"), which static focus applies?",
       "options": [
-        "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
         "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
-        "Article 262 & Inter-State River Water Disputes Act, 1956 — riparian states & basin"
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics",
+        "Verify institutional authority, policy/legal basis & India exam relevance"
       ],
       "answer": 3,
-      "explanation": "Article 262 & Inter-State River Water Disputes Act, 1956 — riparian states & basin",
+      "explanation": "Verify institutional authority, policy/legal basis & India exam relevance",
       "target_sec": 45
     },
     {
@@ -551,15 +551,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along wit\"), which static focus applies?",
+      "question": "Based on today's SCHEMES brief (\"Mallikarjun Kharge calls for collective resolve to safeguard Constitution\"), which static focus applies?",
       "options": [
-        "Land records modernization, digital survey/unique IDs & state revenue rules",
         "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
-        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics"
       ],
       "answer": 0,
-      "explanation": "Land records modernization, digital survey/unique IDs & state revenue rules",
+      "explanation": "Verify institutional authority, policy/legal basis & India exam relevance",
       "target_sec": 45
     },
     {
@@ -567,7 +567,7 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Government not serious about protecting India’s digital sovereignty: Congress on domi\"), which static focus applies?",
+      "question": "Based on today's SCHEMES brief (\"Delimitation panel chief writes to Lok Sabha speakers, States/UTs Assemblies to nomin\"), which static focus applies?",
       "options": [
         "Appointing body, tenure/retirement rules, statutory board & HQ",
         "Verify institutional authority, policy/legal basis & India exam relevance",
