@@ -44,6 +44,13 @@ const FEEDS = [
     limit: 4
   },
   {
+    url: "https://www.thehindu.com/sci-tech/feeder/default.rss",
+    source: "TH-SciTech",
+    sector: "UPSC",
+    defaultCategory: "SCIENCE_TECH",
+    limit: 3
+  },
+  {
     url: "https://www.thehindu.com/news/international/feeder/default.rss",
     source: "TH-Intl",
     sector: "UPSC",
@@ -59,7 +66,7 @@ const FEEDS = [
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan|assaulted|human rights commission|arrest|quench .* thirst|customer experience)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan|assaulted|sexual assault|human rights commission|arrest|quench .* thirst|customer experience|discontent brews|candidate list|farewell|delay farewell)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
@@ -76,8 +83,8 @@ const CATEGORY_RULES = [
   { category: "BOOKS_DAYS", re: /\b(authored|memoir|world .* day|national .* day|theme of the day)\b/i },
   { category: "AWARDS", re: /\b(award|prize|nobel|bharat ratna|padma|gallantry|honour|laureate|knight|nominations)\b/i },
   { category: "INVESTMENTS", re: /\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex|stake sale|funding round)\b/i },
-  { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|ceasefire|truce)\b/i },
-  { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare|bill|act|pariksha pe charcha|pattadar|tribunal|citizen's charter)\b/i }
+  { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|ceasefire|truce|un charter|international law)\b/i },
+  { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare|bill|act|pariksha pe charcha|pattadar|tribunal|citizen'?s?\s+charter)\b/i }
 ];
 
 function decodeXmlEntities(xml = "") {
@@ -122,7 +129,7 @@ function buildStaticForItem(category, headline, summary) {
 
   if (/\b(executive director|cbdt|chairman|governor|appointed|takes charge|rozgar mela)\b/i.test(lower)) {
     parts.push("Appointing body, tenure/retirement rules, statutory board & HQ");
-  } else if (/\b(citizen's charter|charter)\b/i.test(lower)) {
+  } else if (/\bcitizen'?s?\s+charter\b/i.test(lower)) {
     parts.push("DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal");
   } else if (/\b(ways and means|wma|sdf)\b/i.test(lower)) {
     parts.push("RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics");
@@ -132,6 +139,8 @@ function buildStaticForItem(category, headline, summary) {
     parts.push("IMF BPM6 framework — external financial assets vs liabilities & BoP link");
   } else if (/\b(denomination notes|banknotes|currency)\b/i.test(lower)) {
     parts.push("RBI Act Sec 22 & Currency/Bank Note printing presses & security norms");
+  } else if (/\b(gst|goods and services tax)\b/i.test(lower)) {
+    parts.push("101st Constitutional Amendment, Article 279A GST Council & revenue split");
   } else if (/\b(bess|battery energy storage|electricity)\b/i.test(lower)) {
     parts.push("Grid-scale BESS, peak load balancing & State electricity/clean energy targets");
   } else if (/\b(coal india|coal|atf|customs duty|tariff)\b/i.test(lower)) {
@@ -142,8 +151,8 @@ function buildStaticForItem(category, headline, summary) {
     parts.push("Land records modernization, digital survey/unique IDs & state revenue rules");
   } else if (/\b(pwl|wrestling|federation|boxing|golf|olympic|championship|cup)\b/i.test(lower)) {
     parts.push("Governing federation, IOA/Ministry oversight, venue/dates & tournament facts");
-  } else if (/\b(summit|bilateral|un|treaty|ties)\b/i.test(lower)) {
-    parts.push("Diplomatic/multilateral forum, regional context, agreements & India's role");
+  } else if (/\b(un charter|international law|summit|bilateral|treaty|ties)\b/i.test(lower)) {
+    parts.push("UN Charter / international law principles, diplomatic forum & India's stance");
   } else if (/\b(scheme|yojana|mission|ministry)\b/i.test(lower)) {
     parts.push("Nodal ministry, launch year, target group, funding pattern & key features");
   } else {
@@ -220,7 +229,7 @@ async function fetchPibDirectFallback(limit = 5, today = new Date().toISOString(
       continue;
     }
 
-    const hrefMatches = [...res.text.matchAll(/href=["']([^"']*PressReleseDetailm\.aspx\?PRID=\d+[^"']*)["']/gi)];
+    const hrefMatches = [...res.text.matchAll(/href=["']([^"']*PressReleas[^"']*PRID=\d+[^"']*)["']/gi)];
     for (const m of hrefMatches) {
       const fullUrl = new URL(m[1].replace(/&amp;/g, "&"), idxUrl).toString();
       if (!seenUrls.has(fullUrl)) {

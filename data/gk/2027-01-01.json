@@ -4,7 +4,7 @@
     {
       "id": "gk-rbi-1-9x9sjz",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:32:20.639Z",
+      "pubDate": "2027-01-01T12:40:25.938Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -18,13 +18,13 @@
       ],
       "headline": "Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026",
       "summary": "RBI official release — open source link for exact circular figures, rates & effective dates.",
-      "static_fact": "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64318"
     },
     {
       "id": "gk-rbi-2-9x9sjx",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:32:20.642Z",
+      "pubDate": "2027-01-01T12:40:25.941Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -44,7 +44,7 @@
     {
       "id": "gk-rbi-3-9x9sjv",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:32:20.643Z",
+      "pubDate": "2027-01-01T12:40:25.942Z",
       "source": "RBI",
       "sector": "UPSC",
       "category": "APPOINTMENTS",
@@ -61,7 +61,7 @@
     {
       "id": "gk-rbi-4-9x9sju",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:32:20.643Z",
+      "pubDate": "2027-01-01T12:40:25.943Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -81,7 +81,7 @@
     {
       "id": "gk-rbi-5-jbwtdt",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T12:32:20.645Z",
+      "pubDate": "2027-01-01T12:40:25.944Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -99,9 +99,9 @@
       "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
     },
     {
-      "id": "gk-schemes-1-x1wec3",
+      "id": "gk-schemes-1-akntdm",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:56:43 +0530",
+      "pubDate": "Fri, 01 Jan 2027 18:00:32 +0530",
       "source": "TH-National",
       "sector": "UPSC",
       "category": "SCHEMES",
@@ -110,10 +110,10 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Opposition leaders flay T.N. government over sexual assault of minor girl with disabilities in Thanjavur",
-      "summary": "Udhayanidhi Stalin questioned the effectiveness of the Singappen Special Force formed by the TVK-led government, describing it as merely a “Sincere Reels” force",
-      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
-      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/opposition-leaders-flay-tn-government-over-sexual-assault-of-minor-girl-with-disabilities-in-thanjavur/article71879707.ece"
+      "headline": "Government notifies Telecommunications Rules, 2026",
+      "summary": "The Telecommunications Act was passed by Parliament in 2023, replacing the Indian Telegraph Act, 1885",
+      "static_fact": "Statute/Ref: Government notifies Telecommunications Rules, 2026 • Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece"
     },
     {
       "id": "gk-science_tech-2-l03f3k",
@@ -167,9 +167,9 @@
       "source_url": "https://www.thehindu.com/news/national/telangana/telanganas-new-pattadar-passbooks-to-have-land-parcel-map-bhu-dhar-number-along-with-host-of-security-features/article71879665.ece"
     },
     {
-      "id": "gk-schemes-5-1jrni3",
+      "id": "gk-schemes-5-yvwq5n",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:27:53 +0530",
+      "pubDate": "Fri, 01 Jan 2027 17:27:08 +0530",
       "source": "TH-National",
       "sector": "UPSC",
       "category": "SCHEMES",
@@ -178,10 +178,10 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Discontent brews in Punjab Congress after release of first candidate list",
-      "summary": "Punjab Congress president Pargat Singh says discussions on all 117 Assembly seats in Punjab were held and the party will announce its decisions in the coming days",
+      "headline": "Government not serious about protecting India’s digital sovereignty: Congress on dominance of U.S. firms in UPI",
+      "summary": "Jairam Ramesh said a seven-year transition for PhonePe and Google Pay shows a lack of seriousness, after the NPCI extended the deadline for its 30% market share cap on UPI apps to December 31, 2027",
       "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
-      "source_url": "https://www.thehindu.com/news/national/punjab/discontent-brews-in-punjab-congress-after-release-of-first-candidate-list/article71879789.ece"
+      "source_url": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece"
     },
     {
       "id": "gk-banking-1-6dg298",
@@ -260,13 +260,64 @@
       ],
       "headline": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
       "summary": "During April-December of FY27, gross GST mop-up grew 15.8% to over ₹19.10 lakh crore",
-      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "static_fact": "101st Constitutional Amendment, Article 279A GST Council & revenue split",
       "source_url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece"
+    },
+    {
+      "id": "gk-science_tech-1-4t1s3o",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 16:54:19 +0530",
+      "source": "TH-SciTech",
+      "sector": "UPSC",
+      "category": "SCIENCE_TECH",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "12 test positive for scrub typhus in Odisha's Malkangiri",
+      "summary": "Chief District Medical and Public Health Officer Manas Ranjan Panda said blood samples from 126 patients suffering from fever were tested last month, of which 12 tested positive.",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/sci-tech/health/12-test-positive-for-scrub-typhus-in-odishas-malkangiri/article71879883.ece"
+    },
+    {
+      "id": "gk-environment-2-ff6hgk",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 16:05:24 +0530",
+      "source": "TH-SciTech",
+      "sector": "UPSC",
+      "category": "ENVIRONMENT",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Steve Backshall: ‘We must not be quiet’ on wildlife conservation in India and the world",
+      "summary": "British naturalist and Deadly 60 presenter Steve Backshall on India’s biodiversity, human-animal coexistence and the global fight to protect nature",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/steve-backshall-interview-wildlife-conservation-india/article71876169.ece"
+    },
+    {
+      "id": "gk-science_tech-3-37784w",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 15:29:40 +0530",
+      "source": "TH-SciTech",
+      "sector": "UPSC",
+      "category": "SCIENCE_TECH",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Indonesia’s wildfires scorch 1.9 million hectares",
+      "summary": "El Niño has intensified Indonesia’s dry conditions, worsening fires and toxic haze that fuel public anger. CREA estimates 5,310 pollution-related deaths in September, with 58 million exposed to unhealthy air",
+      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "source_url": "https://www.thehindu.com/data/indonesias-wildfires-scorch-19-million-hectares/article71659435.ece"
     },
     {
       "id": "gk-international-1-8u679",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:43:21 +0530",
+      "pubDate": "Fri, 01 Jan 2027 18:04:41 +0530",
       "source": "TH-Intl",
       "sector": "UPSC",
       "category": "INTERNATIONAL",
@@ -277,7 +328,7 @@
       ],
       "headline": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return",
       "summary": "The message came amid fresh strains in bilateral ties following ousted Bangladesh PM Sheikh Hasina's attempt to return to her country through the Benapole border crossing on December 28",
-      "static_fact": "Diplomatic/multilateral forum, regional context, agreements & India's role",
+      "static_fact": "UN Charter / international law principles, diplomatic forum & India's stance",
       "source_url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece"
     },
     {
@@ -294,7 +345,7 @@
       ],
       "headline": "Iran to host regional summit as U.S. weighs new attacks",
       "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
-      "static_fact": "Diplomatic/multilateral forum, regional context, agreements & India's role",
+      "static_fact": "UN Charter / international law principles, diplomatic forum & India's stance",
       "source_url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece"
     },
     {
@@ -311,7 +362,7 @@
       ],
       "headline": "Did U.S. strikes on Cuba cross the line under International Law | Explained",
       "summary": "Did the strikes violate the UN Charter? What does customary law say about force and weapons? Do regional pacts limit Washington? Did Trump need congressional approval? Can anyone hold Washington accountable?",
-      "static_fact": "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
+      "static_fact": "UN Charter / international law principles, diplomatic forum & India's stance",
       "source_url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece"
     },
     {
@@ -349,9 +400,9 @@
       "source_url": "https://www.thehindu.com/sport/16-world-championship-medallists-to-feature-in-pwl/article71877753.ece"
     },
     {
-      "id": "gk-sports-3-qqesj1",
+      "id": "gk-sports-3-fhbbvc",
       "date": "2027-01-01",
-      "pubDate": "Thu, 31 Dec 2026 23:53:34 +0530",
+      "pubDate": "Thu, 31 Dec 2026 23:50:24 +0530",
       "source": "TH-Sport",
       "sector": "SSC",
       "category": "SPORTS",
@@ -360,10 +411,10 @@
         "SSC_CHSL",
         "RRB_PO"
       ],
-      "headline": "McDonald urges Smith to delay farewell, wants Lyon on India tour",
-      "summary": "McDonald admitted that the short turnaround between the home summer and the India tour was challenging, describing the schedule as \"difficult\" and \"not ideal\"",
-      "static_fact": "Verify institutional authority, policy/legal basis & India exam relevance",
-      "source_url": "https://www.thehindu.com/sport/cricket/mcdonald-urges-smith-to-delay-farewell-wants-lyon-on-india-tour/article71877751.ece"
+      "headline": "Gordon backs India's Olympic bid, says country can produce many more Neeraj Chopras",
+      "summary": "Gordon, who won his world championship gold in 2013, said hosting the Olympics in India would generate tremendous excitement",
+      "static_fact": "Governing federation, IOA/Ministry oversight, venue/dates & tournament facts",
+      "source_url": "https://www.thehindu.com/sport/gordon-backs-indias-olympic-bid-says-country-can-produce-many-more-neeraj-chopras/article71877749.ece"
     }
   ],
   "quiz": [
@@ -374,13 +425,13 @@
       "topic": "BANKING • BANKING",
       "question": "Based on today's BANKING brief (\"Processing of Applications Received Under the Citizen’s Charter - Status as on Decemb\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
-        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics"
       ],
       "answer": 0,
-      "explanation": "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
+      "explanation": "Verify institutional authority, policy/legal basis & India exam relevance",
       "target_sec": 45
     },
     {
@@ -390,10 +441,10 @@
       "topic": "BANKING • BANKING",
       "question": "Based on today's BANKING brief (\"Reserve Bank of India Launches Four Key Digital Initiatives\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
-        "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
-        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
+        "Verify institutional authority, policy/legal basis & India exam relevance",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics"
       ],
       "answer": 1,
       "explanation": "Verify institutional authority, policy/legal basis & India exam relevance",
@@ -406,10 +457,10 @@
       "topic": "APPOINTMENTS • UPSC",
       "question": "Based on today's APPOINTMENTS brief (\"RBI appoints Smt. Reeny Ajith as new Executive Director\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
-        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics"
       ],
       "answer": 2,
       "explanation": "Appointing body, tenure/retirement rules, statutory board & HQ",
@@ -422,9 +473,9 @@
       "topic": "BANKING • BANKING",
       "question": "Based on today's BANKING brief (\"Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics",
         "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 3,
@@ -439,9 +490,9 @@
       "question": "Based on today's BANKING brief (\"Review of Ways and Means Advances to State Governments\"), which static focus applies?",
       "options": [
         "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics",
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
-        "Appointing body, tenure/retirement rules, statutory board & HQ"
+        "Appointing body, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 0,
       "explanation": "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics",
@@ -452,15 +503,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Opposition leaders flay T.N. government over sexual assault of minor girl with disabi\"), which static focus applies?",
+      "question": "Based on today's SCHEMES brief (\"Government notifies Telecommunications Rules, 2026\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
+        "Statute/Ref: Government notifies Telecommunications Rules, 2026 • Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
         "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 1,
-      "explanation": "Verify institutional authority, policy/legal basis & India exam relevance",
+      "explanation": "Statute/Ref: Government notifies Telecommunications Rules, 2026 • Verify institutional authority, policy/legal basis & India exam relevance",
       "target_sec": 45
     },
     {
@@ -470,10 +521,10 @@
       "topic": "SCIENCE_TECH • UPSC",
       "question": "Based on today's SCIENCE_TECH brief (\"Kerala State Electricity Board creates dedicated team for speedy BESS development\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
+        "Appointing body, tenure/retirement rules, statutory board & HQ",
         "Grid-scale BESS, peak load balancing & State electricity/clean energy targets",
-        "Appointing body, tenure/retirement rules, statutory board & HQ"
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 2,
       "explanation": "Grid-scale BESS, peak load balancing & State electricity/clean energy targets",
@@ -486,9 +537,9 @@
       "topic": "SCHEMES • UPSC",
       "question": "Based on today's SCHEMES brief (\"Mahanadi Water Disputes Tribunal completes hearing, reserves order\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
         "Article 262 & Inter-State River Water Disputes Act, 1956 — riparian states & basin"
       ],
       "answer": 3,
@@ -503,9 +554,9 @@
       "question": "Based on today's SCHEMES brief (\"Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along wit\"), which static focus applies?",
       "options": [
         "Land records modernization, digital survey/unique IDs & state revenue rules",
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
         "Verify institutional authority, policy/legal basis & India exam relevance",
-        "Appointing body, tenure/retirement rules, statutory board & HQ"
+        "Appointing body, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 0,
       "explanation": "Land records modernization, digital survey/unique IDs & state revenue rules",
@@ -516,12 +567,12 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Discontent brews in Punjab Congress after release of first candidate list\"), which static focus applies?",
+      "question": "Based on today's SCHEMES brief (\"Government not serious about protecting India’s digital sovereignty: Congress on domi\"), which static focus applies?",
       "options": [
-        "DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal",
-        "Verify institutional authority, policy/legal basis & India exam relevance",
         "Appointing body, tenure/retirement rules, statutory board & HQ",
-        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
+        "Verify institutional authority, policy/legal basis & India exam relevance",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics"
       ],
       "answer": 1,
       "explanation": "Verify institutional authority, policy/legal basis & India exam relevance",
