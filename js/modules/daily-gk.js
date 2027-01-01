@@ -1,40 +1,40 @@
 const FALLBACK_GK = [
   {
     id: "gk-1",
-    date: "2026-12-30",
+    date: "2027-01-01",
     source: "RBI",
     sector: "BANKING",
     category: "BANKING",
     exams: ["RBI", "NABARD", "IBPS_PO", "SBI_PO"],
     headline: "RBI Liquidity & Repo Framework Review",
     summary: "Standing Deposit Facility and LAF corridor adjustments keep overnight rates anchored.",
-    static_fact: "RBI Act, 1934 governs monetary policy operations; MPC has 6 members."
+    static_fact: "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai)."
   },
   {
     id: "gk-2",
-    date: "2026-12-30",
+    date: "2027-01-01",
     source: "PIB",
-    sector: "SSC",
+    sector: "UPSC",
     category: "SCHEMES",
-    exams: ["SSC_CGL", "SSC_CHSL", "SSC_CPO"],
+    exams: ["UPSC_PRELIMS", "SSC_CGL", "NABARD"],
     headline: "Parliamentary Committees & Budget Scrutiny",
     summary: "Department-related standing committees review demand for grants before session votes.",
-    static_fact: "Estimates Committee has 30 members, all from Lok Sabha; no MLC/RS members."
+    static_fact: "Estimates Committee has 30 members, all from Lok Sabha; Rajya Sabha has no representation on it."
   },
   {
     id: "gk-3",
-    date: "2026-12-30",
+    date: "2027-01-01",
     source: "PIB",
     sector: "UPSC",
     category: "ENVIRONMENT",
     exams: ["UPSC_PRELIMS", "NABARD"],
     headline: "Wetland Conservation & Ramsar Buffer Zones",
     summary: "Eco-sensitive catchment rules aim to curb siltation and preserve migratory habitats.",
-    static_fact: "Ramsar Convention was adopted in 1971; Montreux Record tracks ecological change."
+    static_fact: "Ramsar Convention was adopted in 1971; Montreux Record tracks ecological character changes."
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes)\b/i;
 
 const CATEGORIES = [
   "ALL",
@@ -100,35 +100,38 @@ function escapeHtml(text = "") {
 
 function inferCategory(row) {
   const text = `${row.headline || ""} ${row.summary || ""}`.toLowerCase();
-  if (/\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf)\b/.test(text)) return "BANKING";
-  if (/\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|exports|imports|nse|bse|stock market holiday|stocks to watch)\b/.test(text)) return "ECONOMY";
+  if (/\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb)\b/.test(text)) return "BANKING";
+  if (/\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director)\b/.test(text)) return "APPOINTMENTS";
+  if (/\b(sun temple|temple|national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival|vedic|surya namaskar|monument)\b/.test(text)) return "CULTURE_FILM";
+  if (/\b(cricket|football|tennis|badminton|chess|olympic|world cup|medal|icc|fide|ipl|boxing federation|golf union|sports ministry|ioa)\b/.test(text)) return "SPORTS";
+  if (/\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|indian navy|indian army|air force|coast guard|security operations)\b/.test(text)) return "DEFENCE";
+  if (/\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence)\b/.test(text)) return "SCIENCE_TECH";
+  if (/\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|national park)\b/.test(text)) return "ENVIRONMENT";
+  if (/\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|exports|imports|international investment position|iip)\b/.test(text)) return "ECONOMY";
+  if (/\b(index|ranking|survey|economic outlook|ease of doing business|global report)\b/.test(text)) return "REPORTS_INDICES";
+  if (/\b(authored|memoir|world .* day|national .* day)\b/.test(text)) return "BOOKS_DAYS";
+  if (/\b(award|prize|nobel|bharat ratna|padma|honour|laureate|knight)\b/.test(text)) return "AWARDS";
+  if (/\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex)\b/.test(text)) return "INVESTMENTS";
+  if (/\b(united nations|unsc|summit|bilateral|mou\b|treaty|g20|brics|asean|quad|ceasefire|truce)\b/.test(text)) return "INTERNATIONAL";
+  if (/\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|welfare)\b/.test(text)) return "SCHEMES";
   if (row.category && CATEGORIES.includes(String(row.category).toUpperCase())) {
     return String(row.category).toUpperCase();
   }
-  if (/\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|indian navy|indian army|air force|security operations|terrorists)\b/.test(text)) return "DEFENCE";
-  if (/\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence)\b/.test(text)) return "SCIENCE_TECH";
-  if (/\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve)\b/.test(text)) return "ENVIRONMENT";
-  if (/\b(index|ranking|survey|economic outlook|ease of doing business)\b/.test(text)) return "REPORTS_INDICES";
-  if (/\b(authored|memoir|world .* day|national .* day)\b/.test(text)) return "BOOKS_DAYS";
-  if (/\b(appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general)\b/.test(text)) return "APPOINTMENTS";
-  if (/\b(award|prize|nobel|bharat ratna|padma|honour|laureate)\b/.test(text)) return "AWARDS";
-  if (/\b(cricket|football|tennis|badminton|chess|olympic|world cup|medal|icc|fide|ipl)\b/.test(text)) return "SPORTS";
-  if (/\b(national film|iffi|unesco|world heritage|gi tag)\b/.test(text)) return "CULTURE_FILM";
-  if (/\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex)\b/.test(text)) return "INVESTMENTS";
-  if (/\b(united nations|unsc|summit|bilateral|mou\b|treaty|g20|brics|asean|quad|maldives|china|taiwan|iran)\b/.test(text)) return "INTERNATIONAL";
-  if (/\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|welfare)\b/.test(text)) return "SCHEMES";
   return String(row.sector || "SCHEMES").toUpperCase();
 }
 
 function buildFallbackQuiz(items, batchDate) {
-  const distractors = [
-    "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
-    "Finance Commission is a statutory body constituted under Article 356.",
-    "Repo rate is fixed independently by commercial bank boards every quarter."
+  const facts = items.map((x) => x.static_fact).filter(Boolean);
+  const baseDistractors = [
+    "SEBI Act, 1992 governs securities market regulation, not RBI monetary policy.",
+    "Article 356 deals with President's Rule in a State, not the Finance Commission.",
+    "Repo rate under LAF is decided by RBI's MPC, not commercial bank boards."
   ];
 
   return items.slice(0, Math.min(10, items.length)).map((item, i) => {
     const correct = item.static_fact || "Revise core constitutional & banking statutes.";
+    const pool = [...facts.filter((f) => f !== correct), ...baseDistractors];
+    const distractors = [...new Set(pool)].slice(0, 3);
     const options = [...distractors];
     const answer = i % 4;
     options.splice(answer, 0, correct);
@@ -174,7 +177,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         if (Array.isArray(json)) {
           loaded.push(...json);
         } else {
-          if (json.date && !quiz.length) batchDate = json.date;
+          if (json.date) batchDate = json.date;
           if (Array.isArray(json.items)) loaded.push(...json.items);
           if (!quiz.length && Array.isArray(json.quiz) && json.quiz.length) {
             quiz = json.quiz;
@@ -219,7 +222,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
       return sectorOk && catOk;
     });
 
-    const quizCount = Math.min(quiz.length, Math.max(items.length, quiz.length));
+    const quizCount = quiz.length;
 
     host.innerHTML = `
       <div class="m8-card">

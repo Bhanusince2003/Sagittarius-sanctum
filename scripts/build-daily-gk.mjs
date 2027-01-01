@@ -3,58 +3,59 @@ import path from "node:path";
 
 const FEEDS = [
   {
-    url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    url: "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     fallbackUrls: [
-      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
-      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
+      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
+      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
     ],
     source: "PIB",
     sector: "UPSC",
     defaultCategory: "SCHEMES",
-    limit: 5,
+    limit: 6,
     requireEnglish: true
   },
-  { url: "https://rbi.org.in/pressreleases_rss.xml", source: "RBI", sector: "BANKING", defaultCategory: "BANKING", limit: 4 },
-  { url: "https://feeds.feedburner.com/ndtvprofit-latest", source: "NDTV Profit", sector: "BANKING", defaultCategory: "INVESTMENTS", limit: 2 },
-  { url: "https://www.thehindu.com/news/international/feeder/default.rss", source: "TH-Intl", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 2 },
-  { url: "https://www.thehindu.com/sport/feeder/default.rss", source: "TH-Sport", sector: "SSC", defaultCategory: "SPORTS", limit: 2 }
+  { url: "https://rbi.org.in/pressreleases_rss.xml", source: "RBI", sector: "BANKING", defaultCategory: "BANKING", limit: 5 },
+  { url: "https://feeds.feedburner.com/ndtvprofit-latest", source: "NDTV Profit", sector: "ECONOMY", defaultCategory: "ECONOMY", limit: 3 },
+  { url: "https://www.thehindu.com/news/international/feeder/default.rss", source: "TH-Intl", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 3 },
+  { url: "https://www.thehindu.com/sport/feeder/default.rss", source: "TH-Sport", sector: "SSC", defaultCategory: "SPORTS", limit: 3 }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
 const CATEGORY_STATIC = {
-  BANKING: "RBI Act 1934 & Banking Regulation Act 1949 govern monetary policy, licensing & prudential norms.",
-  ECONOMY: "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
-  SCHEMES: "Check nodal ministry, Central Sector vs Centrally Sponsored funding ratio & launch year.",
-  INTERNATIONAL: "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
-  INVESTMENTS: "FDI flows via automatic or government route under FEMA 1999 & DPIIT sector caps.",
-  APPOINTMENTS: "Note appointing authority, statutory/constitutional tenure & organization headquarters.",
-  DEFENCE: "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
-  SCIENCE_TECH: "Track nodal agency (ISRO/DRDO/MeitY), mission objective & launch vehicle/orbit.",
-  ENVIRONMENT: "Link to Ramsar Convention (1971), UNFCCC/COP targets or Wildlife Protection Act, 1972.",
-  REPORTS_INDICES: "Note releasing institution, India's rank & key methodology parameters.",
-  BOOKS_DAYS: "Link official theme, host agency & observance date.",
-  AWARDS: "Note instituting body, category/field & recent Indian recipients.",
-  SPORTS: "Track host venue, governing federation, trophy format & major records.",
-  CULTURE_FILM: "Focus on National Film Awards, IFFI, UNESCO heritage tags & GI tags."
+  BANKING: "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+  ECONOMY: "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+  SCHEMES: "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+  INTERNATIONAL: "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
+  INVESTMENTS: "Cross-border capital flows & FEMA 1999 govern foreign exchange, FPI/FDI routes & external borrowings.",
+  APPOINTMENTS: "Key exam checks: appointee name, post/body, statutory/constitutional authority & headquarters.",
+  DEFENCE: "Track service wing (Army, Navy, Air Force, Coast Guard), indigenous platforms & bilateral/multilateral exercises.",
+  SCIENCE_TECH: "Track nodal bodies (ISRO, DRDO, MeitY, DST), core technology domain & national missions.",
+  ENVIRONMENT: "Key frameworks: Ramsar Convention (1971), Wildlife (Protection) Act, 1972, Project Tiger (1973) & UNFCCC.",
+  REPORTS_INDICES: "Check issuing agency/institution, coverage period, methodology & India's position/key takeaway.",
+  BOOKS_DAYS: "Note exact observance date, theme & host/UN/national body.",
+  AWARDS: "Note award name, conferring body/country, field & winner.",
+  SPORTS: "Track governing federation (ICC, FIDE, IOA, BWF, FIFA), host venue, format & major records.",
+  CULTURE_FILM: "Focus on dynasty/patronage, architecture/art form, state/location, GI tags & UNESCO heritage status."
 };
 
 const CATEGORY_RULES = [
-  { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf)\b/i },
-  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|nse|bse|stock market holiday|stocks to watch)\b/i },
-  { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force|security operations|terrorists)\b/i },
+  { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb)\b/i },
+  { category: "APPOINTMENTS", re: /\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director)\b/i },
+  { category: "CULTURE_FILM", re: /\b(sun temple|temple|national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival|vedic|surya namaskar|monument)\b/i },
+  { category: "SPORTS", re: /\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl|boxing federation|golf union|sports ministry|ioa)\b/i },
+  { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force|coast guard|security operations)\b/i },
   { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security)\b/i },
-  { category: "ENVIRONMENT", re: /\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission)\b/i },
+  { category: "ENVIRONMENT", re: /\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission|national park)\b/i },
+  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|nse|bse|international investment position|iip)\b/i },
   { category: "REPORTS_INDICES", re: /\b(index|ranking|survey|economic outlook|ease of doing business|global report)\b/i },
   { category: "BOOKS_DAYS", re: /\b(authored|memoir|world .* day|national .* day|theme of the day)\b/i },
-  { category: "APPOINTMENTS", re: /\b(appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice)\b/i },
-  { category: "AWARDS", re: /\b(award|prize|nobel|bharat ratna|padma|gallantry|honour|laureate)\b/i },
-  { category: "SPORTS", re: /\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl)\b/i },
-  { category: "CULTURE_FILM", re: /\b(national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival)\b/i },
+  { category: "AWARDS", re: /\b(award|prize|nobel|bharat ratna|padma|gallantry|honour|laureate|knight)\b/i },
   { category: "INVESTMENTS", re: /\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex|stake sale|funding round)\b/i },
-  { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|maldives|china|taiwan|iran)\b/i },
+  { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|ceasefire|truce)\b/i },
   { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare)\b/i }
 ];
 
@@ -83,34 +84,40 @@ function classifyCategory(text, fallbackCategory) {
 }
 
 function normalizeSector(category, defaultSector) {
-  if (["BANKING", "INVESTMENTS", "ECONOMY"].includes(category)) return "BANKING";
-  if (["SCHEMES", "INTERNATIONAL", "DEFENCE", "ENVIRONMENT", "SCIENCE_TECH"].includes(category)) return "UPSC";
-  if (["SPORTS", "AWARDS", "BOOKS_DAYS", "CULTURE_FILM", "APPOINTMENTS"].includes(category)) return "SSC";
+  if (["BANKING", "ECONOMY", "INVESTMENTS"].includes(category)) return "BANKING";
+  if (["CULTURE_FILM", "SPORTS", "AWARDS", "BOOKS_DAYS"].includes(category)) return "SSC";
+  if (["SCHEMES", "INTERNATIONAL", "DEFENCE", "ENVIRONMENT", "SCIENCE_TECH", "REPORTS_INDICES", "APPOINTMENTS"].includes(category)) return "UPSC";
   return defaultSector || "UPSC";
 }
 
 function pickStaticFact(category, text) {
   const t = text.toLowerCase();
-  if (t.includes("sovereign gold bond") || t.includes("sgb")) {
-    return "SGB tenure is 8 years with early exit option from the 5th year; issued by RBI on behalf of GoI.";
+  if (t.includes("modhera") || t.includes("sun temple")) {
+    return "Modhera Sun Temple (Gujarat) was built during the Solanki dynasty (associated with King Bhima I) along the Pushpavati river.";
+  }
+  if (t.includes("fcnr") || t.includes("ecb") || t.includes("ofcb") || t.includes("forex")) {
+    return "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.";
   }
   if (t.includes("ways and means") || t.includes("wma") || t.includes("sdf")) {
-    return "WMA & SDF are temporary liquidity facilities for States under Section 17(5) of the RBI Act, 1934.";
+    return "WMA & SDF are short-term liquidity facilities for States/UTs under Section 17(5) of the RBI Act, 1934.";
   }
-  if (t.includes("international investment position") || t.includes("invisibles") || t.includes("bpm6")) {
-    return "BoP & IIP follow IMF BPM6 standards; invisibles cover services, primary income & transfers.";
+  if (t.includes("international investment position") || t.includes("iip")) {
+    return "IIP tracks an economy's stock of external financial assets and liabilities; IMF BPM6 governs BoP/IIP standards.";
+  }
+  if (t.includes("executive director") || t.includes("rbi appoints")) {
+    return "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.";
+  }
+  if (t.includes("boxing federation") || t.includes("golf union") || t.includes("ioa")) {
+    return "Indian Olympic Association (IOA) coordinates national sports federations alongside the Ministry of Youth Affairs & Sports.";
+  }
+  if (t.includes("sovereign gold bond") || t.includes("sgb")) {
+    return "SGB tenure is 8 years with premature redemption option after 5 years; issued by RBI on behalf of Government of India.";
   }
   if (t.includes("monetary penalty") || t.includes("co-operative bank")) {
-    return "RBI imposes penalties for regulatory non-compliance under Banking Regulation Act, 1949 provisions.";
+    return "RBI levies monetary penalties for regulatory non-compliance under the Banking Regulation Act, 1949.";
   }
   if (t.includes("secretary-general") || t.includes("antónio guterres") || t.includes("unsc")) {
-    return "UN Secretary-General is appointed by UNGA on UNSC recommendation for a 5-year renewable term; HQ: New York.";
-  }
-  if (t.includes("trai") || t.includes("telecom")) {
-    return "TRAI was established under the TRAI Act, 1997 to regulate telecom services and tariffs in India.";
-  }
-  if (t.includes("lending and deposit rates") || t.includes("scheduled commercial banks")) {
-    return "SCBs are listed under the Second Schedule of the RBI Act, 1934 and follow MCLR/EBLR transmission norms.";
+    return "UN Secretary-General serves a 5-year renewable term on UNSC/UNGA process; UN headquarters is in New York.";
   }
   return CATEGORY_STATIC[category] || CATEGORY_STATIC.SCHEMES;
 }
@@ -119,7 +126,7 @@ function examsFor(sector, category) {
   if (sector === "BANKING" || ["BANKING", "INVESTMENTS", "ECONOMY"].includes(category)) {
     return ["RBI", "NABARD", "SIDBI", "EXIM", "IBPS_PO", "SBI_PO"];
   }
-  if (sector === "UPSC" || ["SCHEMES", "INTERNATIONAL", "DEFENCE", "ENVIRONMENT"].includes(category)) {
+  if (sector === "UPSC" || ["SCHEMES", "INTERNATIONAL", "DEFENCE", "ENVIRONMENT", "REPORTS_INDICES"].includes(category)) {
     return ["UPSC_PRELIMS", "SSC_CGL", "NABARD"];
   }
   return ["SSC_CGL", "SSC_CHSL", "RRB_PO"];
@@ -137,6 +144,7 @@ async function fetchWithRetry(url, source, retries = 1) {
   for (let attempt = 0; attempt <= retries; attempt += 1) {
     try {
       const res = await fetch(url, {
+        redirect: "follow",
         signal: AbortSignal.timeout(15000),
         headers: {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -152,7 +160,7 @@ async function fetchWithRetry(url, source, retries = 1) {
   return "";
 }
 
-async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString().slice(0, 10)) {
+async function fetchRbiPressReleases(limit = 5, today = new Date().toISOString().slice(0, 10)) {
   const urls = [
     "https://m.rbi.org.in/Scripts/BS_PressreleaseDisplay.aspx",
     "https://www.rbi.org.in/Scripts/BS_PressreleaseDisplay.aspx"
@@ -184,7 +192,7 @@ async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString()
         category,
         exams: examsFor(sector, category),
         headline,
-        summary: "RBI press release synced from official bulletin.",
+        summary: "RBI official release — check circular/bulletin details for exact figures and effective dates.",
         static_fact: pickStaticFact(category, headline),
         source_url: prUrl
       });
@@ -196,10 +204,10 @@ async function fetchRbiPressReleases(limit = 4, today = new Date().toISOString()
   return [];
 }
 
-async function fetchPibFallback(limit = 5, today = new Date().toISOString().slice(0, 10)) {
+async function fetchPibFallback(limit = 6, today = new Date().toISOString().slice(0, 10)) {
   const urls = [
     "https://www.pib.gov.in/allRel.aspx",
-    "https://pib.gov.in/allRel.aspx"
+    "https://www.pib.gov.in/PressReleasePage.aspx"
   ];
   for (const url of urls) {
     const html = await fetchWithRetry(url, "PIB-HTML", 1);
@@ -228,7 +236,7 @@ async function fetchPibFallback(limit = 5, today = new Date().toISOString().slic
         category,
         exams: examsFor(sector, category),
         headline,
-        summary: "PIB press release synced from official bulletin.",
+        summary: "PIB official release — verify nodal ministry, key provisions & scheme/policy scope.",
         static_fact: pickStaticFact(category, headline),
         source_url: prUrl
       });
@@ -279,16 +287,16 @@ function parseItems(xml, feed, today) {
   return parsed;
 }
 
-function buildQuizDistractors(correctFact) {
+function buildQuizDistractors(correctFact, allFacts = []) {
   const pool = [
-    "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
-    "Finance Commission is a statutory body constituted under Article 356.",
-    "Repo rate is fixed independently by commercial bank boards every quarter.",
-    "WMA & SDF are equity-linked instruments issued by NABARD under Basel III.",
-    "UN Secretary-General is elected directly by G20 Finance Ministers for 2 years."
-  ].filter((d) => d !== correctFact);
+    ...allFacts.filter((f) => f && f !== correctFact),
+    "SEBI Act, 1992 governs securities market regulation, not RBI monetary policy.",
+    "Article 356 deals with President's Rule in a State, not the Finance Commission.",
+    "Repo rate under the Liquidity Adjustment Facility is decided by RBI's MPC, not individual banks."
+  ];
 
-  return pool.slice(0, 3);
+  const unique = [...new Set(pool)];
+  return unique.slice(0, 3);
 }
 
 async function loadPreviousItems(outDir) {
@@ -318,7 +326,7 @@ async function run() {
     }
 
     if (!items.length && feed.source === "RBI") {
-      items = await fetchRbiPressReleases(feed.limit || 4, today);
+      items = await fetchRbiPressReleases(feed.limit || 5, today);
       if (items.length) {
         console.log(`[ok] RBI (HTML fallback): ${items.length} items`);
         rawItems.push(...items);
@@ -327,7 +335,7 @@ async function run() {
     }
 
     if (!items.length && feed.source === "PIB") {
-      items = await fetchPibFallback(feed.limit || 5, today);
+      items = await fetchPibFallback(feed.limit || 6, today);
       if (items.length) {
         console.log(`[ok] PIB (HTML fallback): ${items.length} items`);
         rawItems.push(...items);
@@ -362,8 +370,10 @@ async function run() {
     all.push(item);
   }
 
+  const allFacts = all.map((x) => x.static_fact).filter(Boolean);
+
   const quiz = all.slice(0, Math.min(10, all.length)).map((item, i) => {
-    const options = buildQuizDistractors(item.static_fact);
+    const options = buildQuizDistractors(item.static_fact, allFacts);
     const answer = i % 4;
     options.splice(answer, 0, item.static_fact);
     return {
