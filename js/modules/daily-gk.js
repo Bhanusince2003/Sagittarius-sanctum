@@ -1,42 +1,43 @@
 const MAX_DAYS = 15;
+const TODAY_STR = new Date().toISOString().slice(0, 10);
 
 const FALLBACK_GK = [
   {
     id: "gk-1",
-    date: "2027-01-01",
+    date: TODAY_STR,
     source: "RBI",
     sector: "BANKING",
     category: "BANKING",
     exams: ["RBI", "NABARD", "IBPS_PO", "SBI_PO"],
     headline: "RBI Liquidity & Repo Framework Review",
     summary: "Standing Deposit Facility and LAF corridor adjustments keep overnight rates anchored.",
-    static_fact: "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai)."
+    static_fact: "RBI Act 1934 Sec 17(5) — liquidity, WMA/SDF & monetary framework"
   },
   {
     id: "gk-2",
-    date: "2027-01-01",
+    date: TODAY_STR,
     source: "PIB",
     sector: "UPSC",
     category: "SCHEMES",
     exams: ["UPSC_PRELIMS", "SSC_CGL", "NABARD"],
     headline: "Parliamentary Committees & Budget Scrutiny",
     summary: "Department-related standing committees review demand for grants before session votes.",
-    static_fact: "Estimates Committee has 30 members, all from Lok Sabha; Rajya Sabha has no representation on it."
+    static_fact: "Estimates Committee (30 Lok Sabha members) • Nodal ministry, launch year & funding pattern"
   },
   {
     id: "gk-3",
-    date: "2027-01-01",
+    date: TODAY_STR,
     source: "PIB",
     sector: "UPSC",
     category: "ENVIRONMENT",
     exams: ["UPSC_PRELIMS", "NABARD"],
     headline: "Wetland Conservation & Ramsar Buffer Zones",
     summary: "Eco-sensitive catchment rules aim to curb siltation and preserve migratory habitats.",
-    static_fact: "Ramsar Convention was adopted in 1971; Montreux Record tracks ecological character changes."
+    static_fact: "Ramsar Convention (1971) & Montreux Record • Wetland ecology & conservation rules"
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan|assaulted|sexual assault|human rights commission|arrest|quench .* thirst|customer experience|discontent brews|candidate list|farewell|delay farewell)\b/i;
 
 const CATEGORIES = [
   "ALL",
@@ -102,20 +103,20 @@ function escapeHtml(text = "") {
 
 function inferCategory(row) {
   const text = `${row.headline || ""} ${row.summary || ""}`.toLowerCase();
-  if (/\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb)\b/.test(text)) return "BANKING";
-  if (/\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director)\b/.test(text)) return "APPOINTMENTS";
-  if (/\b(sun temple|temple|national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival|vedic|surya namaskar|monument)\b/.test(text)) return "CULTURE_FILM";
-  if (/\b(cricket|football|tennis|badminton|chess|olympic|world cup|medal|icc|fide|ipl|boxing federation|golf union|sports ministry|ioa)\b/.test(text)) return "SPORTS";
-  if (/\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|indian navy|indian army|air force|coast guard|security operations)\b/.test(text)) return "DEFENCE";
-  if (/\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence)\b/.test(text)) return "SCIENCE_TECH";
-  if (/\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|national park)\b/.test(text)) return "ENVIRONMENT";
-  if (/\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|exports|imports|international investment position|iip)\b/.test(text)) return "ECONOMY";
+  if (/\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director|rozgar mela|appointment letters)\b/.test(text)) return "APPOINTMENTS";
+  if (/\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb|forex|iip|denomination notes)\b/.test(text)) return "BANKING";
+  if (/\b(sun temple|temple|national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival|vedic|surya namaskar|monument|heritage|suryotsav)\b/.test(text)) return "CULTURE_FILM";
+  if (/\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl|boxing federation|golf union|sports ministry|ioa|championship|title|pwl|wrestling)\b/.test(text)) return "SPORTS";
+  if (/\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force|coast guard|security operations)\b/.test(text)) return "DEFENCE";
+  if (/\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security|mission|research|bess|battery energy storage)\b/.test(text)) return "SCIENCE_TECH";
+  if (/\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission|national park|forest|wildlife|greenhouse gas)\b/.test(text)) return "ENVIRONMENT";
+  if (/\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|customs duty|nse|bse|railway|act,\s*202\d|adb|world bank|loan|coal india|atf)\b/.test(text)) return "ECONOMY";
   if (/\b(index|ranking|survey|economic outlook|ease of doing business|global report)\b/.test(text)) return "REPORTS_INDICES";
-  if (/\b(authored|memoir|world .* day|national .* day)\b/.test(text)) return "BOOKS_DAYS";
-  if (/\b(award|prize|nobel|bharat ratna|padma|honour|laureate|knight)\b/.test(text)) return "AWARDS";
-  if (/\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex)\b/.test(text)) return "INVESTMENTS";
-  if (/\b(united nations|unsc|summit|bilateral|mou\b|treaty|g20|brics|asean|quad|ceasefire|truce)\b/.test(text)) return "INTERNATIONAL";
-  if (/\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|welfare)\b/.test(text)) return "SCHEMES";
+  if (/\b(authored|memoir|world .* day|national .* day|theme of the day)\b/.test(text)) return "BOOKS_DAYS";
+  if (/\b(award|prize|nobel|bharat ratna|padma|gallantry|honour|laureate|knight|nominations)\b/.test(text)) return "AWARDS";
+  if (/\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex|stake sale|funding round)\b/.test(text)) return "INVESTMENTS";
+  if (/\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|ceasefire|truce|un charter|international law)\b/.test(text)) return "INTERNATIONAL";
+  if (/\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare|bill|act|pariksha pe charcha|pattadar|tribunal|citizen'?s?\s+charter)\b/.test(text)) return "SCHEMES";
   if (row.category && CATEGORIES.includes(String(row.category).toUpperCase())) {
     return String(row.category).toUpperCase();
   }
@@ -125,13 +126,13 @@ function inferCategory(row) {
 function buildFallbackQuiz(items, batchDate) {
   const facts = items.map((x) => x.static_fact).filter(Boolean);
   const baseDistractors = [
-    "SEBI Act, 1992 governs securities market regulation, not RBI monetary policy.",
-    "Article 356 deals with President's Rule in a State, not the Finance Commission.",
-    "Repo rate under LAF is decided by RBI's MPC, not commercial bank boards."
+    "Verify statutory act/article, nodal ministry & headquarters for this topic.",
+    "Check institutional mandate, governing rules & India-specific context.",
+    "Cross-check official notification/release for scope, dates & definitions."
   ];
 
   return items.slice(0, Math.min(10, items.length)).map((item, i) => {
-    const correct = item.static_fact || "Revise core constitutional & banking statutes.";
+    const correct = item.static_fact || "Verify institutional authority, policy/legal basis & India exam relevance";
     const pool = [...facts.filter((f) => f !== correct), ...baseDistractors];
     const distractors = [...new Set(pool)].slice(0, 3);
     const options = [...distractors];
@@ -143,7 +144,7 @@ function buildFallbackQuiz(items, batchDate) {
       pack_id: `gk_${batchDate}`,
       section: "general_awareness",
       topic: `${item.category || item.sector || "GK"} Current + Static`,
-      question: `Based on "${decodeEntities(item.headline || "Current Affairs").slice(0, 85)}", which static reference links best?`,
+      question: `Based on "${decodeEntities(item.headline || "Current Affairs").slice(0, 85)}", which static focus applies best?`,
       options,
       answer,
       explanation: correct,
@@ -158,7 +159,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
 
   let items = FALLBACK_GK.map((row) => ({ ...row, category: inferCategory(row) }));
   let quiz = [];
-  let batchDate = new Date().toISOString().slice(0, 10);
+  let batchDate = TODAY_STR;
 
   const rawBatches = Array.isArray(manifest?.gk_batches) ? manifest.gk_batches : [];
   const rollingBatches = [...rawBatches]
@@ -272,7 +273,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
                         <span class="m8-chip">${escapeHtml(CATEGORY_LABELS[row.category] || row.category || "GENERAL")} • ${escapeHtml(row.source || row.sector || "GENERAL")} • ${escapeHtml(row.date || batchDate)}</span>
                         <h3>${escapeHtml(row.headline || "Current Affairs Note")}</h3>
                         <p>${escapeHtml(row.summary || "")}</p>
-                        <div class="gk-static-box"><strong>Static Link:</strong> ${escapeHtml(row.static_fact || "Revise core syllabus notes.")}</div>
+                        <div class="gk-static-box"><strong>Static Link:</strong> ${escapeHtml(row.static_fact || "Verify institutional authority, policy/legal basis & India exam relevance")}</div>
                       </article>
                     `
                   )
