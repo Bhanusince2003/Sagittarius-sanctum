@@ -1,13 +1,17 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 
+const MAX_DAYS = 15;
+
 const FEEDS = [
   {
     url: "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     fallbackUrls: [
       "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
       "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
-      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=2",
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=4",
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=5"
     ],
     source: "PIB",
     sector: "UPSC",
@@ -15,13 +19,55 @@ const FEEDS = [
     limit: 6,
     requireEnglish: true
   },
-  { url: "https://rbi.org.in/pressreleases_rss.xml", source: "RBI", sector: "BANKING", defaultCategory: "BANKING", limit: 5 },
-  { url: "https://feeds.feedburner.com/ndtvprofit-latest", source: "NDTV Profit", sector: "ECONOMY", defaultCategory: "ECONOMY", limit: 3 },
-  { url: "https://www.thehindu.com/news/international/feeder/default.rss", source: "TH-Intl", sector: "UPSC", defaultCategory: "INTERNATIONAL", limit: 3 },
-  { url: "https://www.thehindu.com/sport/feeder/default.rss", source: "TH-Sport", sector: "SSC", defaultCategory: "SPORTS", limit: 3 }
+  {
+    url: "https://rbi.org.in/pressreleases_rss.xml",
+    fallbackUrls: [
+      "https://www.rbi.org.in/pressreleases_rss.xml",
+      "https://m.rbi.org.in/pressreleases_rss.xml"
+    ],
+    source: "RBI",
+    sector: "BANKING",
+    defaultCategory: "BANKING",
+    limit: 5
+  },
+  {
+    url: "https://www.thehindu.com/news/national/feeder/default.rss",
+    source: "TH-National",
+    sector: "UPSC",
+    defaultCategory: "SCHEMES",
+    limit: 4
+  },
+  {
+    url: "https://www.thehindu.com/business/feeder/default.rss",
+    source: "TH-Business",
+    sector: "BANKING",
+    defaultCategory: "ECONOMY",
+    limit: 3
+  },
+  {
+    url: "https://feeds.feedburner.com/ndtvprofit-latest",
+    source: "NDTV Profit",
+    sector: "BANKING",
+    defaultCategory: "ECONOMY",
+    limit: 2
+  },
+  {
+    url: "https://www.thehindu.com/news/international/feeder/default.rss",
+    source: "TH-Intl",
+    sector: "UPSC",
+    defaultCategory: "INTERNATIONAL",
+    limit: 2
+  },
+  {
+    url: "https://www.thehindu.com/sport/feeder/default.rss",
+    source: "TH-Sport",
+    sector: "SSC",
+    defaultCategory: "SPORTS",
+    limit: 2
+  }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
@@ -110,15 +156,6 @@ function pickStaticFact(category, text) {
   if (t.includes("boxing federation") || t.includes("golf union") || t.includes("ioa")) {
     return "Indian Olympic Association (IOA) coordinates national sports federations alongside the Ministry of Youth Affairs & Sports.";
   }
-  if (t.includes("sovereign gold bond") || t.includes("sgb")) {
-    return "SGB tenure is 8 years with premature redemption option after 5 years; issued by RBI on behalf of Government of India.";
-  }
-  if (t.includes("monetary penalty") || t.includes("co-operative bank")) {
-    return "RBI levies monetary penalties for regulatory non-compliance under the Banking Regulation Act, 1949.";
-  }
-  if (t.includes("secretary-general") || t.includes("antónio guterres") || t.includes("unsc")) {
-    return "UN Secretary-General serves a 5-year renewable term on UNSC/UNGA process; UN headquarters is in New York.";
-  }
   return CATEGORY_STATIC[category] || CATEGORY_STATIC.SCHEMES;
 }
 
@@ -148,7 +185,7 @@ async function fetchWithRetry(url, source, retries = 1) {
         signal: AbortSignal.timeout(15000),
         headers: {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Accept": "application/rss+xml, application/xml, text/xml, */*"
+          "Accept": "application/rss+xml, application/xml, text/xml, text/html, */*"
         }
       });
       if (res.ok) return await res.text();
@@ -207,6 +244,7 @@ async function fetchRbiPressReleases(limit = 5, today = new Date().toISOString()
 async function fetchPibFallback(limit = 6, today = new Date().toISOString().slice(0, 10)) {
   const urls = [
     "https://www.pib.gov.in/allRel.aspx",
+    "https://pib.gov.in/allRel.aspx",
     "https://www.pib.gov.in/PressReleasePage.aspx"
   ];
   for (const url of urls) {
@@ -292,26 +330,42 @@ function buildQuizDistractors(correctFact, allFacts = []) {
     ...allFacts.filter((f) => f && f !== correctFact),
     "SEBI Act, 1992 governs securities market regulation, not RBI monetary policy.",
     "Article 356 deals with President's Rule in a State, not the Finance Commission.",
-    "Repo rate under the Liquidity Adjustment Facility is decided by RBI's MPC, not individual banks."
+    "Repo rate under LAF is decided by RBI's MPC, not commercial bank boards."
   ];
-
-  const unique = [...new Set(pool)];
-  return unique.slice(0, 3);
+  return [...new Set(pool)].slice(0, 3);
 }
 
-async function loadPreviousItems(outDir) {
-  try {
-    const prev = JSON.parse(await fs.readFile(path.join(outDir, "latest.json"), "utf8"));
-    return Array.isArray(prev?.items) ? prev.items : [];
-  } catch {
-    return [];
+async function pruneOldBatches(outDir, batches, keepDays = MAX_DAYS) {
+  const sorted = [...batches]
+    .filter((b) => b?.date)
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+
+  const dedupedBatches = [];
+  const seenDates = new Set();
+  for (const b of sorted) {
+    if (seenDates.has(b.date)) continue;
+    seenDates.add(b.date);
+    dedupedBatches.push(b);
   }
+
+  const kept = dedupedBatches.slice(0, keepDays);
+  const removed = dedupedBatches.slice(keepDays);
+
+  for (const oldBatch of removed) {
+    const fileName = oldBatch.path ? path.basename(oldBatch.path) : `${oldBatch.date}.json`;
+    const targetPath = path.join(outDir, fileName);
+    try {
+      await fs.unlink(targetPath);
+      console.log(`[pruned] deleted old batch ${fileName}`);
+    } catch {}
+  }
+
+  return kept;
 }
 
 async function run() {
   const today = new Date().toISOString().slice(0, 10);
   const outDir = path.resolve("data/gk");
-  const prevItems = await loadPreviousItems(outDir);
   const rawItems = [];
 
   for (const feed of FEEDS) {
@@ -345,15 +399,6 @@ async function run() {
 
     if (!items.length) {
       console.log(`[skip] ${feed.source}`);
-      if (feed.source === "RBI" || feed.source === "PIB") {
-        const cached = prevItems
-          .filter((it) => it.source === feed.source && (!feed.requireEnglish || !DEVANAGARI_RE.test(it.headline || "")))
-          .slice(0, feed.limit);
-        if (cached.length) {
-          console.log(`[cache] ${feed.source}: ${cached.length} English items retained`);
-          rawItems.push(...cached);
-        }
-      }
       continue;
     }
 
@@ -364,7 +409,7 @@ async function run() {
   const seen = new Set();
   const all = [];
   for (const item of rawItems) {
-    const key = `${item.source || ""}::${(item.source_url || item.headline).toLowerCase().replace(/\W+/g, "").slice(0, 90)}`;
+    const key = `${(item.source_url || item.headline).toLowerCase().replace(/\W+/g, "").slice(0, 90)}`;
     if (!key || seen.has(key)) continue;
     seen.add(key);
     all.push(item);
@@ -401,12 +446,12 @@ async function run() {
     manifest = JSON.parse(await fs.readFile(manifestPath, "utf8"));
   } catch {}
 
-  manifest.gk_batches = Array.isArray(manifest.gk_batches) ? manifest.gk_batches : [];
-  const entry = { id: `gk-${today}`, date: today, path: `data/gk/${today}.json` };
-  if (!manifest.gk_batches.some((b) => b.date === today)) {
-    manifest.gk_batches.unshift(entry);
-  }
+  let batches = Array.isArray(manifest.gk_batches) ? manifest.gk_batches : [];
+  const todayEntry = { id: `gk-${today}`, date: today, path: `data/gk/${today}.json` };
+  batches = [todayEntry, ...batches.filter((b) => b?.date !== today)];
+  manifest.gk_batches = await pruneOldBatches(outDir, batches, MAX_DAYS);
   manifest.gk_latest = "data/gk/latest.json";
+
   await fs.writeFile(manifestPath, JSON.stringify(manifest, null, 2));
 }
 

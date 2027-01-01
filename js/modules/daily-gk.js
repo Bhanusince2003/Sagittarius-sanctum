@@ -1,3 +1,5 @@
+const MAX_DAYS = 15;
+
 const FALLBACK_GK = [
   {
     id: "gk-1",
@@ -34,7 +36,7 @@ const FALLBACK_GK = [
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to)\b/i;
 
 const CATEGORIES = [
   "ALL",
@@ -158,11 +160,15 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
   let quiz = [];
   let batchDate = new Date().toISOString().slice(0, 10);
 
-  const batches = Array.isArray(manifest?.gk_batches) ? manifest.gk_batches : [];
-  const candidatePaths = [
-    manifest?.gk_latest,
-    ...batches.slice(0, 3).map((b) => b?.path)
-  ].filter(Boolean);
+  const rawBatches = Array.isArray(manifest?.gk_batches) ? manifest.gk_batches : [];
+  const rollingBatches = [...rawBatches]
+    .filter((b) => b?.path && b?.date)
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)))
+    .slice(0, MAX_DAYS);
+
+  const candidatePaths = rollingBatches.length
+    ? rollingBatches.map((b) => b.path)
+    : [manifest?.gk_latest].filter(Boolean);
 
   if (candidatePaths.length) {
     try {
@@ -177,8 +183,11 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         if (Array.isArray(json)) {
           loaded.push(...json);
         } else {
-          if (json.date) batchDate = json.date;
-          if (Array.isArray(json.items)) loaded.push(...json.items);
+          const itemDate = json.date || batchDate;
+          if (!quiz.length && json.date) batchDate = json.date;
+          if (Array.isArray(json.items)) {
+            loaded.push(...json.items.map((it) => ({ ...it, date: it.date || itemDate })));
+          }
           if (!quiz.length && Array.isArray(json.quiz) && json.quiz.length) {
             quiz = json.quiz;
           }
@@ -191,11 +200,12 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         const headline = decodeEntities(row.headline || "");
         const summary = decodeEntities(row.summary || "");
         if (NOISE_RE.test(`${headline} ${summary}`)) continue;
-        const key = `${row.source || ""}::${(row.source_url || row.id || headline).toLowerCase().replace(/\W+/g, "").slice(0, 90)}`;
+        const key = `${(row.source_url || row.headline).toLowerCase().replace(/\W+/g, "").slice(0, 90)}`;
         if (seenKeys.has(key)) continue;
         seenKeys.add(key);
         const normalized = {
           ...row,
+          date: row.date || batchDate,
           headline,
           summary,
           static_fact: decodeEntities(row.static_fact || "")
@@ -203,6 +213,8 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         normalized.category = inferCategory(normalized);
         deduped.push(normalized);
       }
+
+      deduped.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
       if (deduped.length) items = deduped;
     } catch {}
   }
@@ -213,13 +225,17 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
 
   let activeSector = "ALL";
   let activeCategory = "ALL";
+  let activeDate = "ALL";
+
+  const availableDates = [...new Set(items.map((x) => x.date).filter(Boolean))].slice(0, MAX_DAYS);
 
   function draw() {
     const sectors = ["ALL", "BANKING", "SSC", "UPSC"];
     const filtered = items.filter((x) => {
+      const dateOk = activeDate === "ALL" || x.date === activeDate;
       const sectorOk = activeSector === "ALL" || String(x.sector || "").toUpperCase() === activeSector;
       const catOk = activeCategory === "ALL" || String(x.category || "").toUpperCase() === activeCategory;
-      return sectorOk && catOk;
+      return dateOk && sectorOk && catOk;
     });
 
     const quizCount = quiz.length;
@@ -229,6 +245,12 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         <div class="m8-head">
           <h2>Daily GK &amp; Linked Static</h2>
           <div class="m8-filters" style="flex-wrap:wrap;gap:8px;align-items:center;">
+            <select id="gk-date-select" class="m8-chip" style="padding:6px 10px;cursor:pointer;">
+              <option value="ALL" ${activeDate === "ALL" ? "selected" : ""}>Last ${MAX_DAYS} Days (${availableDates.length}d)</option>
+              ${availableDates.map(
+                (d) => `<option value="${d}" ${activeDate === d ? "selected" : ""}>${d}</option>`
+              ).join("")}
+            </select>
             ${sectors
               .map((s) => `<button type="button" class="m8-chip ${activeSector === s ? "is-active" : ""}" data-sector="${s}">${s}</button>`)
               .join("")}
@@ -255,11 +277,16 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
                     `
                   )
                   .join("")
-              : `<div class="gk-static-box">Ee filter ki ippatiki items levu — "All Categories" leda "ALL" select cheyyi.</div>`
+              : `<div class="gk-static-box">Ee filter ki ippatiki items levu — "Last 15 Days", "ALL", leda "All Categories" select cheyyi.</div>`
           }
         </div>
       </div>
     `;
+
+    host.querySelector("#gk-date-select")?.addEventListener("change", (e) => {
+      activeDate = e.target.value;
+      draw();
+    });
 
     host.querySelectorAll("[data-sector]").forEach((btn) => {
       btn.addEventListener("click", () => {

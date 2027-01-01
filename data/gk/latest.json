@@ -2,92 +2,12 @@
   "date": "2027-01-01",
   "items": [
     {
-      "id": "gk-rbi-1-9x9sjx",
+      "id": "gk-banking-1-9x9siw",
       "date": "2027-01-01",
-      "pubDate": "2027-01-01T11:53:06.131Z",
+      "pubDate": "Thu, 31 Dec 2026 17:30:00",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
-      "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
-      ],
-      "headline": "Reserve Bank of India Launches Four Key Digital Initiatives",
-      "summary": "RBI official release — check circular/bulletin details for exact figures and effective dates.",
-      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64316"
-    },
-    {
-      "id": "gk-rbi-2-9x9sjv",
-      "date": "2027-01-01",
-      "pubDate": "2027-01-01T11:53:06.131Z",
-      "source": "RBI",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
-      ],
-      "headline": "RBI appoints Smt. Reeny Ajith as new Executive Director",
-      "summary": "RBI official release — check circular/bulletin details for exact figures and effective dates.",
-      "static_fact": "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64314"
-    },
-    {
-      "id": "gk-rbi-3-9x9sju",
-      "date": "2027-01-01",
-      "pubDate": "2027-01-01T11:53:06.132Z",
-      "source": "RBI",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
-      ],
-      "headline": "Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas Foreign Currency Borrowings (OFCBs) under Reserve Bank’s Swap facility",
-      "summary": "RBI official release — check circular/bulletin details for exact figures and effective dates.",
-      "static_fact": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64313"
-    },
-    {
-      "id": "gk-rbi-4-jbwtdt",
-      "date": "2027-01-01",
-      "pubDate": "2027-01-01T11:53:06.135Z",
-      "source": "RBI",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
-      ],
-      "headline": "Review of Ways and Means Advances to State Governments",
-      "summary": "RBI official release — check circular/bulletin details for exact figures and effective dates.",
-      "static_fact": "WMA & SDF are short-term liquidity facilities for States/UTs under Section 17(5) of the RBI Act, 1934.",
-      "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
-    },
-    {
-      "id": "gk-rbi-5-9x9siw",
-      "date": "2027-01-01",
-      "pubDate": "2027-01-01T11:53:06.135Z",
-      "source": "RBI",
-      "sector": "BANKING",
-      "category": "ECONOMY",
       "exams": [
         "RBI",
         "NABARD",
@@ -97,15 +17,15 @@
         "SBI_PO"
       ],
       "headline": "India’s International Investment Position (IIP), September 2026",
-      "summary": "RBI official release — check circular/bulletin details for exact figures and effective dates.",
-      "static_fact": "IIP tracks an economy's stock of external financial assets and liabilities; IMF BPM6 governs BoP/IIP standards.",
+      "summary": "The Reserve Bank releases the quarterly data on International Investment Position (IIP) of India, providing the stock of external assets and external liabilities as on end of the quarter, with the break-ups in terms of i",
+      "static_fact": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300"
     },
     {
-      "id": "gk-economy-1-gvbzwx",
+      "id": "gk-economy-2-9x9s07",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:00:23 +0530",
-      "source": "NDTV Profit",
+      "pubDate": "Thu, 31 Dec 2026 17:30:00",
+      "source": "RBI",
       "sector": "BANKING",
       "category": "ECONOMY",
       "exams": [
@@ -116,13 +36,201 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Hitman At 300: Rohit Sharma On Brink Of Two Big ODI Milestones",
-      "summary": "Rohit is 181 runs away from surpassing Mahela Jayawardene's ODI tally and could also move past Yuvraj Singh in India's list of most-capped players during the three-match series.",
+      "headline": "Monthly Data on India’s International Trade in Services for the Month of November 2026",
+      "summary": "The values of exports and imports of services during November 2026 are presented in the following table. International Trade in Services (US$ million) Month Exports Imports 2025-26 2026-27 2025-26 2026-27 April PR 32,846",
       "static_fact": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-      "source_url": "https://www.ndtvprofit.com/sports/hitman-at-300-rohit-sharma-on-brink-of-two-big-odi-milestones-12538562#publisher=newsstand"
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64299"
     },
     {
-      "id": "gk-economy-2-nz2187",
+      "id": "gk-banking-3-9x9s06",
+      "date": "2027-01-01",
+      "pubDate": "Thu, 31 Dec 2026 17:00:00",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "Sectoral Deployment of Credit by NBFC – November 2026",
+      "summary": "Data on sectoral deployment of credit by non-banking financial companies (NBFCs) for the month of November 2026, collected from major NBFCs and housing finance companies (HFCs), are set out in the Statement 1 . On a year",
+      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298"
+    },
+    {
+      "id": "gk-banking-4-9x9s05",
+      "date": "2027-01-01",
+      "pubDate": "Thu, 31 Dec 2026 17:00:00",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "Sectoral Deployment of Bank Credit – November 2026",
+      "summary": "Data on sectoral deployment of bank credit for the month of November 2026, collected from 41 select scheduled commercial banks (SCBs), which together account for about 95 per cent of the total non-food credit by all SCBs",
+      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64297"
+    },
+    {
+      "id": "gk-banking-5-9x9s04",
+      "date": "2027-01-01",
+      "pubDate": "Thu, 31 Dec 2026 16:30:00",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "Result: Conversion/Switch Auction of State Government Securities",
+      "summary": "A. Source Security 7.6% Andhra Pradesh SDL 2027 (maturing on Apr 26, 2027) 7.54% Andhra Pradesh SGS 2029 (maturing on Jan 11, 2029) 7.61% Assam SDL 2027 (maturing on Oct 25, 2027) 7.97% Assam SDL 2028 (maturing on Apr 11",
+      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64296"
+    },
+    {
+      "id": "gk-schemes-1-1jrni3",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:27:53 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Discontent brews in Punjab Congress after release of first candidate list",
+      "summary": "Punjab Congress president Pargat Singh says discussions on all 117 Assembly seats in Punjab were held and the party will announce its decisions in the coming days",
+      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "source_url": "https://www.thehindu.com/news/national/punjab/discontent-brews-in-punjab-congress-after-release-of-first-candidate-list/article71879789.ece"
+    },
+    {
+      "id": "gk-schemes-2-yvwq5n",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:27:08 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Government not serious about protecting India’s digital sovereignty: Congress on dominance of U.S. firms in UPI",
+      "summary": "Jairam Ramesh said a seven-year transition for PhonePe and Google Pay shows a lack of seriousness, after the NPCI extended the deadline for its 30% market share cap on UPI apps to December 31, 2027",
+      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "source_url": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece"
+    },
+    {
+      "id": "gk-schemes-3-mdle3v",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:31:19 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along with host of security features",
+      "summary": "New additions include UV fibres and anti-counterfeiting/copying mechanism",
+      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "source_url": "https://www.thehindu.com/news/national/telangana/telanganas-new-pattadar-passbooks-to-have-land-parcel-map-bhu-dhar-number-along-with-host-of-security-features/article71879665.ece"
+    },
+    {
+      "id": "gk-schemes-4-deop8s",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:31:27 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Madurai jail riots: Prisoners booked for attempt to murder, bid to escape",
+      "summary": "26 inmates have been transferred to various prisons across Tamil Nadu",
+      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-jail-riots-prisoners-booked-for-attempt-to-murder-bid-to-escape/article71879835.ece"
+    },
+    {
+      "id": "gk-economy-1-491rgw",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:10:36 +0530",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
+      "summary": "Robust GST collections and encouraging automobile sales data helped cushion the fall in the markets",
+      "static_fact": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+      "source_url": "https://www.thehindu.com/business/markets/stock-markets-end-first-trading-session-of-2027-on-bearish-note-amid-sharp-rally-in-oil-prices/article71879983.ece"
+    },
+    {
+      "id": "gk-banking-2-6dg298",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:05:13 +0530",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+      "summary": "In addition to the improved security features, the new ₹10 and ₹20 banknotes will be slightly thicker for improved durability",
+      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece"
+    },
+    {
+      "id": "gk-economy-3-v7e4nw",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:02:13 +0530",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "exams": [
+        "RBI",
+        "NABARD",
+        "SIDBI",
+        "EXIM",
+        "IBPS_PO",
+        "SBI_PO"
+      ],
+      "headline": "Rupee closes first trading session of 2027 down 10 paise at 93.56",
+      "summary": "Forex traders said Brent crude price climbed over 7% following reports that U.S. President Donald Trump was weighing renewed military strikes against Iran.",
+      "static_fact": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
+      "source_url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece"
+    },
+    {
+      "id": "gk-economy-1-nz2187",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 16:50:20 +0530",
       "source": "NDTV Profit",
@@ -142,7 +250,7 @@
       "source_url": "https://www.ndtvprofit.com/india/from-bedsheet-theft-to-damaging-seats-what-fines-apply-under-the-new-railway-law-12538468#publisher=newsstand"
     },
     {
-      "id": "gk-economy-3-ptis0z",
+      "id": "gk-economy-2-ptis0z",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 16:35:48 +0530",
       "source": "NDTV Profit",
@@ -196,23 +304,6 @@
       "source_url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece"
     },
     {
-      "id": "gk-international-3-si3h8g",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 15:24:04 +0530",
-      "source": "TH-Intl",
-      "sector": "UPSC",
-      "category": "INTERNATIONAL",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "Iran to host regional summit as U.S. weighs new attacks",
-      "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
-      "static_fact": "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
-      "source_url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece"
-    },
-    {
       "id": "gk-sports-1-i2pyci",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 11:09:25 +0530",
@@ -230,9 +321,9 @@
       "source_url": "https://www.thehindu.com/sport/boxing-federation-of-india-indian-golf-union-suspended-by-sports-ministry-over-governance-failures-infighting/article71878991.ece"
     },
     {
-      "id": "gk-sports-2-5jx7oc",
+      "id": "gk-sports-2-zbhc23",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 10:46:53 +0530",
+      "pubDate": "Fri, 01 Jan 2027 00:05:06 +0530",
       "source": "TH-Sport",
       "sector": "SSC",
       "category": "SPORTS",
@@ -241,27 +332,10 @@
         "SSC_CHSL",
         "RRB_PO"
       ],
-      "headline": "Real Madrid reaches agreement with Manchester United to sign 16-year-old striker Gabriel",
-      "summary": "The 16-year-old striker was the United academy's player of the year last season and is considered to be among the brightest young talents in European soccer",
+      "headline": "Can Manas Dhamne quench Indian tennis’ singles thirst?",
+      "summary": "The teenager’s accomplishments have been modest thus far, but he is highly rated and has been receiving wholesome backing from global sports company IMG. After spending 2026 transitioning from Futures to Challengers, he ",
       "static_fact": "Track governing federation (ICC, FIDE, IOA, BWF, FIFA), host venue, format & major records.",
-      "source_url": "https://www.thehindu.com/sport/football/real-madrid-reaches-agreement-with-manchester-united-to-sign-16-year-old-striker-gabriel/article71879119.ece"
-    },
-    {
-      "id": "gk-sports-3-bxufow",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 00:07:37 +0530",
-      "source": "TH-Sport",
-      "sector": "SSC",
-      "category": "SPORTS",
-      "exams": [
-        "SSC_CGL",
-        "SSC_CHSL",
-        "RRB_PO"
-      ],
-      "headline": "‘King’ Carlsen and drama remain inseparable",
-      "summary": "SPORTS update synced from live feed.",
-      "static_fact": "Track governing federation (ICC, FIDE, IOA, BWF, FIFA), host venue, format & major records.",
-      "source_url": "https://www.thehindu.com/sport/king-carlsen-and-drama-remain-inseparable/article71877796.ece"
+      "source_url": "https://www.thehindu.com/sport/tennis/can-manas-dhamne-quench-indian-tennis-singles-thirst/article71877774.ece"
     }
   ],
   "quiz": [
@@ -270,31 +344,31 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"Reserve Bank of India Launches Four Key Digital Initiatives\"), which static anchor applies?",
+      "question": "Based on today's BANKING brief (\"India’s International Investment Position (IIP), September 2026\"), which static anchor applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
         "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "WMA & SDF are short-term liquidity facilities for States/UTs under Section 17(5) of the RBI Act, 1934."
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
       ],
       "answer": 0,
-      "explanation": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "explanation": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-2",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"RBI appoints Smt. Reeny Ajith as new Executive Director\"), which static anchor applies?",
+      "topic": "ECONOMY • BANKING",
+      "question": "Based on today's ECONOMY brief (\"Monthly Data on India’s International Trade in Services for the Month of November 202\"), which static anchor applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
         "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "WMA & SDF are short-term liquidity facilities for States/UTs under Section 17(5) of the RBI Act, 1934."
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
       ],
       "answer": 1,
-      "explanation": "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
+      "explanation": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
       "target_sec": 45
     },
     {
@@ -302,15 +376,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and\"), which static anchor applies?",
+      "question": "Based on today's BANKING brief (\"Sectoral Deployment of Credit by NBFC – November 2026\"), which static anchor applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
         "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "WMA & SDF are short-term liquidity facilities for States/UTs under Section 17(5) of the RBI Act, 1934."
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
       ],
       "answer": 2,
-      "explanation": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
+      "explanation": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
       "target_sec": 45
     },
     {
@@ -318,111 +392,111 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"Review of Ways and Means Advances to State Governments\"), which static anchor applies?",
+      "question": "Based on today's BANKING brief (\"Sectoral Deployment of Bank Credit – November 2026\"), which static anchor applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
         "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "WMA & SDF are short-term liquidity facilities for States/UTs under Section 17(5) of the RBI Act, 1934."
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
       ],
       "answer": 3,
-      "explanation": "WMA & SDF are short-term liquidity facilities for States/UTs under Section 17(5) of the RBI Act, 1934.",
+      "explanation": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-5",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"India’s International Investment Position (IIP), September 2026\"), which static anchor applies?",
+      "topic": "BANKING • BANKING",
+      "question": "Based on today's BANKING brief (\"Result: Conversion/Switch Auction of State Government Securities\"), which static anchor applies?",
       "options": [
-        "IIP tracks an economy's stock of external financial assets and liabilities; IMF BPM6 governs BoP/IIP standards.",
         "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999."
+        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
       ],
       "answer": 0,
-      "explanation": "IIP tracks an economy's stock of external financial assets and liabilities; IMF BPM6 governs BoP/IIP standards.",
+      "explanation": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-6",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"Hitman At 300: Rohit Sharma On Brink Of Two Big ODI Milestones\"), which static anchor applies?",
+      "topic": "SCHEMES • UPSC",
+      "question": "Based on today's SCHEMES brief (\"Discontent brews in Punjab Congress after release of first candidate list\"), which static anchor applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
         "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999."
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
       ],
       "answer": 1,
-      "explanation": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-7",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"From Bedsheet Theft To Damaging Seats: What Fines Apply Under The New Railway Law\"), which static anchor applies?",
+      "topic": "SCHEMES • UPSC",
+      "question": "Based on today's SCHEMES brief (\"Government not serious about protecting India’s digital sovereignty: Congress on domi\"), which static anchor applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
+        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
         "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999."
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
       ],
       "answer": 2,
-      "explanation": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-8",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"Northeast Frontier Railway’s New Timetable From Jan 1: Vande Bharat Sleeper Among 34 \"), which static anchor applies?",
+      "topic": "SCHEMES • UPSC",
+      "question": "Based on today's SCHEMES brief (\"Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along wit\"), which static anchor applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
         "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI."
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
       ],
       "answer": 3,
-      "explanation": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-9",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "INTERNATIONAL • UPSC",
-      "question": "Based on today's INTERNATIONAL brief (\"Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire viol\"), which static anchor applies?",
+      "topic": "SCHEMES • UPSC",
+      "question": "Based on today's SCHEMES brief (\"Madurai jail riots: Prisoners booked for attempt to murder, bid to escape\"), which static anchor applies?",
       "options": [
-        "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999."
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
       ],
       "answer": 0,
-      "explanation": "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
+      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-10",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "INTERNATIONAL • UPSC",
-      "question": "Based on today's INTERNATIONAL brief (\"Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 m\"), which static anchor applies?",
+      "topic": "ECONOMY • BANKING",
+      "question": "Based on today's ECONOMY brief (\"Stock markets end first trading session of 2027 on bearish note amid sharp rally in o\"), which static anchor applies?",
       "options": [
+        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
+        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
         "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
-        "RBI is governed by its Central Board of Directors under the RBI Act, 1934 with headquarters in Mumbai.",
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999."
+        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
       ],
       "answer": 1,
-      "explanation": "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
+      "explanation": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
       "target_sec": 45
     }
   ]
