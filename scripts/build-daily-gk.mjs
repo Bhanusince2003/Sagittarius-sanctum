@@ -59,7 +59,7 @@ const FEEDS = [
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+ as both sides|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan|assaulted|human rights commission|arrest|quench .* thirst|customer experience)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
@@ -67,17 +67,17 @@ const CATEGORY_RULES = [
   { category: "APPOINTMENTS", re: /\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director|rozgar mela|appointment letters)\b/i },
   { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb|forex|iip|denomination notes)\b/i },
   { category: "CULTURE_FILM", re: /\b(sun temple|temple|national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival|vedic|surya namaskar|monument|heritage|suryotsav)\b/i },
-  { category: "SPORTS", re: /\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl|boxing federation|golf union|sports ministry|ioa|championship|title)\b/i },
+  { category: "SPORTS", re: /\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl|boxing federation|golf union|sports ministry|ioa|championship|title|pwl|wrestling)\b/i },
   { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force|coast guard|security operations)\b/i },
-  { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security|mission|research)\b/i },
+  { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security|mission|research|bess|battery energy storage)\b/i },
   { category: "ENVIRONMENT", re: /\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission|national park|forest|wildlife|greenhouse gas)\b/i },
-  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|customs duty|nse|bse|railway|act,\s*202\d|adb|world bank|loan)\b/i },
+  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|customs duty|nse|bse|railway|act,\s*202\d|adb|world bank|loan|coal india|atf)\b/i },
   { category: "REPORTS_INDICES", re: /\b(index|ranking|survey|economic outlook|ease of doing business|global report)\b/i },
   { category: "BOOKS_DAYS", re: /\b(authored|memoir|world .* day|national .* day|theme of the day)\b/i },
   { category: "AWARDS", re: /\b(award|prize|nobel|bharat ratna|padma|gallantry|honour|laureate|knight|nominations)\b/i },
   { category: "INVESTMENTS", re: /\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex|stake sale|funding round)\b/i },
   { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|ceasefire|truce)\b/i },
-  { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare|bill|act|pariksha pe charcha|pattadar|tribunal)\b/i }
+  { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare|bill|act|pariksha pe charcha|pattadar|tribunal|citizen's charter)\b/i }
 ];
 
 function decodeXmlEntities(xml = "") {
@@ -121,7 +121,9 @@ function buildStaticForItem(category, headline, summary) {
   if (lawMatch) parts.push(`Statute/Ref: ${lawMatch[0].trim()}`);
 
   if (/\b(executive director|cbdt|chairman|governor|appointed|takes charge|rozgar mela)\b/i.test(lower)) {
-    parts.push("Check appointing body, tenure/service rules, institutional mandate & HQ");
+    parts.push("Appointing body, tenure/retirement rules, statutory board & HQ");
+  } else if (/\b(citizen's charter|charter)\b/i.test(lower)) {
+    parts.push("DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal");
   } else if (/\b(ways and means|wma|sdf)\b/i.test(lower)) {
     parts.push("RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics");
   } else if (/\b(fcnr|ecb|ofcb|forex|swap)\b/i.test(lower)) {
@@ -130,22 +132,22 @@ function buildStaticForItem(category, headline, summary) {
     parts.push("IMF BPM6 framework — external financial assets vs liabilities & BoP link");
   } else if (/\b(denomination notes|banknotes|currency)\b/i.test(lower)) {
     parts.push("RBI Act Sec 22 & Currency/Bank Note printing presses & security norms");
-  } else if (/\b(customs duty|tariff|cotton|duty exemption)\b/i.test(lower)) {
-    parts.push("Customs Act, 1962 / CBIC / Commerce Ministry — duty exemptions & trade policy");
-  } else if (/\b(c\.\s*r\.\s*rao|award|prize|nobel|padma)\b/i.test(lower)) {
-    parts.push("Awarding ministry/body, eligibility/year instituted & domain significance");
+  } else if (/\b(bess|battery energy storage|electricity)\b/i.test(lower)) {
+    parts.push("Grid-scale BESS, peak load balancing & State electricity/clean energy targets");
+  } else if (/\b(coal india|coal|atf|customs duty|tariff)\b/i.test(lower)) {
+    parts.push("Nodal ministry/PSUs, production/duty rules & energy/trade impact");
   } else if (/\b(tribunal|water disputes|mahanadi|inter-state)\b/i.test(lower)) {
     parts.push("Article 262 & Inter-State River Water Disputes Act, 1956 — riparian states & basin");
   } else if (/\b(pattadar|land|bhu-dhar)\b/i.test(lower)) {
     parts.push("Land records modernization, digital survey/unique IDs & state revenue rules");
-  } else if (/\b(sun temple|temple|heritage|gi tag)\b/i.test(lower)) {
-    parts.push("Dynasty, patron ruler, architectural style, river/state & heritage status");
-  } else if (/\b(adb|world bank|loan|bilateral|summit|un)\b/i.test(lower)) {
-    parts.push("Institution HQ, lending/membership structure, partner/project & India role");
+  } else if (/\b(pwl|wrestling|federation|boxing|golf|olympic|championship|cup)\b/i.test(lower)) {
+    parts.push("Governing federation, IOA/Ministry oversight, venue/dates & tournament facts");
+  } else if (/\b(summit|bilateral|un|treaty|ties)\b/i.test(lower)) {
+    parts.push("Diplomatic/multilateral forum, regional context, agreements & India's role");
   } else if (/\b(scheme|yojana|mission|ministry)\b/i.test(lower)) {
     parts.push("Nodal ministry, launch year, target group, funding pattern & key features");
   } else {
-    parts.push(`Exam focus (${category}): governing body/act, key provisions & India impact`);
+    parts.push("Verify institutional authority, policy/legal basis & India exam relevance");
   }
 
   return parts.join(" • ");
@@ -170,6 +172,7 @@ function hashCode(str = "") {
 }
 
 async function fetchWithRetry(url, source, retries = 1) {
+  let lastReason = "no response";
   for (let attempt = 0; attempt <= retries; attempt += 1) {
     try {
       const res = await fetch(url, {
@@ -182,37 +185,42 @@ async function fetchWithRetry(url, source, retries = 1) {
           "Cache-Control": "no-cache"
         }
       });
-      if (res.ok) return await res.text();
-      console.warn(`[warn] ${source} HTTP ${res.status} (attempt ${attempt + 1})`);
+      if (res.ok) {
+        const text = await res.text();
+        if (text && text.trim().length > 0) return { text, reason: "ok" };
+        lastReason = "empty body";
+      } else {
+        lastReason = `HTTP ${res.status}`;
+        console.warn(`[warn] ${source} ${lastReason} (attempt ${attempt + 1})`);
+      }
     } catch (err) {
-      const reason = err?.name === "TimeoutError" || /abort/i.test(err?.message || "")
+      lastReason = err?.name === "TimeoutError" || /abort/i.test(err?.message || "")
         ? "timeout"
         : (err?.cause?.code || err?.message || "fetch failed");
-      console.warn(`[warn] ${source} ${reason} (attempt ${attempt + 1})`);
+      console.warn(`[warn] ${source} ${lastReason} (attempt ${attempt + 1})`);
     }
   }
-  return "";
+  return { text: "", reason: lastReason };
 }
 
-/**
- * PIB fallback: parses release detail links (PressReleseDetailm.aspx?PRID=...)
- * and fetches each release page title/snippet when RSS/listing is blocked or empty.
- */
 async function fetchPibDirectFallback(limit = 5, today = new Date().toISOString().slice(0, 10)) {
   const indexUrls = [
     "https://www.pib.gov.in/index.aspx",
-    "https://pib.gov.in/index.aspx",
-    "https://www.pib.gov.in/ViewRss.aspx?reg=3&lang=1"
+    "https://pib.gov.in/index.aspx"
   ];
 
   const candidateLinks = [];
   const seenUrls = new Set();
+  let lastReason = "no links found";
 
   for (const idxUrl of indexUrls) {
-    const html = await fetchWithRetry(idxUrl, "PIB-Index", 1);
-    if (!html) continue;
+    const res = await fetchWithRetry(idxUrl, "PIB-Index", 1);
+    if (!res.text) {
+      lastReason = res.reason;
+      continue;
+    }
 
-    const hrefMatches = [...html.matchAll(/href=["']([^"']*PressReleseDetailm\.aspx\?PRID=\d+[^"']*)["']/gi)];
+    const hrefMatches = [...res.text.matchAll(/href=["']([^"']*PressReleseDetailm\.aspx\?PRID=\d+[^"']*)["']/gi)];
     for (const m of hrefMatches) {
       const fullUrl = new URL(m[1].replace(/&amp;/g, "&"), idxUrl).toString();
       if (!seenUrls.has(fullUrl)) {
@@ -226,17 +234,17 @@ async function fetchPibDirectFallback(limit = 5, today = new Date().toISOString(
 
   const items = [];
   for (const prUrl of candidateLinks) {
-    const pageHtml = await fetchWithRetry(prUrl, "PIB-Detail", 0);
-    if (!pageHtml) continue;
+    const pageRes = await fetchWithRetry(prUrl, "PIB-Detail", 0);
+    if (!pageRes.text) continue;
 
     const titleMatch =
-      pageHtml.match(/<span[^>]*id=["'][^"']*lblTitle[^"']*["'][^>]*>([\s\S]*?)<\/span>/i)?.[1] ||
-      pageHtml.match(/<h2[^>]*>([\s\S]*?)<\/h2>/i)?.[1] ||
-      pageHtml.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ||
+      pageRes.text.match(/<span[^>]*id=["'][^"']*lblTitle[^"']*["'][^>]*>([\s\S]*?)<\/span>/i)?.[1] ||
+      pageRes.text.match(/<h2[^>]*>([\s\S]*?)<\/h2>/i)?.[1] ||
+      pageRes.text.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ||
       "";
 
     const bodyMatch =
-      pageHtml.match(/<div[^>]*class=["'][^"']*innertxt[^"']*["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] ||
+      pageRes.text.match(/<div[^>]*class=["'][^"']*innertxt[^"']*["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] ||
       "";
 
     const headline = decodeXmlEntities(titleMatch).replace(/\s*:\s*Press Information Bureau$/i, "").trim();
@@ -267,7 +275,7 @@ async function fetchPibDirectFallback(limit = 5, today = new Date().toISOString(
     if (items.length >= limit) break;
   }
 
-  return items;
+  return { items, reason: items.length ? "ok" : lastReason };
 }
 
 async function fetchRbiHtmlFallback(limit = 5, today = new Date().toISOString().slice(0, 10)) {
@@ -276,10 +284,10 @@ async function fetchRbiHtmlFallback(limit = 5, today = new Date().toISOString().
     "https://www.rbi.org.in/Scripts/BS_PressreleaseDisplay.aspx"
   ];
   for (const url of urls) {
-    const html = await fetchWithRetry(url, "RBI-HTML", 1);
-    if (!html) continue;
+    const res = await fetchWithRetry(url, "RBI-HTML", 1);
+    if (!res.text) continue;
 
-    const matches = [...html.matchAll(/<a[^>]*href="([^"]*BS_PressReleaseDisplay\.aspx\?prid=\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)];
+    const matches = [...res.text.matchAll(/<a[^>]*href="([^"]*BS_PressReleaseDisplay\.aspx\?prid=\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)];
     const items = [];
     const seen = new Set();
 
@@ -401,17 +409,22 @@ async function run() {
   for (const feed of FEEDS) {
     const urls = [feed.url, ...(feed.fallbackUrls || [])];
     let items = [];
+    let lastReason = "no items";
 
     for (const candidateUrl of urls) {
       if (/BS_PressreleaseDisplay\.aspx/i.test(candidateUrl)) continue;
-      const xml = await fetchWithRetry(candidateUrl, feed.source, 1);
-      if (!xml) continue;
-      items = parseItems(xml, feed, today);
+      const res = await fetchWithRetry(candidateUrl, feed.source, 1);
+      lastReason = res.reason;
+      if (!res.text) continue;
+      items = parseItems(res.text, feed, today);
       if (items.length) break;
+      lastReason = "0 matching items after filter";
     }
 
     if (!items.length && feed.source === "PIB") {
-      items = await fetchPibDirectFallback(feed.limit || 5, today);
+      const fb = await fetchPibDirectFallback(feed.limit || 5, today);
+      items = fb.items;
+      lastReason = fb.reason;
       if (items.length) {
         console.log(`[ok] PIB (detail fallback): ${items.length} items`);
         rawItems.push(...items);
@@ -429,7 +442,7 @@ async function run() {
     }
 
     if (!items.length) {
-      console.log(`[skip] ${feed.source}`);
+      console.log(`[skip] ${feed.source} (${lastReason})`);
       continue;
     }
 
