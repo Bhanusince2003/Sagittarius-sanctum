@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "id": "gk-rbi-1-jbwtdt",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:13:25.853Z",
+      "date": "2027-01-01",
+      "pubDate": "2027-01-01T07:22:11.024Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -23,8 +23,8 @@
     },
     {
       "id": "gk-rbi-2-9x9siw",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:13:25.854Z",
+      "date": "2027-01-01",
+      "pubDate": "2027-01-01T07:22:11.025Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -43,8 +43,8 @@
     },
     {
       "id": "gk-rbi-3-9x9s03",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:13:25.855Z",
+      "date": "2027-01-01",
+      "pubDate": "2027-01-01T07:22:11.025Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -63,8 +63,8 @@
     },
     {
       "id": "gk-rbi-4-9x9s02",
-      "date": "2026-12-31",
-      "pubDate": "2026-12-31T23:13:25.855Z",
+      "date": "2027-01-01",
+      "pubDate": "2027-01-01T07:22:11.025Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -82,9 +82,9 @@
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294"
     },
     {
-      "id": "gk-economy-1-sokghp",
-      "date": "2026-12-31",
-      "pubDate": "Fri, 01 Jan 2027 00:11:36 +0530",
+      "id": "gk-economy-1-ueyeeb",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 12:32:28 +0530",
       "source": "NDTV Profit",
       "sector": "BANKING",
       "category": "ECONOMY",
@@ -96,35 +96,32 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?",
-      "summary": "According to the holiday calendars released by the NSE and BSE, the exchanges will remain closed for regular trading on the following 10 weekdays in 2027.",
+      "headline": "GST Collection Jumps 24% To Rs 2.16 Lakh Crore In December; Net Revenue Rises 20%",
+      "summary": "Net GST collection, after adjusting for refunds, increased 19.9% YoY to Rs 1.75 lakh crore in December, against Rs 1.45 lakh crore in December 2025.",
       "static_fact": "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
-      "source_url": "https://www.ndtvprofit.com/markets/stock-market-holiday-tomorrow-are-bse-and-nse-closed-on-january-1-new-years-day-12525934#publisher=newsstand"
+      "source_url": "https://www.ndtvprofit.com/economy/gst-collection-jumps-24-to-rs-2-16-lakh-crore-in-december-net-revenue-rises-20-12537595#publisher=newsstand"
     },
     {
-      "id": "gk-economy-2-f0za7r",
-      "date": "2026-12-31",
-      "pubDate": "Fri, 01 Jan 2027 00:00:01 +0530",
+      "id": "gk-environment-2-vslm2l",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 12:28:26 +0530",
       "source": "NDTV Profit",
-      "sector": "BANKING",
-      "category": "ECONOMY",
+      "sector": "UPSC",
+      "category": "ENVIRONMENT",
       "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
       ],
-      "headline": "Stocks To Watch Today: Petronet LNG, Larsen & Tourbo, NCC, Indian Bank, Spicejet And Punjab National Bank",
-      "summary": "Here's a look at stocks that are likely to be in focus during the trading session on Friday.",
-      "static_fact": "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
-      "source_url": "https://www.ndtvprofit.com/markets/stocks-to-watch-today-petronet-lng-larsen-tourbo-ncc-indian-bank-spicejet-and-punjab-national-bank-12536251#publisher=newsstand"
+      "headline": "Government Sets Emission Targets For Iron And Steel Sector, 255 Companies Covered",
+      "summary": "The new targets bring 255 iron and steel entities under the Indian Carbon Market's compliance framework, taking the total coverage across emission-intensive industries to 745.",
+      "static_fact": "Link to Ramsar Convention (1971), UNFCCC/COP targets or Wildlife Protection Act, 1972.",
+      "source_url": "https://www.ndtvprofit.com/business/government-sets-emission-targets-for-iron-and-steel-sector-255-companies-covered-12537581#publisher=newsstand"
     },
     {
-      "id": "gk-international-1-r0c7y9",
-      "date": "2026-12-31",
-      "pubDate": "Fri, 01 Jan 2027 00:56:29 +0530",
+      "id": "gk-international-1-mx81nb",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 11:55:32 +0530",
       "source": "TH-Intl",
       "sector": "UPSC",
       "category": "INTERNATIONAL",
@@ -133,32 +130,32 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at India",
-      "summary": "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
+      "headline": "Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Maidan, seek safe return",
+      "summary": "The protesters are demanding that all affected Indians be accounted for and their safety ensured, that those deployed in combat zones be immediately withdrawn, and that families be provided regular and transparent inform",
       "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
-      "source_url": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece"
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
     },
     {
-      "id": "gk-defence-2-xi0vle",
-      "date": "2026-12-31",
-      "pubDate": "Thu, 31 Dec 2026 23:13:44 +0530",
+      "id": "gk-international-2-p0d13v",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 11:15:38 +0530",
       "source": "TH-Intl",
       "sector": "UPSC",
-      "category": "DEFENCE",
+      "category": "INTERNATIONAL",
       "exams": [
         "UPSC_PRELIMS",
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-      "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
-      "static_fact": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
-      "source_url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece"
+      "headline": "China vows countermeasures over U.S. law banning Chinese cars",
+      "summary": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs",
+      "static_fact": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
+      "source_url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece"
     },
     {
-      "id": "gk-sports-1-bxufow",
-      "date": "2026-12-31",
-      "pubDate": "Fri, 01 Jan 2027 00:07:37 +0530",
+      "id": "gk-sports-1-6fbrei",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 11:47:14 +0530",
       "source": "TH-Sport",
       "sector": "SSC",
       "category": "SPORTS",
@@ -167,33 +164,33 @@
         "SSC_CHSL",
         "RRB_PO"
       ],
-      "headline": "‘King’ Carlsen and drama remain inseparable",
-      "summary": "SPORTS update synced from live feed.",
+      "headline": "Mitchell Starc hints at ODI retirement after World Cup, keen to extend Test career",
+      "summary": "The Australian fast bowler has taken 247 wickets in 132 ODIs and 465 wickets in 112 Tests",
       "static_fact": "Track host venue, governing federation, trophy format & major records.",
-      "source_url": "https://www.thehindu.com/sport/king-carlsen-and-drama-remain-inseparable/article71877796.ece"
+      "source_url": "https://www.thehindu.com/sport/cricket/mitchell-starc-hints-at-odi-retirement-after-world-cup-keen-to-extend-test-career/article71879264.ece"
     },
     {
-      "id": "gk-sports-2-fjs7a0",
-      "date": "2026-12-31",
-      "pubDate": "Fri, 01 Jan 2027 00:07:12 +0530",
+      "id": "gk-schemes-2-i2pyci",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 11:09:25 +0530",
       "source": "TH-Sport",
-      "sector": "SSC",
-      "category": "SPORTS",
+      "sector": "UPSC",
+      "category": "SCHEMES",
       "exams": [
+        "UPSC_PRELIMS",
         "SSC_CGL",
-        "SSC_CHSL",
-        "RRB_PO"
+        "NABARD"
       ],
-      "headline": "An unfortunate end to Bodhana’s extraordinary run",
-      "summary": "SPORTS update synced from live feed.",
-      "static_fact": "Track host venue, governing federation, trophy format & major records.",
-      "source_url": "https://www.thehindu.com/sport/an-unfortunate-end-to-bodhanas-extraordinary-run/article71877799.ece"
+      "headline": "Boxing Federation of India, Indian Golf Union suspended by Sports Ministry over governance failures, infighting",
+      "summary": "In strongly worded suspension orders, the Ministry asked IOA to form ad hoc bodies to run the day-to-day affairs of both organisations, whose top officials are currently engaged in legal battles for control",
+      "static_fact": "Check nodal ministry, Central Sector vs Centrally Sponsored funding ratio & launch year.",
+      "source_url": "https://www.thehindu.com/sport/boxing-federation-of-india-indian-golf-union-suspended-by-sports-ministry-over-governance-failures-infighting/article71878991.ece"
     }
   ],
   "quiz": [
     {
-      "id": "gk-q-2026-12-31-1",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-1",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
       "question": "Based on today's BANKING brief (\"Review of Ways and Means Advances to State Governments\"), which static anchor applies?",
@@ -208,8 +205,8 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-2",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-2",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
       "question": "Based on today's BANKING brief (\"India’s International Investment Position (IIP), September 2026\"), which static anchor applies?",
@@ -224,8 +221,8 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-3",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-3",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
       "question": "Based on today's BANKING brief (\"Foreign Direct Investment – Digitisation and Retrieval of Old Records\"), which static anchor applies?",
@@ -240,8 +237,8 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-4",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-4",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
       "question": "Based on today's BANKING brief (\"Cross-border and FX services – Structured Customer Service interface mechanism with t\"), which static anchor applies?",
@@ -256,11 +253,11 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-5",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-5",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?\"), which static anchor applies?",
+      "question": "Based on today's ECONOMY brief (\"GST Collection Jumps 24% To Rs 2.16 Lakh Crore In December; Net Revenue Rises 20%\"), which static anchor applies?",
       "options": [
         "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
@@ -272,27 +269,27 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-6",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-6",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"Stocks To Watch Today: Petronet LNG, Larsen & Tourbo, NCC, Indian Bank, Spicejet And \"), which static anchor applies?",
+      "topic": "ENVIRONMENT • UPSC",
+      "question": "Based on today's ENVIRONMENT brief (\"Government Sets Emission Targets For Iron And Steel Sector, 255 Companies Covered\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
-        "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
+        "Link to Ramsar Convention (1971), UNFCCC/COP targets or Wildlife Protection Act, 1972.",
         "Finance Commission is a statutory body constituted under Article 356.",
         "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 1,
-      "explanation": "Fiscal policy (Budget, GST, taxes) is managed by GoI; monetary policy is managed by RBI MPC.",
+      "explanation": "Link to Ramsar Convention (1971), UNFCCC/COP targets or Wildlife Protection Act, 1972.",
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-7",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-7",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "INTERNATIONAL • UPSC",
-      "question": "Based on today's INTERNATIONAL brief (\"Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at\"), which static anchor applies?",
+      "question": "Based on today's INTERNATIONAL brief (\"Families of Indians trapped in Russian military service protest at Delhi’s Ramlila Ma\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
@@ -304,27 +301,27 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-8",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-8",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "DEFENCE • UPSC",
-      "question": "Based on today's DEFENCE brief (\"23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Arm\"), which static anchor applies?",
+      "topic": "INTERNATIONAL • UPSC",
+      "question": "Based on today's INTERNATIONAL brief (\"China vows countermeasures over U.S. law banning Chinese cars\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
         "Finance Commission is a statutory body constituted under Article 356.",
         "Repo rate is fixed independently by commercial bank boards every quarter.",
-        "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform."
+        "Track organization HQ, founding year, member count & India's bilateral/multilateral role."
       ],
       "answer": 3,
-      "explanation": "Note partner nation, service branch (Army/Navy/AF/Tri-service) & indigenous platform.",
+      "explanation": "Track organization HQ, founding year, member count & India's bilateral/multilateral role.",
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-9",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-9",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SPORTS • SSC",
-      "question": "Based on today's SPORTS brief (\"‘King’ Carlsen and drama remain inseparable\"), which static anchor applies?",
+      "question": "Based on today's SPORTS brief (\"Mitchell Starc hints at ODI retirement after World Cup, keen to extend Test career\"), which static anchor applies?",
       "options": [
         "Track host venue, governing federation, trophy format & major records.",
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
@@ -336,19 +333,19 @@
       "target_sec": 45
     },
     {
-      "id": "gk-q-2026-12-31-10",
-      "pack_id": "gk_2026-12-31",
+      "id": "gk-q-2027-01-01-10",
+      "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "SPORTS • SSC",
-      "question": "Based on today's SPORTS brief (\"An unfortunate end to Bodhana’s extraordinary run\"), which static anchor applies?",
+      "topic": "SCHEMES • UPSC",
+      "question": "Based on today's SCHEMES brief (\"Boxing Federation of India, Indian Golf Union suspended by Sports Ministry over gover\"), which static anchor applies?",
       "options": [
         "SEBI Act, 1992 governs monetary policy rate decisions and CRR limits.",
-        "Track host venue, governing federation, trophy format & major records.",
+        "Check nodal ministry, Central Sector vs Centrally Sponsored funding ratio & launch year.",
         "Finance Commission is a statutory body constituted under Article 356.",
         "Repo rate is fixed independently by commercial bank boards every quarter."
       ],
       "answer": 1,
-      "explanation": "Track host venue, governing federation, trophy format & major records.",
+      "explanation": "Check nodal ministry, Central Sector vs Centrally Sponsored funding ratio & launch year.",
       "target_sec": 45
     }
   ]
