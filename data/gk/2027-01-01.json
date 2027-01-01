@@ -2,9 +2,9 @@
   "date": "2027-01-01",
   "items": [
     {
-      "id": "gk-banking-1-9x9siw",
+      "id": "gk-rbi-1-9x9sjz",
       "date": "2027-01-01",
-      "pubDate": "Thu, 31 Dec 2026 17:30:00",
+      "pubDate": "2027-01-01T12:20:01.055Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -16,35 +16,15 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "India’s International Investment Position (IIP), September 2026",
-      "summary": "The Reserve Bank releases the quarterly data on International Investment Position (IIP) of India, providing the stock of external assets and external liabilities as on end of the quarter, with the break-ups in terms of i",
-      "static_fact": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300"
+      "headline": "Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026",
+      "summary": "RBI official release — open source link for exact circular figures, rates & effective dates.",
+      "static_fact": "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64318"
     },
     {
-      "id": "gk-economy-2-9x9s07",
+      "id": "gk-rbi-2-9x9sjx",
       "date": "2027-01-01",
-      "pubDate": "Thu, 31 Dec 2026 17:30:00",
-      "source": "RBI",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
-      ],
-      "headline": "Monthly Data on India’s International Trade in Services for the Month of November 2026",
-      "summary": "The values of exports and imports of services during November 2026 are presented in the following table. International Trade in Services (US$ million) Month Exports Imports 2025-26 2026-27 2025-26 2026-27 April PR 32,846",
-      "static_fact": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64299"
-    },
-    {
-      "id": "gk-banking-3-9x9s06",
-      "date": "2027-01-01",
-      "pubDate": "Thu, 31 Dec 2026 17:00:00",
+      "pubDate": "2027-01-01T12:20:01.057Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -56,15 +36,32 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Sectoral Deployment of Credit by NBFC – November 2026",
-      "summary": "Data on sectoral deployment of credit by non-banking financial companies (NBFCs) for the month of November 2026, collected from major NBFCs and housing finance companies (HFCs), are set out in the Statement 1 . On a year",
-      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64298"
+      "headline": "Reserve Bank of India Launches Four Key Digital Initiatives",
+      "summary": "RBI official release — open source link for exact circular figures, rates & effective dates.",
+      "static_fact": "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64316"
     },
     {
-      "id": "gk-banking-4-9x9s05",
+      "id": "gk-rbi-3-9x9sjv",
       "date": "2027-01-01",
-      "pubDate": "Thu, 31 Dec 2026 17:00:00",
+      "pubDate": "2027-01-01T12:20:01.058Z",
+      "source": "RBI",
+      "sector": "UPSC",
+      "category": "APPOINTMENTS",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "RBI appoints Smt. Reeny Ajith as new Executive Director",
+      "summary": "RBI official release — open source link for exact circular figures, rates & effective dates.",
+      "static_fact": "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64314"
+    },
+    {
+      "id": "gk-rbi-4-9x9sju",
+      "date": "2027-01-01",
+      "pubDate": "2027-01-01T12:20:01.058Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -76,15 +73,15 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Sectoral Deployment of Bank Credit – November 2026",
-      "summary": "Data on sectoral deployment of bank credit for the month of November 2026, collected from 41 select scheduled commercial banks (SCBs), which together account for about 95 per cent of the total non-food credit by all SCBs",
-      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64297"
+      "headline": "Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas Foreign Currency Borrowings (OFCBs) under Reserve Bank’s Swap facility",
+      "summary": "RBI official release — open source link for exact circular figures, rates & effective dates.",
+      "static_fact": "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64313"
     },
     {
-      "id": "gk-banking-5-9x9s04",
+      "id": "gk-rbi-5-jbwtdt",
       "date": "2027-01-01",
-      "pubDate": "Thu, 31 Dec 2026 16:30:00",
+      "pubDate": "2027-01-01T12:20:01.059Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -96,15 +93,15 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Result: Conversion/Switch Auction of State Government Securities",
-      "summary": "A. Source Security 7.6% Andhra Pradesh SDL 2027 (maturing on Apr 26, 2027) 7.54% Andhra Pradesh SGS 2029 (maturing on Jan 11, 2029) 7.61% Assam SDL 2027 (maturing on Oct 25, 2027) 7.97% Assam SDL 2028 (maturing on Apr 11",
-      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64296"
+      "headline": "Review of Ways and Means Advances to State Governments",
+      "summary": "RBI official release — open source link for exact circular figures, rates & effective dates.",
+      "static_fact": "RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics",
+      "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302"
     },
     {
-      "id": "gk-schemes-1-qft4bb",
+      "id": "gk-schemes-1-mx81nb",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:36:59 +0530",
+      "pubDate": "Fri, 01 Jan 2027 17:40:15 +0530",
       "source": "TH-National",
       "sector": "UPSC",
       "category": "SCHEMES",
@@ -113,13 +110,47 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Madurai prison riots: 26 prisoners transferred to jails across Tamil Nadu",
-      "summary": "Prisoners booked for attempt to murder, bid to escape",
-      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
-      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-prison-riots-26-prisoners-transferred-to-jails-across-tamil-nadu/article71879835.ece"
+      "headline": "‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service protest at Delhi’s Ramlila Maidan",
+      "summary": "At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many have been out of contact for months.",
+      "static_fact": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
     },
     {
-      "id": "gk-schemes-2-1sfdxh",
+      "id": "gk-schemes-2-cucuf2",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:39:49 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Seven Andhra engineers, engineering students die in two road accidents on New Year’s Day",
+      "summary": "Four B.Tech students were killed in Nandyal district and three software engineers near Tirupati",
+      "static_fact": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-andhra-engineers-engineering-students-die-in-two-road-accidents-on-new-years-day/article71879976.ece"
+    },
+    {
+      "id": "gk-schemes-3-l03f3k",
+      "date": "2027-01-01",
+      "pubDate": "Fri, 01 Jan 2027 17:39:47 +0530",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Kerala State Electricity Board creates dedicated team for speedy BESS development",
+      "summary": "The decision comes at a time when the KSEB has commissioned one large BESS unit, at Mulleria in Kasaragod, and is hoping to have four more ready by March this year for the summer months",
+      "static_fact": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-creates-dedicated-team-for-speedy-bess-development/article71880047.ece"
+    },
+    {
+      "id": "gk-schemes-4-1sfdxh",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 17:35:15 +0530",
       "source": "TH-National",
@@ -132,28 +163,11 @@
       ],
       "headline": "Mahanadi Water Disputes Tribunal completes hearing, reserves order",
       "summary": "Odisha Advocate General Pitambar Acharya, who attended the tribunal's hearing on the concluding day, said both states have submitted their affidavits to resolve the issue amicably and agreed to abide by its decision",
-      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "static_fact": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
       "source_url": "https://www.thehindu.com/news/national/mahanadi-water-disputes-tribunal-completes-hearing-reserves-order/article71880098.ece"
     },
     {
-      "id": "gk-schemes-3-frmvyj",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:35:14 +0530",
-      "source": "TH-National",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "exams": [
-        "UPSC_PRELIMS",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "J&K avalanche LIVE updates: Government, Army didn’t know about avalanches for three days, says CM Abdullah",
-      "summary": "Army team finds another avalanche-hit village in Gurez; 75 people airlifted from avalanche-hit Gurez sector; 107 rescued",
-      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
-      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
-    },
-    {
-      "id": "gk-schemes-4-mdle3v",
+      "id": "gk-schemes-5-mdle3v",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 17:31:19 +0530",
       "source": "TH-National",
@@ -166,31 +180,11 @@
       ],
       "headline": "Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along with host of security features",
       "summary": "New additions include UV fibres and anti-counterfeiting/copying mechanism",
-      "static_fact": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "static_fact": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
       "source_url": "https://www.thehindu.com/news/national/telangana/telanganas-new-pattadar-passbooks-to-have-land-parcel-map-bhu-dhar-number-along-with-host-of-security-features/article71879665.ece"
     },
     {
-      "id": "gk-economy-1-491rgw",
-      "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:10:36 +0530",
-      "source": "TH-Business",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "exams": [
-        "RBI",
-        "NABARD",
-        "SIDBI",
-        "EXIM",
-        "IBPS_PO",
-        "SBI_PO"
-      ],
-      "headline": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
-      "summary": "Robust GST collections and encouraging automobile sales data helped cushion the fall in the markets",
-      "static_fact": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-      "source_url": "https://www.thehindu.com/business/markets/stock-markets-end-first-trading-session-of-2027-on-bearish-note-amid-sharp-rally-in-oil-prices/article71879983.ece"
-    },
-    {
-      "id": "gk-banking-2-6dg298",
+      "id": "gk-banking-1-6dg298",
       "date": "2027-01-01",
       "pubDate": "Fri, 01 Jan 2027 17:05:13 +0530",
       "source": "TH-Business",
@@ -206,13 +200,13 @@
       ],
       "headline": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
       "summary": "In addition to the improved security features, the new ₹10 and ₹20 banknotes will be slightly thicker for improved durability",
-      "static_fact": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "static_fact": "RBI Act Sec 22 & Currency Note Press / Bank Note Press security & issue rules",
       "source_url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece"
     },
     {
-      "id": "gk-economy-3-v7e4nw",
+      "id": "gk-economy-2-tizna1",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 17:02:13 +0530",
+      "pubDate": "Fri, 01 Jan 2027 16:36:16 +0530",
       "source": "TH-Business",
       "sector": "BANKING",
       "category": "ECONOMY",
@@ -224,16 +218,16 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Rupee closes first trading session of 2027 down 10 paise at 93.56",
-      "summary": "Forex traders said Brent crude price climbed over 7% following reports that U.S. President Donald Trump was weighing renewed military strikes against Iran.",
-      "static_fact": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-      "source_url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece"
+      "headline": "Coal India output rises 9% to 82.2 MT in December",
+      "summary": "Coal India has a production target of 815 MT for the ongoing fiscal.",
+      "static_fact": "Static check for ECONOMY: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece"
     },
     {
-      "id": "gk-economy-1-nz2187",
+      "id": "gk-economy-3-dul910",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 16:50:20 +0530",
-      "source": "NDTV Profit",
+      "pubDate": "Fri, 01 Jan 2027 13:50:56 +0530",
+      "source": "TH-Business",
       "sector": "BANKING",
       "category": "ECONOMY",
       "exams": [
@@ -244,16 +238,16 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "From Bedsheet Theft To Damaging Seats: What Fines Apply Under The New Railway Law",
-      "summary": "Under the Railway Amendment Act, 2026, taking away railway linen can attract a penalty of Rs 2,000, while deliberately damaging seats and berths can cost Rs 3,000.",
-      "static_fact": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-      "source_url": "https://www.ndtvprofit.com/india/from-bedsheet-theft-to-damaging-seats-what-fines-apply-under-the-new-railway-law-12538468#publisher=newsstand"
+      "headline": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
+      "summary": "Tewolde Gebremariam said the airline would continue to make necessary investments in cabin products and services as well as work to strengthen Mumbai and Bengaluru as important hubs",
+      "static_fact": "Static check for ECONOMY: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece"
     },
     {
-      "id": "gk-economy-2-ptis0z",
+      "id": "gk-economy-4-24qb18",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 16:35:48 +0530",
-      "source": "NDTV Profit",
+      "pubDate": "Fri, 01 Jan 2027 13:16:56 +0530",
+      "source": "TH-Business",
       "sector": "BANKING",
       "category": "ECONOMY",
       "exams": [
@@ -264,15 +258,15 @@
         "IBPS_PO",
         "SBI_PO"
       ],
-      "headline": "Northeast Frontier Railway’s New Timetable From Jan 1: Vande Bharat Sleeper Among 34 New Trains; Full Details",
-      "summary": "The revised schedule takes in 34 services launched in 2026, trims running time on 37 trains and adds 348 stops. Forty trains in one section will take longer because of new elephant-related speed limits.",
-      "static_fact": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-      "source_url": "https://www.ndtvprofit.com/india/northeast-frontier-railway-s-new-timetable-from-jan-1-vande-bharat-sleeper-among-34-new-trains-full-details-12538419#publisher=newsstand"
+      "headline": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
+      "summary": "This is the second straight monthly reduction, with rates being cut by ₹23.5 a litre on December 1, 2026.",
+      "static_fact": "Static check for ECONOMY: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece"
     },
     {
-      "id": "gk-international-1-x0zh23",
+      "id": "gk-international-1-8u679",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 16:44:25 +0530",
+      "pubDate": "Fri, 01 Jan 2027 17:43:21 +0530",
       "source": "TH-Intl",
       "sector": "UPSC",
       "category": "INTERNATIONAL",
@@ -281,15 +275,15 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "summary": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026",
-      "static_fact": "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
-      "source_url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece"
+      "headline": "Bangladesh PM Tarique Rahman calls for reset in ties with India amid tensions over Sheikh Hasina’s return",
+      "summary": "The message came amid fresh strains in bilateral ties following ousted Bangladesh PM Sheikh Hasina's attempt to return to her country through the Benapole border crossing on December 28",
+      "static_fact": "Institution HQ, lending/membership structure, project state/sector & India role",
+      "source_url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece"
     },
     {
-      "id": "gk-international-2-3cm6pc",
+      "id": "gk-international-3-si3h8g",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 15:28:26 +0530",
+      "pubDate": "Fri, 01 Jan 2027 15:24:04 +0530",
       "source": "TH-Intl",
       "sector": "UPSC",
       "category": "INTERNATIONAL",
@@ -298,15 +292,15 @@
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
-      "summary": "The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities",
-      "static_fact": "Track UN organs, multilateral groupings (G20, BRICS, QUAD, ASEAN), headquarters & India's membership status.",
-      "source_url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece"
+      "headline": "Iran to host regional summit as U.S. weighs new attacks",
+      "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
+      "static_fact": "Institution HQ, lending/membership structure, project state/sector & India role",
+      "source_url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece"
     },
     {
-      "id": "gk-sports-1-i2pyci",
+      "id": "gk-sports-1-eenq09",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 11:09:25 +0530",
+      "pubDate": "Fri, 01 Jan 2027 17:41:54 +0530",
       "source": "TH-Sport",
       "sector": "SSC",
       "category": "SPORTS",
@@ -315,15 +309,15 @@
         "SSC_CHSL",
         "RRB_PO"
       ],
-      "headline": "Boxing Federation of India, Indian Golf Union suspended by Sports Ministry over governance failures, infighting",
-      "summary": "In strongly worded suspension orders, the Ministry asked IOA to form ad hoc bodies to run the day-to-day affairs of both organisations, whose top officials are currently engaged in legal battles for control",
-      "static_fact": "Indian Olympic Association (IOA) coordinates national sports federations alongside the Ministry of Youth Affairs & Sports.",
-      "source_url": "https://www.thehindu.com/sport/boxing-federation-of-india-indian-golf-union-suspended-by-sports-ministry-over-governance-failures-infighting/article71878991.ece"
+      "headline": "Mumbai track: Little John shines",
+      "summary": "SPORTS update synced from TH-Sport.",
+      "static_fact": "Static check for SPORTS: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/sport/races/mumbai-track-little-john-shines/article71880157.ece"
     },
     {
-      "id": "gk-sports-2-zbhc23",
+      "id": "gk-sports-2-77c9gr",
       "date": "2027-01-01",
-      "pubDate": "Fri, 01 Jan 2027 00:05:06 +0530",
+      "pubDate": "Fri, 01 Jan 2027 17:39:48 +0530",
       "source": "TH-Sport",
       "sector": "SSC",
       "category": "SPORTS",
@@ -332,10 +326,10 @@
         "SSC_CHSL",
         "RRB_PO"
       ],
-      "headline": "Can Manas Dhamne quench Indian tennis’ singles thirst?",
-      "summary": "The teenager’s accomplishments have been modest thus far, but he is highly rated and has been receiving wholesome backing from global sports company IMG. After spending 2026 transitioning from Futures to Challengers, he ",
-      "static_fact": "Track governing federation (ICC, FIDE, IOA, BWF, FIFA), host venue, format & major records.",
-      "source_url": "https://www.thehindu.com/sport/tennis/can-manas-dhamne-quench-indian-tennis-singles-thirst/article71877774.ece"
+      "headline": "Bengaluru track: Margaretta, Sunshine, Blue Picasso and Moon Oracle shine",
+      "summary": "SPORTS update synced from TH-Sport.",
+      "static_fact": "Static check for SPORTS: nodal body, governing act/policy & exam relevance",
+      "source_url": "https://www.thehindu.com/sport/races/margaretta-sunshine-blue-picasso-and-moon-oracle-shine/article71880153.ece"
     }
   ],
   "quiz": [
@@ -344,47 +338,47 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"India’s International Investment Position (IIP), September 2026\"), which static anchor applies?",
+      "question": "Based on today's BANKING brief (\"Processing of Applications Received Under the Citizen’s Charter - Status as on Decemb\"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics"
       ],
       "answer": 0,
-      "explanation": "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
+      "explanation": "Static check for BANKING: nodal body, governing act/policy & exam relevance",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-2",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"Monthly Data on India’s International Trade in Services for the Month of November 202\"), which static anchor applies?",
+      "topic": "BANKING • BANKING",
+      "question": "Based on today's BANKING brief (\"Reserve Bank of India Launches Four Key Digital Initiatives\"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics"
       ],
       "answer": 1,
-      "explanation": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+      "explanation": "Static check for BANKING: nodal body, governing act/policy & exam relevance",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-3",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"Sectoral Deployment of Credit by NBFC – November 2026\"), which static anchor applies?",
+      "topic": "APPOINTMENTS • UPSC",
+      "question": "Based on today's APPOINTMENTS brief (\"RBI appoints Smt. Reeny Ajith as new Executive Director\"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics"
       ],
       "answer": 2,
-      "explanation": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "explanation": "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
       "target_sec": 45
     },
     {
@@ -392,15 +386,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"Sectoral Deployment of Bank Credit – November 2026\"), which static anchor applies?",
+      "question": "Based on today's BANKING brief (\"Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and\"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 3,
-      "explanation": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "explanation": "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
       "target_sec": 45
     },
     {
@@ -408,15 +402,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Based on today's BANKING brief (\"Result: Conversion/Switch Auction of State Government Securities\"), which static anchor applies?",
+      "question": "Based on today's BANKING brief (\"Review of Ways and Means Advances to State Governments\"), which static focus applies?",
       "options": [
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
+        "RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics",
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 0,
-      "explanation": "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
+      "explanation": "RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics",
       "target_sec": 45
     },
     {
@@ -424,15 +418,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Madurai prison riots: 26 prisoners transferred to jails across Tamil Nadu\"), which static anchor applies?",
+      "question": "Based on today's SCHEMES brief (\"‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian milit\"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 1,
-      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "explanation": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
       "target_sec": 45
     },
     {
@@ -440,15 +434,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Mahanadi Water Disputes Tribunal completes hearing, reserves order\"), which static anchor applies?",
+      "question": "Based on today's SCHEMES brief (\"Seven Andhra engineers, engineering students die in two road accidents on New Year’s \"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 2,
-      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "explanation": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
       "target_sec": 45
     },
     {
@@ -456,15 +450,15 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"J&K avalanche LIVE updates: Government, Army didn’t know about avalanches for three d\"), which static anchor applies?",
+      "question": "Based on today's SCHEMES brief (\"Kerala State Electricity Board creates dedicated team for speedy BESS development\"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves",
+        "Static check for SCHEMES: nodal body, governing act/policy & exam relevance"
       ],
       "answer": 3,
-      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "explanation": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
       "target_sec": 45
     },
     {
@@ -472,31 +466,31 @@
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
       "topic": "SCHEMES • UPSC",
-      "question": "Based on today's SCHEMES brief (\"Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along wit\"), which static anchor applies?",
+      "question": "Based on today's SCHEMES brief (\"Mahanadi Water Disputes Tribunal completes hearing, reserves order\"), which static focus applies?",
       "options": [
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949."
+        "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 0,
-      "explanation": "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern.",
+      "explanation": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
       "target_sec": 45
     },
     {
       "id": "gk-q-2027-01-01-10",
       "pack_id": "gk_2027-01-01",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Based on today's ECONOMY brief (\"Stock markets end first trading session of 2027 on bearish note amid sharp rally in o\"), which static anchor applies?",
+      "topic": "SCHEMES • UPSC",
+      "question": "Based on today's SCHEMES brief (\"Telangana’s new Pattadar passbooks to have Land Parcel Map, Bhu-Dhar number along wit\"), which static focus applies?",
       "options": [
-        "FCNR(B) are foreign-currency non-resident deposits; ECBs are non-resident borrowings regulated under FEMA, 1999.",
-        "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
-        "RBI was established on April 1, 1935 under the RBI Act, 1934 (HQ: Mumbai); Banking Regulation Act is from 1949.",
-        "Key exam checks for government schemes/ministries: nodal ministry, launch year, eligibility & funding pattern."
+        "Static check for BANKING: nodal body, governing act/policy & exam relevance",
+        "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
+        "Revise appointing authority, tenure/retirement rules, statutory board & HQ",
+        "FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves"
       ],
       "answer": 1,
-      "explanation": "Fiscal policy (Budget, GST, taxes) rests with the Government of India; monetary policy is guided by RBI.",
+      "explanation": "Static check for SCHEMES: nodal body, governing act/policy & exam relevance",
       "target_sec": 45
     }
   ]
