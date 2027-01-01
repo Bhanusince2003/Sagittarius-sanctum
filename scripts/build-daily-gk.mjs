@@ -5,11 +5,11 @@ const MAX_DAYS = 15;
 
 const FEEDS = [
   {
-    url: "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+    url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     fallbackUrls: [
-      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
-      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
+      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
+      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1"
     ],
     source: "PIB",
     sector: "UPSC",
@@ -55,29 +55,29 @@ const FEEDS = [
     source: "TH-Sport",
     sector: "SSC",
     defaultCategory: "SPORTS",
-    limit: 2
+    limit: 3
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+ as both sides|prison riots|avalanche live|first trading session|rupee closes|stock markets end)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+ as both sides|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
 const CATEGORY_RULES = [
-  { category: "APPOINTMENTS", re: /\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director)\b/i },
+  { category: "APPOINTMENTS", re: /\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director|rozgar mela|appointment letters)\b/i },
   { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb|forex|iip|denomination notes)\b/i },
   { category: "CULTURE_FILM", re: /\b(sun temple|temple|national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival|vedic|surya namaskar|monument|heritage|suryotsav)\b/i },
   { category: "SPORTS", re: /\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl|boxing federation|golf union|sports ministry|ioa|championship|title)\b/i },
   { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force|coast guard|security operations)\b/i },
   { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security|mission|research)\b/i },
   { category: "ENVIRONMENT", re: /\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission|national park|forest|wildlife|greenhouse gas)\b/i },
-  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|nse|bse|railway|act,\s*202\d|adb|world bank|loan)\b/i },
+  { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|customs duty|nse|bse|railway|act,\s*202\d|adb|world bank|loan)\b/i },
   { category: "REPORTS_INDICES", re: /\b(index|ranking|survey|economic outlook|ease of doing business|global report)\b/i },
   { category: "BOOKS_DAYS", re: /\b(authored|memoir|world .* day|national .* day|theme of the day)\b/i },
-  { category: "AWARDS", re: /\b(award|prize|nobel|bharat ratna|padma|gallantry|honour|laureate|knight)\b/i },
+  { category: "AWARDS", re: /\b(award|prize|nobel|bharat ratna|padma|gallantry|honour|laureate|knight|nominations)\b/i },
   { category: "INVESTMENTS", re: /\b(fdi|sovereign gold bond|sgb|ipo|bond yield|acquisition|merger|capex|stake sale|funding round)\b/i },
   { category: "INTERNATIONAL", re: /\b(united nations|unsc|summit|bilateral|mou\b|treaty|embassy|g20|brics|asean|quad|foreign ministry|ceasefire|truce)\b/i },
-  { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare|bill|act|rozgar mela|pariksha pe charcha|pattadar)\b/i }
+  { category: "SCHEMES", re: /\b(scheme|yojana|mission|ministry|cabinet|portal|subsidy|grant|welfare|bill|act|pariksha pe charcha|pattadar|tribunal)\b/i }
 ];
 
 function decodeXmlEntities(xml = "") {
@@ -118,32 +118,34 @@ function buildStaticForItem(category, headline, summary) {
   const lawMatch = combined.match(/\b(?:Article\s+\d+[A-Z]?|Section\s+\d+(?:\(\d+\))?|[A-Z][A-Za-z\s]+(?:Act|Rules),\s*\d{4})\b/i);
   const parts = [];
 
-  if (lawMatch) parts.push(`Legal/Statutory Ref: ${lawMatch[0].trim()}`);
+  if (lawMatch) parts.push(`Statute/Ref: ${lawMatch[0].trim()}`);
 
-  if (/\b(executive director|cbdt|chairman|governor|appointed|takes charge)\b/i.test(lower)) {
-    parts.push("Revise appointing authority, tenure/retirement rules, statutory board & HQ");
+  if (/\b(executive director|cbdt|chairman|governor|appointed|takes charge|rozgar mela)\b/i.test(lower)) {
+    parts.push("Check appointing body, tenure/service rules, institutional mandate & HQ");
   } else if (/\b(ways and means|wma|sdf)\b/i.test(lower)) {
-    parts.push("RBI Act 1934 Sec 17(5) — State temporary overdraft/ways-and-means & SDF mechanics");
+    parts.push("RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics");
   } else if (/\b(fcnr|ecb|ofcb|forex|swap)\b/i.test(lower)) {
     parts.push("FEMA 1999 & external debt components: FCNR(B) deposits, ECBs & forex reserves");
   } else if (/\b(international investment position|iip)\b/i.test(lower)) {
     parts.push("IMF BPM6 framework — external financial assets vs liabilities & BoP link");
   } else if (/\b(denomination notes|banknotes|currency)\b/i.test(lower)) {
-    parts.push("RBI Act Sec 22 & Currency Note Press / Bank Note Press security & issue rules");
-  } else if (/\b(sun temple|temple|suryotsav|heritage|gi tag)\b/i.test(lower)) {
-    parts.push("Dynasty, patron ruler, architectural style, river/state & GI/UNESCO status");
-  } else if (/\b(greenhouse gas|emission|ramsar|wetland|wildlife)\b/i.test(lower)) {
-    parts.push("Nodal ministry, net-zero/EPA/Wildlife Act provisions & international conventions");
+    parts.push("RBI Act Sec 22 & Currency/Bank Note printing presses & security norms");
+  } else if (/\b(customs duty|tariff|cotton|duty exemption)\b/i.test(lower)) {
+    parts.push("Customs Act, 1962 / CBIC / Commerce Ministry — duty exemptions & trade policy");
+  } else if (/\b(c\.\s*r\.\s*rao|award|prize|nobel|padma)\b/i.test(lower)) {
+    parts.push("Awarding ministry/body, eligibility/year instituted & domain significance");
+  } else if (/\b(tribunal|water disputes|mahanadi|inter-state)\b/i.test(lower)) {
+    parts.push("Article 262 & Inter-State River Water Disputes Act, 1956 — riparian states & basin");
+  } else if (/\b(pattadar|land|bhu-dhar)\b/i.test(lower)) {
+    parts.push("Land records modernization, digital survey/unique IDs & state revenue rules");
+  } else if (/\b(sun temple|temple|heritage|gi tag)\b/i.test(lower)) {
+    parts.push("Dynasty, patron ruler, architectural style, river/state & heritage status");
   } else if (/\b(adb|world bank|loan|bilateral|summit|un)\b/i.test(lower)) {
-    parts.push("Institution HQ, lending/membership structure, project state/sector & India role");
-  } else if (/\b(railway|vande bharat|corridor)\b/i.test(lower)) {
-    parts.push("Indian Railways zones, rolling stock/safety rules & infrastructure corridors");
-  } else if (/\b(federation|boxing|golf|olympic|championship|cup)\b/i.test(lower)) {
-    parts.push("Governing body, IOA/Ministry oversight, rules/format & key tournament facts");
-  } else if (/\b(scheme|yojana|mission|rozgar mela|pariksha pe charcha)\b/i.test(lower)) {
-    parts.push("Nodal ministry, launch year, target group, funding ratio & key features");
+    parts.push("Institution HQ, lending/membership structure, partner/project & India role");
+  } else if (/\b(scheme|yojana|mission|ministry)\b/i.test(lower)) {
+    parts.push("Nodal ministry, launch year, target group, funding pattern & key features");
   } else {
-    parts.push(`Static check for ${category}: nodal body, governing act/policy & exam relevance`);
+    parts.push(`Exam focus (${category}): governing body/act, key provisions & India impact`);
   }
 
   return parts.join(" • ");
@@ -172,10 +174,12 @@ async function fetchWithRetry(url, source, retries = 1) {
     try {
       const res = await fetch(url, {
         redirect: "follow",
-        signal: AbortSignal.timeout(12000),
+        signal: AbortSignal.timeout(15000),
         headers: {
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          "Accept": "application/rss+xml, application/xml, text/xml, text/html, */*"
+          "Accept": "application/rss+xml, application/xml, text/xml, text/html, application/xhtml+xml, */*;q=0.9",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Cache-Control": "no-cache"
         }
       });
       if (res.ok) return await res.text();
@@ -190,49 +194,80 @@ async function fetchWithRetry(url, source, retries = 1) {
   return "";
 }
 
-async function fetchPibReleasesPage(limit = 6, today = new Date().toISOString().slice(0, 10)) {
-  const urls = [
-    "https://www.pib.gov.in/allrelease.aspx?reg=3&lang=1",
-    "https://pib.gov.in/allrelease.aspx?reg=3&lang=1"
+/**
+ * PIB fallback: parses release detail links (PressReleseDetailm.aspx?PRID=...)
+ * and fetches each release page title/snippet when RSS/listing is blocked or empty.
+ */
+async function fetchPibDirectFallback(limit = 5, today = new Date().toISOString().slice(0, 10)) {
+  const indexUrls = [
+    "https://www.pib.gov.in/index.aspx",
+    "https://pib.gov.in/index.aspx",
+    "https://www.pib.gov.in/ViewRss.aspx?reg=3&lang=1"
   ];
-  for (const url of urls) {
-    const html = await fetchWithRetry(url, "PIB-Releases", 1);
+
+  const candidateLinks = [];
+  const seenUrls = new Set();
+
+  for (const idxUrl of indexUrls) {
+    const html = await fetchWithRetry(idxUrl, "PIB-Index", 1);
     if (!html) continue;
 
-    const matches = [...html.matchAll(/<a[^>]*href="([^"]*PressReleseDetailm\.aspx\?PRID=\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)];
-    const items = [];
-    const seen = new Set();
-
-    for (const m of matches) {
-      const headline = decodeXmlEntities(m[2]);
-      if (!headline || headline.length < 16 || NOISE_RE.test(headline) || DEVANAGARI_RE.test(headline)) continue;
-      const key = headline.toLowerCase();
-      if (seen.has(key)) continue;
-      seen.add(key);
-
-      const prUrl = new URL(m[1].replace(/&amp;/g, "&"), url).toString();
-      const category = classifyCategory(headline, "SCHEMES");
-      const sector = normalizeSector(category, "UPSC");
-      const summary = "PIB official release — open source link for full ministry policy, figures & scheme details.";
-      items.push({
-        id: `gk-pib-${items.length + 1}-${Math.abs(hashCode(prUrl)).toString(36)}`,
-        date: today,
-        pubDate: new Date().toISOString(),
-        source: "PIB",
-        sector,
-        category,
-        exams: examsFor(sector, category),
-        headline,
-        summary,
-        static_fact: buildStaticForItem(category, headline, summary),
-        source_url: prUrl
-      });
-      if (items.length >= limit) break;
+    const hrefMatches = [...html.matchAll(/href=["']([^"']*PressReleseDetailm\.aspx\?PRID=\d+[^"']*)["']/gi)];
+    for (const m of hrefMatches) {
+      const fullUrl = new URL(m[1].replace(/&amp;/g, "&"), idxUrl).toString();
+      if (!seenUrls.has(fullUrl)) {
+        seenUrls.add(fullUrl);
+        candidateLinks.push(fullUrl);
+      }
+      if (candidateLinks.length >= limit * 3) break;
     }
-
-    if (items.length) return items;
+    if (candidateLinks.length) break;
   }
-  return [];
+
+  const items = [];
+  for (const prUrl of candidateLinks) {
+    const pageHtml = await fetchWithRetry(prUrl, "PIB-Detail", 0);
+    if (!pageHtml) continue;
+
+    const titleMatch =
+      pageHtml.match(/<span[^>]*id=["'][^"']*lblTitle[^"']*["'][^>]*>([\s\S]*?)<\/span>/i)?.[1] ||
+      pageHtml.match(/<h2[^>]*>([\s\S]*?)<\/h2>/i)?.[1] ||
+      pageHtml.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ||
+      "";
+
+    const bodyMatch =
+      pageHtml.match(/<div[^>]*class=["'][^"']*innertxt[^"']*["'][^>]*>([\s\S]*?)<\/div>/i)?.[1] ||
+      "";
+
+    const headline = decodeXmlEntities(titleMatch).replace(/\s*:\s*Press Information Bureau$/i, "").trim();
+    const bodyText = decodeXmlEntities(bodyMatch);
+    if (!headline || headline.length < 15 || /^press release$/i.test(headline)) continue;
+    if (NOISE_RE.test(`${headline} ${bodyText.slice(0, 200)}`) || DEVANAGARI_RE.test(headline)) continue;
+
+    const category = classifyCategory(`${headline} ${bodyText.slice(0, 200)}`, "SCHEMES");
+    const sector = normalizeSector(category, "UPSC");
+    const summary = bodyText
+      ? bodyText.slice(0, 220)
+      : "PIB official press release — open source link for full ministry details.";
+
+    items.push({
+      id: `gk-pib-${items.length + 1}-${Math.abs(hashCode(prUrl)).toString(36)}`,
+      date: today,
+      pubDate: new Date().toISOString(),
+      source: "PIB",
+      sector,
+      category,
+      exams: examsFor(sector, category),
+      headline,
+      summary,
+      static_fact: buildStaticForItem(category, headline, summary),
+      source_url: prUrl
+    });
+
+    if (items.length >= limit) break;
+  }
+
+  return items;
 }
 
 async function fetchRbiHtmlFallback(limit = 5, today = new Date().toISOString().slice(0, 10)) {
@@ -376,9 +411,9 @@ async function run() {
     }
 
     if (!items.length && feed.source === "PIB") {
-      items = await fetchPibReleasesPage(feed.limit || 6, today);
+      items = await fetchPibDirectFallback(feed.limit || 5, today);
       if (items.length) {
-        console.log(`[ok] PIB (releases fallback): ${items.length} items`);
+        console.log(`[ok] PIB (detail fallback): ${items.length} items`);
         rawItems.push(...items);
         continue;
       }
