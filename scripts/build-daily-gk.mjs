@@ -8,8 +8,7 @@ const FEEDS = [
     url: "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
     fallbackUrls: [
       "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1",
-      "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1"
+      "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1"
     ],
     source: "PIB",
     sector: "UPSC",
@@ -44,6 +43,14 @@ const FEEDS = [
     limit: 4
   },
   {
+    url: "https://indianexpress.com/section/explained/feed/",
+    fallbackUrls: ["https://indianexpress.com/section/business/feed/"],
+    source: "IE-Explained",
+    sector: "UPSC",
+    defaultCategory: "ECONOMY",
+    limit: 3
+  },
+  {
     url: "https://www.thehindu.com/sci-tech/feeder/default.rss",
     source: "TH-SciTech",
     sector: "UPSC",
@@ -66,17 +73,17 @@ const FEEDS = [
   }
 ];
 
-const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan|assaulted|sexual assault|human rights commission|arrest|quench .* thirst|customer experience|discontent brews|candidate list|farewell|delay farewell)\b/i;
+const NOISE_RE = /\b(movie review|box office|k-?dramas?|c-?dramas?|anime|best .* films|top \d+ .* films|films of 202\d|cinema in 202\d|horror-thriller|welcomes 202\d|fireworks|interview|biopic|first look|swiggy|zomato|new year'?s? eve|celebrations live|bankruptcy|chapter 11|horoscope|wedding|pickle|spreadsheets|burger|cake|jumanji|apology for controversial|december quarter business|q[1-4]\s*(results|profit|business)|advances rise|hints at .* retirement|earthquake strikes|on brink of .* milestones|runs away from|reaches agreement with|academy's player|drama remain|stocks to watch|market holiday today|are bse and nse closed|unfortunate end to|flash floods|kill \d+|prison riots|avalanche live|first trading session|rupee closes|stock markets end|track:.*shines|track:.*shine|road accidents|engineering students die|protest at .* maidan|assaulted|sexual assault|human rights commission|arrest|quench .* thirst|customer experience|discontent brews|candidate list|farewell|delay farewell|test positive for|wildfires scorch|congress on|bjp on|opposition leaders flay|backs .* bid|says country can produce)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
 const CATEGORY_RULES = [
   { category: "APPOINTMENTS", re: /\b(appoints?|appointed as|takes charge|assumed charge|secretary-general|ceo of|md & ceo|chairman of|governor of|director general|chief justice|executive director|rozgar mela|appointment letters)\b/i },
-  { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb|forex|iip|denomination notes)\b/i },
+  { category: "BANKING", re: /\b(rbi|reserve bank|repo rate|mpc|monetary penalty|co-operative bank|npa|sebi|nabard|irdai|liquidity|laf|wma|sdf|fcnr|ecb|ofcb|forex|iip|denomination notes|digital initiatives|upi|npci)\b/i },
   { category: "CULTURE_FILM", re: /\b(sun temple|temple|national film|iffi|unesco|world heritage|gi tag|classical dance|cultural festival|vedic|surya namaskar|monument|heritage|suryotsav)\b/i },
   { category: "SPORTS", re: /\b(cricket|football|tennis|badminton|chess|olympic|asian games|world cup|medal|grand prix|fide|icc|bcci|ipl|boxing federation|golf union|sports ministry|ioa|championship|title|pwl|wrestling)\b/i },
   { category: "DEFENCE", re: /\b(military exercise|joint exercise|naval exercise|drdo|missile|submarine|fighter jet|defence ministry|defense ministry|indian navy|indian army|air force|coast guard|security operations)\b/i },
-  { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security|mission|research|bess|battery energy storage)\b/i },
+  { category: "SCIENCE_TECH", re: /\b(isro|space mission|satellite|quantum|biotech|semiconductor|artificial intelligence|cyber security|mission|research|bess|battery energy storage|telecommunications)\b/i },
   { category: "ENVIRONMENT", re: /\b(ramsar|wetland|climate change|cop\d+|biodiversity|renewable energy|tiger reserve|emission|national park|forest|wildlife|greenhouse gas)\b/i },
   { category: "ECONOMY", re: /\b(gdp|inflation|cpi|wpi|fiscal deficit|gst|union budget|trade deficit|exports|imports|tariff|customs duty|nse|bse|railway|act,\s*202\d|adb|world bank|loan|coal india|atf)\b/i },
   { category: "REPORTS_INDICES", re: /\b(index|ranking|survey|economic outlook|ease of doing business|global report)\b/i },
@@ -131,6 +138,8 @@ function buildStaticForItem(category, headline, summary) {
     parts.push("Appointing body, tenure/retirement rules, statutory board & HQ");
   } else if (/\bcitizen'?s?\s+charter\b/i.test(lower)) {
     parts.push("DARPG Citizen's Charter & Sevottam framework — service timelines & grievance redressal");
+  } else if (/\b(digital initiatives|payment|fintech|upi|npci)\b/i.test(lower)) {
+    parts.push("Payment & Settlement Systems Act, 2007 • NPCI/RBI FinTech & digital rail norms");
   } else if (/\b(ways and means|wma|sdf)\b/i.test(lower)) {
     parts.push("RBI Act 1934 Sec 17(5) — State temporary liquidity, WMA & SDF mechanics");
   } else if (/\b(fcnr|ecb|ofcb|forex|swap)\b/i.test(lower)) {
@@ -141,10 +150,12 @@ function buildStaticForItem(category, headline, summary) {
     parts.push("RBI Act Sec 22 & Currency/Bank Note printing presses & security norms");
   } else if (/\b(gst|goods and services tax)\b/i.test(lower)) {
     parts.push("101st Constitutional Amendment, Article 279A GST Council & revenue split");
+  } else if (/\b(telecommunications|telecom|trai)\b/i.test(lower)) {
+    parts.push("Telecommunications Act, 2023 (replacing Indian Telegraph Act, 1885) & TRAI/DoT rules");
   } else if (/\b(bess|battery energy storage|electricity)\b/i.test(lower)) {
     parts.push("Grid-scale BESS, peak load balancing & State electricity/clean energy targets");
   } else if (/\b(coal india|coal|atf|customs duty|tariff)\b/i.test(lower)) {
-    parts.push("Nodal ministry/PSUs, production/duty rules & energy/trade impact");
+    parts.push("Ministry of Coal / CBIC • Maharatna PSUs, production targets & duty/tax framework");
   } else if (/\b(tribunal|water disputes|mahanadi|inter-state)\b/i.test(lower)) {
     parts.push("Article 262 & Inter-State River Water Disputes Act, 1956 — riparian states & basin");
   } else if (/\b(pattadar|land|bhu-dhar)\b/i.test(lower)) {
@@ -156,7 +167,7 @@ function buildStaticForItem(category, headline, summary) {
   } else if (/\b(scheme|yojana|mission|ministry)\b/i.test(lower)) {
     parts.push("Nodal ministry, launch year, target group, funding pattern & key features");
   } else {
-    parts.push("Verify institutional authority, policy/legal basis & India exam relevance");
+    parts.push(`${category} syllabus link — identify nodal ministry/regulator, governing act & core concept`);
   }
 
   return parts.join(" • ");
