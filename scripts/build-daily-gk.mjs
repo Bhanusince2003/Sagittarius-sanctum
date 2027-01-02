@@ -95,15 +95,15 @@ const FEEDS = [
   }
 ];
 
-// Structural noise patterns (not party-specific lists)
-const STRUCTURAL_NOISE_RE = /\b(party|faction|rall(y|ies)|protest|bandh|mlas?|mp\b|election|poll|manifesto|seat.?sharing|conviction|prosecution|appeal\s+no\.|settlement\s+order|adjudication\s+order|court\s+order|press\s+note\s+details|movie\s+review|box\s+office|horoscope|wedding|obituary\s+of|road\s+accident|plane\s+slides|dog\s+bite|rabies|missile\s+fire|bombed|weighs\s+new\s+attacks|live\s+updates|scandal|fine\s+against|stock\s+markets?\s+end|rupee\s+ends|q[1-4]\s+(results|profit))\b/i;
+// Structural noise patterns (no party names; blocks litigation/clutter genres)
+const STRUCTURAL_NOISE_RE = /\b(party|faction|rall(y|ies)|protest|bandh|mlas?|mp\b|election|poll|manifesto|seat.?sharing|conviction|prosecution|appeal\s+no\.|settlement\s+order|adjudication\s+order|recovery\s+certificate|order\s+for\s+compliance|court\s+order|press\s+note\s+details|movie\s+review|box\s+office|horoscope|wedding|obituary\s+of|road\s+accident|plane\s+slides|dog\s+bite|rabies|missile\s+fire|bombed|weighs\s+new\s+attacks|live\s+updates|scandal|fine\s+against|stock\s+markets?\s+end|rupee\s+ends|q[1-4]\s+(results|profit)|golf\s+course)\b/i;
 
-// Positive exam-signal gate (used together with source trust)
-const EXAM_SIGNAL_RE = /\b(rbi|reserve\s+bank|sebi|irdai|npci|nabard|sidbi|exim|cbdt|cbic|upi|repo|mpc|forex|fcnr|ecb|ofcb|ways\s+and\s+means|market\s+borrowings|international\s+investment\s+position|fdi|citizen'?s?\s+charter|digital\s+initiatives|banknote|currency|kcc|general\s+insurer|adb|world\s+bank|imf|gst|gdp|cpi|wpi|fiscal|budget|delimitation|commission|scheme|yojana|cabinet|parliament|bill|act,\s*202\d|anti-doping|mou\b|treaty|summit|united\s+nations|secretary-general|appointed|executive\s+director|chairman|chief\s+justice|rozgar\s+mela|uidai|telecom|isro|xposat|gaganyaan|drdo|ramsar|wetland|niti\s+aayog|wto|fide|chess|olympic|knight)\b/i;
+// Positive exam-signal gate
+const EXAM_SIGNAL_RE = /\b(rbi|reserve\s+bank|sebi|irdai|npci|nabard|sidbi|exim|cbdt|cbic|upi|repo|mpc|forex|fcnr|ecb|ofcb|ways\s+and\s+means|market\s+borrowings|international\s+investment\s+position|fdi|citizen'?s?\s+charter|digital\s+initiatives|financial\s+stability\s+report|banknote|currency|kcc|general\s+insurer|adb|world\s+bank|imf|gst|gdp|cpi|wpi|fiscal|budget|delimitation|commission|scheme|yojana|pli\b|cabinet|parliament|bill|act,\s*202\d|anti-doping|mou\b|treaty|summit|united\s+nations|secretary-general|appointed|executive\s+director|chairman|chief\s+justice|rozgar\s+mela|uidai|telecom|isro|xposat|gaganyaan|drdo|ramsar|wetland|niti\s+aayog|wto|fide|chess|olympic|knight)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
-// Topic-specific static knowledge base (keyed by concept, NEVER blindly defaulting RBI -> Sec 22)
+// Topic-specific static knowledge base
 const TOPIC_STATIC_KB = [
   {
     id: "rbi_ed_appt",
@@ -121,14 +121,19 @@ const TOPIC_STATIC_KB = [
     static_fact: "WMA (Sec 17(5), RBI Act 1934): temporary liquidity facility for Centre & States to bridge receipts-payments mismatch."
   },
   {
+    id: "rbi_fsr",
+    re: /\b(financial\s+stability\s+report|fsr)\b/i,
+    static_fact: "Financial Stability Report (FSR): bi-annual flagship publication of RBI reflecting FSDC sub-committee assessment of systemic risks."
+  },
+  {
     id: "rbi_iip",
     re: /\b(international\s+investment\s+position|iip)\b/i,
     static_fact: "IIP (IMF BPM6): stock balance sheet of an economy's external financial assets vs liabilities (linked to BoP flows)."
   },
   {
     id: "rbi_forex_flows",
-    re: /\b(fcnr|ecb|ofcb|swap\s+facility|forex\s+inflows)\b/i,
-    static_fact: "External Debt & Forex Flows (FEMA 1999): FCNR(B) is NRI foreign-currency deposit; ECBs/OFCBs are offshore borrowings."
+    re: /\b(fcnr|ecb|ofcb|swap\s+facility|forex\s+inflows|forex\s+kitty|foreign\s+exchange\s+reserves)\b/i,
+    static_fact: "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI."
   },
   {
     id: "rbi_fdi",
@@ -214,18 +219,47 @@ const TOPIC_STATIC_KB = [
     id: "fide_chess",
     re: /\b(fide|world\s+blitz|chess)\b/i,
     static_fact: "FIDE (est. 1924, HQ Lausanne): international chess governing body; Olympiad & World Championship norms."
+  },
+  {
+    id: "pmmvy",
+    re: /\b(pradhan\s+mantri\s+matru\s+vandana|pmmvy)\b/i,
+    static_fact: "PMMVY (MoWCD): centrally sponsored maternity benefit scheme (DBT cash incentive) launched in 2017."
+  },
+  {
+    id: "pli_scheme",
+    re: /\b(pli\s+scheme|production\s+linked\s+incentive)\b/i,
+    static_fact: "PLI Scheme: launched in 2020 across 14 key sectors to boost domestic manufacturing & exports via incremental sales incentives."
+  },
+  {
+    id: "railways_act",
+    re: /\b(railways\s+\(amendment\)|railway\s+laws)\b/i,
+    static_fact: "Railways Act, 1989: primary statute governing Indian Railways; Railway Board is the apex executive body under MoR."
   }
 ];
 
 function decodeXml(str = "") {
-  return str
+  return String(str)
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi, "$1")
+    // Decode HTML entities first so escaped tags (&lt;a href=...&gt;) become real tags and get stripped
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
     .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/gi, "&")
     .replace(/&quot;/gi, '"')
     .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&#8217;|&rsquo;|&#8216;|&lsquo;/gi, "'")
+    .replace(/&#8220;|&#8221;|&ldquo;|&rdquo;/gi, '"')
+    .replace(/&#8211;|&ndash;/gi, "–")
+    .replace(/&#8212;|&mdash;/gi, "—")
     .replace(/&#8377;/gi, "₹")
-    .replace(/<[^>]+>/g, " ")
+    .replace(/&#(\d+);/g, (_, n) => {
+      const code = Number(n);
+      return Number.isFinite(code) ? String.fromCharCode(code) : "";
+    })
+    // Strip HTML tags & anchor leftovers completely
+    .replace(/<[^>]*>/g, " ")
+    // Remove raw URLs if leaked into description
+    .replace(/https?:\/\/\S+/gi, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -236,11 +270,23 @@ function cleanHeadline(raw = "") {
     .trim();
 }
 
+function cleanSummary(raw = "", headline = "", source = "") {
+  const cleaned = decodeXml(raw)
+    .replace(/\s*[-–|]\s*(?:www\.)?(?:pib\.gov\.in|rbi\.org\.in|sebi\.gov\.in)\s*$/i, "")
+    .trim();
+  const hNorm = headline.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const cNorm = cleaned.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  if (!cleaned || cleaned.length < 25 || cNorm === hNorm || cNorm.startsWith(hNorm.slice(0, 45))) {
+    return `${source} official release — open source link for full text & key figures.`;
+  }
+  return cleaned.slice(0, 240);
+}
+
 function classifyTopic(text, fallback) {
-  if (/\b(rbi|reserve\s+bank|sebi|irdai|npci|upi|repo|mpc|forex|fcnr|ecb|ofcb|wma|iip|fdi|banknote|monetary)\b/i.test(text)) return "BANKING";
+  if (/\b(rbi|reserve\s+bank|sebi|irdai|npci|upi|repo|mpc|forex|fcnr|ecb|ofcb|wma|iip|fdi|banknote|financial\s+stability|monetary)\b/i.test(text)) return "BANKING";
   if (/\b(gdp|gst|cpi|wpi|fiscal|budget|adb|world\s+bank|imf|loan|coal\s+india|nmdc|tariff|trade|tax|itr)\b/i.test(text)) return "ECONOMY";
   if (/\b(appointed|takes\s+charge|assumed\s+charge|executive\s+director|chairman|governor|chief\s+justice|secretary-general|rozgar\s+mela)\b/i.test(text)) return "APPOINTMENTS";
-  if (/\b(scheme|yojana|mission|bill|act,\s*202\d|parliament|delimitation|ndrf|cabinet|uidai|citizen'?s?\s+charter)\b/i.test(text)) return "SCHEMES";
+  if (/\b(scheme|yojana|pli\b|mission|bill|act,\s*202\d|parliament|delimitation|ndrf|cabinet|uidai|citizen'?s?\s+charter)\b/i.test(text)) return "SCHEMES";
   if (/\b(united\s+nations|unsc|mou\b|treaty|bilateral|summit|wto|g20|brics|asean)\b/i.test(text)) return "INTERNATIONAL";
   if (/\b(isro|gaganyaan|xposat|satellite|quantum|semiconductor|telecom|ai\b|cyber)\b/i.test(text)) return "SCIENCE_TECH";
   if (/\b(drdo|missile|submarine|defence|defense|navy|army|air\s+force|exercise)\b/i.test(text)) return "DEFENCE";
@@ -323,7 +369,8 @@ function parseFeed(xml, feed, today) {
     if (out.length >= (feed.limit || 6)) break;
     const b = m[1];
     const headline = cleanHeadline(b.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "");
-    const summary = cleanHeadline(b.match(/<(?:description|summary)[^>]*>([\s\S]*?)<\/(?:description|summary)>/i)?.[1] || "");
+    const rawDesc = b.match(/<(?:description|summary)[^>]*>([\s\S]*?)<\/(?:description|summary)>/i)?.[1] || "";
+    const summary = cleanSummary(rawDesc, headline, feed.source);
     const link = decodeXml(
       b.match(/<link[^>]*href=["']([^"']+)["']/i)?.[1] ||
       b.match(/<link[^>]*>([\s\S]*?)<\/link>/i)?.[1] || ""
@@ -347,7 +394,7 @@ function parseFeed(xml, feed, today) {
       sector,
       category,
       headline,
-      summary: summary ? summary.slice(0, 240) : `${feed.source} official release — open source for full details.`,
+      summary,
       key_figures: figs,
       topic_id: staticInfo.topic_id,
       static_matched: staticInfo.matched,
@@ -378,7 +425,7 @@ async function fetchRbiHtmlFallback(limit, today) {
       const prUrl = new URL(m[1].replace(/&amp;/g, "&"), url).toString();
       const category = classifyTopic(headline, "BANKING");
       const sector = sectorFor(category, "BANKING");
-      const summary = "RBI official release — open source for circular figures & effective dates.";
+      const summary = "RBI official release — open source link for full circular & effective dates.";
       const staticInfo = resolveTopicStatic(headline, summary, category, "RBI");
       out.push({
         id: `gk-rbi-${Math.abs([...prUrl].reduce((h, c) => ((h * 31 + c.charCodeAt(0)) | 0), 0)).toString(36)}`,

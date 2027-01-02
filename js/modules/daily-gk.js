@@ -37,12 +37,23 @@ const CATEGORY_LABELS = {
 
 function decodeEntities(text = "") {
   return String(text)
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
     .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/gi, "&")
     .replace(/&quot;/gi, '"')
     .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&#8217;|&rsquo;|&#8216;|&lsquo;/gi, "'")
+    .replace(/&#8220;|&#8221;|&ldquo;|&rdquo;/gi, '"')
+    .replace(/&#8211;|&ndash;/gi, "–")
+    .replace(/&#8212;|&mdash;/gi, "—")
     .replace(/&#8377;/gi, "₹")
-    .replace(/<[^>]+>/g, " ")
+    .replace(/&#(\d+);/g, (_, n) => {
+      const code = Number(n);
+      return Number.isFinite(code) ? String.fromCharCode(code) : "";
+    })
+    .replace(/<[^>]*>/g, " ")
+    .replace(/https?:\/\/\S+/gi, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -159,9 +170,9 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
                   const isSaved = bookmarks.has(row.id);
                   const figs = Array.isArray(row.key_figures) ? row.key_figures : [];
                   return `
-                    <article class="gk-item">
+                    <article class="gk-item" style="overflow:hidden;word-break:break-word;">
                       <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:nowrap;">
-                        <span class="m8-chip" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(CATEGORY_LABELS[row.category] || row.category)} • ${escapeHtml(row.source || "")} • ${escapeHtml(row.date || batchDate)}</span>
+                        <span class="m8-chip" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(CATEGORY_LABELS[row.category] || row.category)} • ${escapeHtml(row.source || "")}</span>
                         <div style="display:flex;gap:4px;flex-shrink:0;">
                           ${row.source_url ? `<a href="${escapeHtml(row.source_url)}" target="_blank" rel="noopener noreferrer" class="m8-chip" style="text-decoration:none;">Source ↗</a>` : ""}
                           <button type="button" class="m8-chip" data-bm="${escapeHtml(row.id)}">${isSaved ? "★" : "☆"}</button>
@@ -169,7 +180,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
                       </div>
                       <h3>${escapeHtml(decodeEntities(row.headline || ""))}</h3>
                       ${figs.length ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin:6px 0;">${figs.map((f) => `<span class="m8-chip" style="font-weight:600;">${escapeHtml(f)}</span>`).join("")}</div>` : ""}
-                      <p>${escapeHtml(decodeEntities(row.summary || ""))}</p>
+                      <p style="overflow-wrap:anywhere;">${escapeHtml(decodeEntities(row.summary || ""))}</p>
                       <div class="gk-static-box"><strong>Topic Static:</strong> ${escapeHtml(decodeEntities(row.static_fact || ""))}</div>
                     </article>
                   `;
