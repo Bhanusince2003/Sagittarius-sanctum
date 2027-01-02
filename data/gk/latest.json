@@ -11,7 +11,7 @@
     "TH-Intl": "rss",
     "TH-Sport": "rss"
   },
-  "total": 53,
+  "total": 54,
   "items": [
     {
       "id": "gk-th-business-k7ecx0",
@@ -31,6 +31,23 @@
       "static_fact": "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
       "source_url": "",
       "relevance_score": 126
+    },
+    {
+      "id": "gk-pib-u2vo3p",
+      "date": "2027-01-02",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "APPOINTMENTS",
+      "headline": "Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candidates at 21st Rozgar Mela on 2nd January 2027",
+      "summary": "PIB official release — open source link for full text & key figures.",
+      "key_figures": [
+        "January 2027"
+      ],
+      "topic_id": "rozgar_mela_emp",
+      "static_matched": true,
+      "static_fact": "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
+      "source_url": "",
+      "relevance_score": 123
     },
     {
       "id": "gk-rbi-33n1fd",
@@ -142,6 +159,21 @@
       "relevance_score": 120
     },
     {
+      "id": "gk-rbi-9x9s02",
+      "date": "2027-01-02",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "headline": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "summary": "RBI official release — open source link for full circular & effective dates.",
+      "key_figures": [],
+      "topic_id": "rbi_rbc_ombudsman",
+      "static_matched": true,
+      "static_fact": "RBI Consumer Protection: Integrated Ombudsman Scheme (RB-IOS, 2021) & Fair Practices Code govern customer liability and grievance redressal.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+      "relevance_score": 120
+    },
+    {
       "id": "gk-rbi-9x9rzb",
       "date": "2027-01-02",
       "source": "RBI",
@@ -210,12 +242,12 @@
       "relevance_score": 116
     },
     {
-      "id": "gk-sebi-uu03v4",
+      "id": "gk-sebi-85he54",
       "date": "2027-01-02",
       "source": "SEBI",
       "sector": "BANKING",
       "category": "BANKING",
-      "headline": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "headline": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
       "summary": "SEBI official release — open source link for full text & key figures.",
       "key_figures": [],
       "topic_id": "sebi_reg",
@@ -225,12 +257,12 @@
       "relevance_score": 116
     },
     {
-      "id": "gk-sebi-u61pp0",
+      "id": "gk-sebi-o7ep46",
       "date": "2027-01-02",
       "source": "SEBI",
       "sector": "BANKING",
       "category": "BANKING",
-      "headline": "Appeal No. 7214 of 2026 filed by Sushant Kadam",
+      "headline": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
       "summary": "SEBI official release — open source link for full text & key figures.",
       "key_figures": [],
       "topic_id": "sebi_reg",
@@ -240,12 +272,12 @@
       "relevance_score": 116
     },
     {
-      "id": "gk-sebi-w68pjx",
+      "id": "gk-sebi-dff921",
       "date": "2027-01-02",
       "source": "SEBI",
       "sector": "BANKING",
       "category": "BANKING",
-      "headline": "Appeal No. 7213 of 2026 filed by Tushar Mittal",
+      "headline": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
       "summary": "SEBI official release — open source link for full text & key figures.",
       "key_figures": [],
       "topic_id": "sebi_reg",
@@ -255,27 +287,12 @@
       "relevance_score": 116
     },
     {
-      "id": "gk-sebi-ko4qe",
+      "id": "gk-sebi-sbmtsg",
       "date": "2027-01-02",
       "source": "SEBI",
       "sector": "BANKING",
       "category": "BANKING",
-      "headline": "Appeal No. 7212 of 2026 filed by Ajay Singh",
-      "summary": "SEBI official release — open source link for full text & key figures.",
-      "key_figures": [],
-      "topic_id": "sebi_reg",
-      "static_matched": true,
-      "static_fact": "SEBI (SEBI Act, 1992, HQ Mumbai): regulates securities markets, intermediaries, FPIs & investor protection.",
-      "source_url": "",
-      "relevance_score": 116
-    },
-    {
-      "id": "gk-sebi-wtiyeb",
-      "date": "2027-01-02",
-      "source": "SEBI",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "headline": "Appeal No. 7209 of 2026 filed by Savita Pathak",
+      "headline": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
       "summary": "SEBI official release — open source link for full text & key figures.",
       "key_figures": [],
       "topic_id": "sebi_reg",
@@ -330,21 +347,53 @@
       "relevance_score": 115
     },
     {
-      "id": "gk-pib-u2vo3p",
+      "id": "gk-pib-8iihxo",
       "date": "2027-01-02",
       "source": "PIB",
       "sector": "UPSC",
       "category": "APPOINTMENTS",
-      "headline": "Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candidates at 21st Rozgar Mela on 2nd January 2027",
+      "headline": "Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January",
       "summary": "PIB official release — open source link for full text & key figures.",
-      "key_figures": [
-        "January 2027"
-      ],
-      "topic_id": "unmapped_appointments",
-      "static_matched": false,
-      "static_fact": "Topic brief (PIB • APPOINTMENTS): note the exact body, date/tenure, and policy objective from the source release.",
+      "key_figures": [],
+      "topic_id": "rozgar_mela_emp",
+      "static_matched": true,
+      "static_fact": "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
       "source_url": "",
-      "relevance_score": 103
+      "relevance_score": 115
+    },
+    {
+      "id": "gk-th-business-wxqj3z",
+      "date": "2027-01-02",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "headline": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+      "summary": "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime Minister Narendra Modi has a vision for a ‘Made in India’ passenger aircraft, but global original equipment manufacturers want a firm aircraft order",
+      "key_figures": [
+        "₹2,500"
+      ],
+      "topic_id": "coal_aviation_psu",
+      "static_matched": true,
+      "static_fact": "CPSE Governance (DPE, MoF): Maharatna/Navratna status grants financial & operational autonomy to public sector enterprises.",
+      "source_url": "",
+      "relevance_score": 110
+    },
+    {
+      "id": "gk-th-business-n4bn91",
+      "date": "2027-01-02",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "headline": "Coal India output rises 9% to 82.2 MT in December",
+      "summary": "Coal India has a production target of 815 MT for the ongoing fiscal.",
+      "key_figures": [
+        "9%"
+      ],
+      "topic_id": "coal_aviation_psu",
+      "static_matched": true,
+      "static_fact": "CPSE Governance (DPE, MoF): Maharatna/Navratna status grants financial & operational autonomy to public sector enterprises.",
+      "source_url": "",
+      "relevance_score": 110
     },
     {
       "id": "gk-th-business-5vak2g",
@@ -392,6 +441,23 @@
       "relevance_score": 102
     },
     {
+      "id": "gk-th-national-lgzhph",
+      "date": "2027-01-02",
+      "source": "TH-National",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "headline": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+      "summary": "The Prime Minister disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+      "key_figures": [
+        "₹3,900 crore"
+      ],
+      "topic_id": "rozgar_mela_emp",
+      "static_matched": true,
+      "static_fact": "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
+      "source_url": "",
+      "relevance_score": 102
+    },
+    {
       "id": "gk-rbi-9x9sjz",
       "date": "2027-01-02",
       "source": "RBI",
@@ -404,21 +470,6 @@
       "static_matched": false,
       "static_fact": "Topic brief (RBI • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64318",
-      "relevance_score": 100
-    },
-    {
-      "id": "gk-rbi-9x9s02",
-      "date": "2027-01-02",
-      "source": "RBI",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "headline": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
-      "summary": "RBI official release — open source link for full circular & effective dates.",
-      "key_figures": [],
-      "topic_id": "unmapped_banking",
-      "static_matched": false,
-      "static_fact": "Topic brief (RBI • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
       "relevance_score": 100
     },
     {
@@ -437,6 +488,36 @@
       "relevance_score": 98
     },
     {
+      "id": "gk-ie-explained-esbkzq",
+      "date": "2027-01-02",
+      "source": "IE-Explained",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "headline": "The 2027 economic calendar: Budget, China to RBI — 12 dates to watch out for",
+      "summary": "IE-Explained official release — open source link for full text & key figures.",
+      "key_figures": [],
+      "topic_id": "gdp_macro",
+      "static_matched": true,
+      "static_fact": "National Accounts (MoSPI): base-year & back-series revisions align GDP/GVA estimates with SNA accounting standards.",
+      "source_url": "",
+      "relevance_score": 98
+    },
+    {
+      "id": "gk-ie-explained-1083bz",
+      "date": "2027-01-02",
+      "source": "IE-Explained",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "headline": "GDP back series: How, and why, growth data going back to 1950 was revised",
+      "summary": "IE-Explained official release — open source link for full text & key figures.",
+      "key_figures": [],
+      "topic_id": "gdp_macro",
+      "static_matched": true,
+      "static_fact": "National Accounts (MoSPI): base-year & back-series revisions align GDP/GVA estimates with SNA accounting standards.",
+      "source_url": "",
+      "relevance_score": 98
+    },
+    {
       "id": "gk-ie-explained-zdv3vq",
       "date": "2027-01-02",
       "source": "IE-Explained",
@@ -448,6 +529,36 @@
       "topic_id": "railways_act",
       "static_matched": true,
       "static_fact": "Railways Act, 1989: primary statute governing Indian Railways; Railway Board is the apex executive body under MoR.",
+      "source_url": "",
+      "relevance_score": 98
+    },
+    {
+      "id": "gk-ie-explained-kr6li2",
+      "date": "2027-01-02",
+      "source": "IE-Explained",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Sine die, Private Members’ Bills, and more: All that happened in Parliament's winter session",
+      "summary": "IE-Explained official release — open source link for full text & key figures.",
+      "key_figures": [],
+      "topic_id": "parliament_bills",
+      "static_matched": true,
+      "static_fact": "Parliamentary Procedure (Art. 85 & 118): sine die adjourns a session without a fixed reconvening date; Bills lapse on Lok Sabha dissolution (except Rajya Sabha pending).",
+      "source_url": "",
+      "relevance_score": 98
+    },
+    {
+      "id": "gk-ie-explained-k8powi",
+      "date": "2027-01-02",
+      "source": "IE-Explained",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money",
+      "summary": "IE-Explained official release — open source link for full text & key figures.",
+      "key_figures": [],
+      "topic_id": "parliament_bills",
+      "static_matched": true,
+      "static_fact": "Parliamentary Procedure (Art. 85 & 118): sine die adjourns a session without a fixed reconvening date; Bills lapse on Lok Sabha dissolution (except Rajya Sabha pending).",
       "source_url": "",
       "relevance_score": 98
     },
@@ -499,21 +610,6 @@
       "relevance_score": 95
     },
     {
-      "id": "gk-pib-yfueda",
-      "date": "2027-01-02",
-      "source": "PIB",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "Railways (Amendment) Act, 2026",
-      "summary": "PIB official release — open source link for full text & key figures.",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 95
-    },
-    {
       "id": "gk-pib-8ipukj",
       "date": "2027-01-02",
       "source": "PIB",
@@ -544,19 +640,34 @@
       "relevance_score": 95
     },
     {
-      "id": "gk-pib-8iihxo",
+      "id": "gk-pib-yfueda",
       "date": "2027-01-02",
       "source": "PIB",
       "sector": "UPSC",
-      "category": "APPOINTMENTS",
-      "headline": "Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January",
+      "category": "SCHEMES",
+      "headline": "Railways (Amendment) Act, 2026",
       "summary": "PIB official release — open source link for full text & key figures.",
       "key_figures": [],
-      "topic_id": "unmapped_appointments",
+      "topic_id": "unmapped_schemes",
       "static_matched": false,
-      "static_fact": "Topic brief (PIB • APPOINTMENTS): note the exact body, date/tenure, and policy objective from the source release.",
+      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
       "source_url": "",
       "relevance_score": 95
+    },
+    {
+      "id": "gk-th-national-6jibj6",
+      "date": "2027-01-02",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
+      "summary": "Under the VB-G RAM G scheme, 375 types of work could be undertaken. Demand boxes had been placed at gram panchayat offices through which rural workers could submit requests for employment",
+      "key_figures": [],
+      "topic_id": "rural_emp",
+      "static_matched": true,
+      "static_fact": "Rural Wage Guarantee (Art. 41 DPSP): demand-driven rural works provide income support during drought/lean seasons.",
+      "source_url": "",
+      "relevance_score": 94
     },
     {
       "id": "gk-th-national-qfmbv5",
@@ -574,40 +685,6 @@
       "relevance_score": 94
     },
     {
-      "id": "gk-th-business-wxqj3z",
-      "date": "2027-01-02",
-      "source": "TH-Business",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "headline": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
-      "summary": "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime Minister Narendra Modi has a vision for a ‘Made in India’ passenger aircraft, but global original equipment manufacturers want a firm aircraft order",
-      "key_figures": [
-        "₹2,500"
-      ],
-      "topic_id": "unmapped_economy",
-      "static_matched": false,
-      "static_fact": "Topic brief (TH-Business • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 90
-    },
-    {
-      "id": "gk-th-business-n4bn91",
-      "date": "2027-01-02",
-      "source": "TH-Business",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "headline": "Coal India output rises 9% to 82.2 MT in December",
-      "summary": "Coal India has a production target of 815 MT for the ongoing fiscal.",
-      "key_figures": [
-        "9%"
-      ],
-      "topic_id": "unmapped_economy",
-      "static_matched": false,
-      "static_fact": "Topic brief (TH-Business • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 90
-    },
-    {
       "id": "gk-th-scitech-59dxcz",
       "date": "2027-01-02",
       "source": "TH-SciTech",
@@ -621,6 +698,21 @@
       "static_fact": "Conservation Framework: Wildlife (Protection) Act, 1972 & Ramsar Convention (1971) on Wetlands of International Importance.",
       "source_url": "",
       "relevance_score": 90
+    },
+    {
+      "id": "gk-th-intl-y2394",
+      "date": "2027-01-02",
+      "source": "TH-Intl",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "headline": "USTR Greer lists trade deal with India among concrete wins in 2026",
+      "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
+      "key_figures": [],
+      "topic_id": "trade_bilateral",
+      "static_matched": true,
+      "static_fact": "Trade Policy (Dept. of Commerce): FTAs/CECAs & MoUs govern tariff schedules, rules of origin, and diplomatic engagements.",
+      "source_url": "",
+      "relevance_score": 88
     },
     {
       "id": "gk-th-sport-9vzo8l",
@@ -698,83 +790,6 @@
       "relevance_score": 86
     },
     {
-      "id": "gk-th-national-lgzhph",
-      "date": "2027-01-02",
-      "source": "TH-National",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "headline": "India's trade deals mean markets abroad, jobs at home: PM Modi",
-      "summary": "The Prime Minister disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
-      "key_figures": [
-        "₹3,900 crore"
-      ],
-      "topic_id": "unmapped_economy",
-      "static_matched": false,
-      "static_fact": "Topic brief (TH-National • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 82
-    },
-    {
-      "id": "gk-ie-explained-esbkzq",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "headline": "The 2027 economic calendar: Budget, China to RBI — 12 dates to watch out for",
-      "summary": "IE-Explained official release — open source link for full text & key figures.",
-      "key_figures": [],
-      "topic_id": "unmapped_banking",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 78
-    },
-    {
-      "id": "gk-ie-explained-1083bz",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "headline": "GDP back series: How, and why, growth data going back to 1950 was revised",
-      "summary": "IE-Explained official release — open source link for full text & key figures.",
-      "key_figures": [],
-      "topic_id": "unmapped_economy",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 78
-    },
-    {
-      "id": "gk-ie-explained-kr6li2",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "Sine die, Private Members’ Bills, and more: All that happened in Parliament's winter session",
-      "summary": "IE-Explained official release — open source link for full text & key figures.",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 78
-    },
-    {
-      "id": "gk-ie-explained-k8powi",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money",
-      "summary": "IE-Explained official release — open source link for full text & key figures.",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 78
-    },
-    {
       "id": "gk-th-intl-93xn68",
       "date": "2027-01-02",
       "source": "TH-Intl",
@@ -792,6 +807,36 @@
       "relevance_score": 76
     },
     {
+      "id": "gk-th-national-7wshr2",
+      "date": "2027-01-02",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "APPOINTMENTS",
+      "headline": "Vikram Misri appointed as Additional National Security Advisor for two years",
+      "summary": "According to the official government order, Mr. Misri has been appointed in the rank and scale of Secretary to the Government of India on a re-employment contract basis",
+      "key_figures": [],
+      "topic_id": "unmapped_appointments",
+      "static_matched": false,
+      "static_fact": "Topic brief (TH-National • APPOINTMENTS): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "",
+      "relevance_score": 74
+    },
+    {
+      "id": "gk-th-national-xekqmx",
+      "date": "2027-01-02",
+      "source": "TH-National",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Announce special scheme to improve T.N. government-run schools: Anbumani",
+      "summary": "He says Union government data shows enrolment in State government schools has fallen from 53.14 lakh in 2021-22 to 43.03 lakh in 2025-26",
+      "key_figures": [],
+      "topic_id": "unmapped_schemes",
+      "static_matched": false,
+      "static_fact": "Topic brief (TH-National • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "",
+      "relevance_score": 74
+    },
+    {
       "id": "gk-th-national-d6y2vj",
       "date": "2027-01-02",
       "source": "TH-National",
@@ -805,36 +850,6 @@
       "static_fact": "Topic brief (TH-National • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
       "source_url": "",
       "relevance_score": 74
-    },
-    {
-      "id": "gk-th-national-6jibj6",
-      "date": "2027-01-02",
-      "source": "TH-National",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
-      "summary": "Under the VB-G RAM G scheme, 375 types of work could be undertaken. Demand boxes had been placed at gram panchayat offices through which rural workers could submit requests for employment",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (TH-National • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 74
-    },
-    {
-      "id": "gk-th-intl-y2394",
-      "date": "2027-01-02",
-      "source": "TH-Intl",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "headline": "USTR Greer lists trade deal with India among concrete wins in 2026",
-      "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
-      "key_figures": [],
-      "topic_id": "unmapped_economy",
-      "static_matched": false,
-      "static_fact": "Topic brief (TH-Intl • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "",
-      "relevance_score": 68
     }
   ],
   "quiz": [
@@ -846,9 +861,9 @@
       "question": "Which static concept matches \"India's forex kitty jumps $1.56 bn to $702.43 bn\"?",
       "options": [
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
         "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
-        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt."
+        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI."
       ],
       "answer": 0,
       "explanation": "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
@@ -859,17 +874,17 @@
       "id": "gk-q-2027-01-02-2",
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
-      "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Q\"?",
+      "topic": "APPOINTMENTS • UPSC",
+      "question": "Which static concept matches \"Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candi\"?",
       "options": [
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
         "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber."
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions."
       ],
       "answer": 3,
-      "explanation": "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
-      "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64321",
+      "explanation": "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
+      "source_url": "",
       "target_sec": 40
     },
     {
@@ -877,16 +892,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"Reserve Bank of India Launches Four Key Digital Initiatives\"?",
+      "question": "Which static concept matches \"Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Q\"?",
       "options": [
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
-        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
         "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI."
       ],
       "answer": 2,
-      "explanation": "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64316",
+      "explanation": "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
+      "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64321",
       "target_sec": 40
     },
     {
@@ -894,16 +909,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"RBI appoints Smt. Reeny Ajith as new Executive Director\"?",
+      "question": "Which static concept matches \"Reserve Bank of India Launches Four Key Digital Initiatives\"?",
       "options": [
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
         "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber."
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions."
       ],
       "answer": 1,
-      "explanation": "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64314",
+      "explanation": "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64316",
       "target_sec": 40
     },
     {
@@ -911,16 +926,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Over\"?",
+      "question": "Which static concept matches \"RBI appoints Smt. Reeny Ajith as new Executive Director\"?",
       "options": [
+        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
-        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt."
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber."
       ],
       "answer": 0,
-      "explanation": "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64313",
+      "explanation": "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64314",
       "target_sec": 40
     },
     {
@@ -928,16 +943,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"Review of Ways and Means Advances to State Governments\"?",
+      "question": "Which static concept matches \"Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Over\"?",
       "options": [
-        "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
         "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber."
+        "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI."
       ],
       "answer": 3,
-      "explanation": "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
-      "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
+      "explanation": "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64313",
       "target_sec": 40
     },
     {
@@ -945,16 +960,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"India’s International Investment Position (IIP), September 2026\"?",
+      "question": "Which static concept matches \"Review of Ways and Means Advances to State Governments\"?",
       "options": [
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
         "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "IIP (IMF BPM6): stock balance sheet of an economy's external financial assets vs liabilities (linked to BoP flows).",
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI."
       ],
       "answer": 2,
-      "explanation": "IIP (IMF BPM6): stock balance sheet of an economy's external financial assets vs liabilities (linked to BoP flows).",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
+      "explanation": "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
+      "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
       "target_sec": 40
     },
     {
@@ -962,16 +977,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"Foreign Direct Investment – Digitisation and Retrieval of Old Records\"?",
+      "question": "Which static concept matches \"India’s International Investment Position (IIP), September 2026\"?",
       "options": [
-        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "FDI (FEMA 1999 & Consolidated FDI Policy): DPIIT sets sectoral caps/routes; RBI administers reporting & pricing norms.",
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
+        "IIP (IMF BPM6): stock balance sheet of an economy's external financial assets vs liabilities (linked to BoP flows).",
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber."
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions."
       ],
       "answer": 1,
-      "explanation": "FDI (FEMA 1999 & Consolidated FDI Policy): DPIIT sets sectoral caps/routes; RBI administers reporting & pricing norms.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
+      "explanation": "IIP (IMF BPM6): stock balance sheet of an economy's external financial assets vs liabilities (linked to BoP flows).",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
       "target_sec": 40
     },
     {
@@ -979,33 +994,33 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"RBI releases the Financial Stability Report, December 2026\"?",
+      "question": "Which static concept matches \"Foreign Direct Investment – Digitisation and Retrieval of Old Records\"?",
       "options": [
-        "Financial Stability Report (FSR): bi-annual flagship publication of RBI reflecting FSDC sub-committee assessment of systemic risks.",
+        "FDI (FEMA 1999 & Consolidated FDI Policy): DPIIT sets sectoral caps/routes; RBI administers reporting & pricing norms.",
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
-        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
-        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI."
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
+        "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber."
       ],
       "answer": 0,
-      "explanation": "Financial Stability Report (FSR): bi-annual flagship publication of RBI reflecting FSDC sub-committee assessment of systemic risks.",
-      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "explanation": "FDI (FEMA 1999 & Consolidated FDI Policy): DPIIT sets sectoral caps/routes; RBI administers reporting & pricing norms.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
       "target_sec": 40
     },
     {
       "id": "gk-q-2027-01-02-10",
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "Which static concept matches \"Gross GST collections grew 24% to ₹2.16 lakh crore in December\"?",
+      "topic": "BANKING • BANKING",
+      "question": "Which static concept matches \"Cross-border and FX services – Structured Customer Service interface mechanism with the Re\"?",
       "options": [
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
+        "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
         "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
-        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-        "GST Council (Art. 279A, 101st Amendment): chaired by Union Finance Minister with State Finance Ministers."
+        "RBI Consumer Protection: Integrated Ombudsman Scheme (RB-IOS, 2021) & Fair Practices Code govern customer liability and grievance redressal."
       ],
       "answer": 3,
-      "explanation": "GST Council (Art. 279A, 101st Amendment): chaired by Union Finance Minister with State Finance Ministers.",
-      "source_url": "",
+      "explanation": "RBI Consumer Protection: Integrated Ombudsman Scheme (RB-IOS, 2021) & Fair Practices Code govern customer liability and grievance redressal.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
       "target_sec": 40
     }
   ]

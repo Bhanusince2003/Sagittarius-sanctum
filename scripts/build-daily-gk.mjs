@@ -3,7 +3,6 @@ import path from "node:path";
 
 const MAX_DAYS = 15;
 
-// Trusted official/exam feeds (zero social/party/tabloid feeds)
 const FEEDS = [
   {
     url: "https://rbi.org.in/pressreleases_rss.xml",
@@ -27,7 +26,7 @@ const FEEDS = [
     source: "SEBI",
     sector: "BANKING",
     defaultCategory: "BANKING",
-    limit: 6,
+    limit: 8,
     priority: 96
   },
   {
@@ -95,15 +94,13 @@ const FEEDS = [
   }
 ];
 
-// Structural noise patterns (no party names; blocks litigation/appeals/clutter/controversy rows)
-const STRUCTURAL_NOISE_RE = /\b(party|faction|rall(y|ies)|protest|bandh|mlas?|mp\b|election|poll|manifesto|seat.?sharing|calendar\s+row|sangh\s+parivar|leanings|conviction|prosecution|appeal\s+no\.|final\s+order\s+in\s+the\s+matter|show\s+cause|debarment|sat\s+order|settlement\s+order|adjudication\s+order|recovery\s+certificate|order\s+for\s+compliance|court\s+order|press\s+note\s+details|movie\s+review|box\s+office|horoscope|wedding|obituary\s+of|road\s+accident|plane\s+slides|dog\s+bite|rabies|missile\s+fire|bombed|weighs\s+new\s+attacks|live\s+updates|scandal|fine\s+against|stock\s+markets?\s+end|rupee\s+ends|q[1-4]\s+(results|profit)|golf\s+course)\b/i;
+// Hard noise filter: applies to ALL sources including SEBI/RBI/PIB
+const STRUCTURAL_NOISE_RE = /\b(appeal\s+no\.?|final\s+order|settlement\s+order|adjudication\s+order|recovery\s+certificate|order\s+for\s+compliance|show\s+cause|debarment|sat\s+order|court\s+order|in\s+the\s+matter\s+of|party|faction|rall(y|ies)|protest|bandh|mlas?|mp\b|election|poll|manifesto|seat.?sharing|calendar\s+row|sangh\s+parivar|leanings|conviction|prosecution|press\s+note\s+details|movie\s+review|box\s+office|horoscope|wedding|obituary\s+of|road\s+accident|plane\s+slides|dog\s+bite|rabies|missile\s+fire|bombed|weighs\s+new\s+attacks|live\s+updates|scandal|fine\s+against|stock\s+markets?\s+end|rupee\s+ends|q[1-4]\s+(results|profit)|golf\s+course)\b/i;
 
-// Positive exam-signal gate
 const EXAM_SIGNAL_RE = /\b(rbi|reserve\s+bank|sebi|irdai|npci|nabard|sidbi|exim|cbdt|cbic|upi|repo|mpc|forex|fcnr|ecb|ofcb|ways\s+and\s+means|market\s+borrowings|international\s+investment\s+position|fdi|citizen'?s?\s+charter|digital\s+initiatives|financial\s+stability\s+report|responsible\s+business\s+conduct|banknote|currency|kcc|general\s+insurer|adb|world\s+bank|imf|gst|gdp|cpi|wpi|fiscal|budget|delimitation|commission|scheme|yojana|pli\b|sajag|consumer\s+helpline|greenhouse\s+gas|emission\s+intensity|cabinet|parliament|bill|act,\s*202\d|geographical\s+indication|gi\s+amendment|anti-doping|mou\b|treaty|summit|united\s+nations|secretary-general|appointed|executive\s+director|chairman|chief\s+justice|rozgar\s+mela|uidai|telecom|isro|xposat|gaganyaan|drdo|ramsar|wetland|national\s+park|niti\s+aayog|wto|fide|chess|olympic|nsb|knight)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
-// Topic-specific static knowledge base
 const TOPIC_STATIC_KB = [
   {
     id: "rbi_ed_appt",
@@ -127,7 +124,7 @@ const TOPIC_STATIC_KB = [
   },
   {
     id: "rbi_rbc_ombudsman",
-    re: /\b(responsible\s+business\s+conduct|customer\s+liability|new\s+rbi\s+rules|bank\s+customers\s+and\s+borrowers)\b/i,
+    re: /\b(responsible\s+business\s+conduct|customer\s+liability|new\s+rbi\s+rules|bank\s+customers\s+and\s+borrowers|structured\s+customer\s+service)\b/i,
     static_fact: "RBI Consumer Protection: Integrated Ombudsman Scheme (RB-IOS, 2021) & Fair Practices Code govern customer liability and grievance redressal."
   },
   {
@@ -206,6 +203,36 @@ const TOPIC_STATIC_KB = [
     static_fact: "GST Council (Art. 279A, 101st Amendment): chaired by Union Finance Minister with State Finance Ministers."
   },
   {
+    id: "rozgar_mela_emp",
+    re: /\b(rozgar\s+mela|viksit\s+bharat\s+rozgar|pm-vbry|employment\s+incentives)\b/i,
+    static_fact: "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions."
+  },
+  {
+    id: "gdp_macro",
+    re: /\b(gdp\s+back\s+series|economic\s+calendar|budget,\s*china\s+to\s+rbi)\b/i,
+    static_fact: "National Accounts (MoSPI): base-year & back-series revisions align GDP/GVA estimates with SNA accounting standards."
+  },
+  {
+    id: "parliament_bills",
+    re: /\b(sine\s+die|private\s+members|winter\s+session|motor\s+vehicles\s+bill)\b/i,
+    static_fact: "Parliamentary Procedure (Art. 85 & 118): sine die adjourns a session without a fixed reconvening date; Bills lapse on Lok Sabha dissolution (except Rajya Sabha pending)."
+  },
+  {
+    id: "trade_bilateral",
+    re: /\b(trade\s+deal|bilateral\s+trade|mou\s+not\s+a\s+'dead'|ustr)\b/i,
+    static_fact: "Trade Policy (Dept. of Commerce): FTAs/CECAs & MoUs govern tariff schedules, rules of origin, and diplomatic engagements."
+  },
+  {
+    id: "rural_emp",
+    re: /\b(rural\s+employment|drought|gram\s+panchayat)\b/i,
+    static_fact: "Rural Wage Guarantee (Art. 41 DPSP): demand-driven rural works provide income support during drought/lean seasons."
+  },
+  {
+    id: "coal_aviation_psu",
+    re: /\b(coal\s+india|pawan\s+hans|maharatna|navratna)\b/i,
+    static_fact: "CPSE Governance (DPE, MoF): Maharatna/Navratna status grants financial & operational autonomy to public sector enterprises."
+  },
+  {
     id: "delimitation",
     re: /\b(delimitation)\b/i,
     static_fact: "Delimitation (Art. 82 Lok Sabha, Art. 170 Assemblies): Commission orders have force of law & cannot be questioned in court."
@@ -270,7 +297,6 @@ const TOPIC_STATIC_KB = [
 function decodeXml(str = "") {
   return String(str)
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi, "$1")
-    // Decode HTML entities first so escaped tags (&lt;a href=...&gt;) become real tags and get stripped
     .replace(/&lt;/gi, "<")
     .replace(/&gt;/gi, ">")
     .replace(/&nbsp;/gi, " ")
@@ -286,9 +312,7 @@ function decodeXml(str = "") {
       const code = Number(n);
       return Number.isFinite(code) ? String.fromCharCode(code) : "";
     })
-    // Strip HTML tags & anchor leftovers completely
     .replace(/<[^>]*>/g, " ")
-    // Remove raw URLs if leaked into description
     .replace(/https?:\/\/\S+/gi, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -314,7 +338,7 @@ function cleanSummary(raw = "", headline = "", source = "") {
 
 function classifyTopic(text, fallback) {
   if (/\b(rbi|reserve\s+bank|sebi|irdai|npci|upi|repo|mpc|forex|fcnr|ecb|ofcb|wma|iip|fdi|banknote|financial\s+stability|responsible\s+business\s+conduct|monetary)\b/i.test(text)) return "BANKING";
-  if (/\b(gdp|gst|cpi|wpi|fiscal|budget|adb|world\s+bank|imf|loan|coal\s+india|nmdc|tariff|trade|tax|itr|gi\s+amendment|geographical\s+indication)\b/i.test(text)) return "ECONOMY";
+  if (/\b(gdp|gst|cpi|wpi|fiscal|budget|adb|world\s+bank|imf|loan|coal\s+india|pawan\s+hans|nmdc|tariff|trade|tax|itr|gi\s+amendment|geographical\s+indication)\b/i.test(text)) return "ECONOMY";
   if (/\b(appointed|takes\s+charge|assumed\s+charge|executive\s+director|chairman|governor|chief\s+justice|secretary-general|rozgar\s+mela)\b/i.test(text)) return "APPOINTMENTS";
   if (/\b(scheme|yojana|pli\b|sajag|consumer\s+helpline|mission|bill|act,\s*202\d|parliament|delimitation|ndrf|cabinet|uidai|citizen'?s?\s+charter)\b/i.test(text)) return "SCHEMES";
   if (/\b(united\s+nations|unsc|mou\b|treaty|bilateral|summit|wto|g20|brics|asean)\b/i.test(text)) return "INTERNATIONAL";
@@ -396,7 +420,6 @@ function parseFeed(xml, feed, today) {
   const blocks = [...xml.matchAll(/<(?:item|entry)>([\s\S]*?)<\/(?:item|entry)>/gi)];
   const out = [];
   for (const m of blocks) {
-    if (out.length >= (feed.limit || 6)) break;
     const b = m[1];
     const headline = cleanHeadline(b.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "");
     const rawDesc = b.match(/<(?:description|summary)[^>]*>([\s\S]*?)<\/(?:description|summary)>/i)?.[1] || "";
@@ -407,6 +430,7 @@ function parseFeed(xml, feed, today) {
     );
     if (!headline || headline.length < 22) continue;
     const combined = `${headline} ${summary}`;
+    // Hard noise check BEFORE limit so SEBI appeals don't eat quota
     if (STRUCTURAL_NOISE_RE.test(combined)) continue;
     if (feed.requireEnglish && DEVANAGARI_RE.test(headline)) continue;
     if (!["RBI", "PIB"].includes(feed.source) && !EXAM_SIGNAL_RE.test(combined)) continue;
@@ -432,6 +456,7 @@ function parseFeed(xml, feed, today) {
       source_url: link,
       relevance_score: (feed.priority || 50) + (staticInfo.matched ? 20 : 0) + figs.length * 8
     });
+    if (out.length >= (feed.limit || 6)) break;
   }
   return out;
 }
