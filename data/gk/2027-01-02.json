@@ -5,13 +5,17 @@
     "SEBI": "rss",
     "PIB": "gnews",
     "TH-Business": "rss",
-    "IE-Explained": "rss",
+    "IE-Explained": "none",
     "TH-National": "rss",
     "TH-SciTech": "rss",
     "TH-Intl": "rss",
     "TH-Sport": "rss"
   },
+<<<<<<< HEAD
   "total": 54,
+=======
+  "total": 42,
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
   "items": [
     {
       "id": "gk-th-business-k7ecx0",
@@ -227,7 +231,11 @@
       "relevance_score": 118
     },
     {
+<<<<<<< HEAD
       "id": "gk-sebi-yze91r",
+=======
+      "id": "gk-sebi-bphnwe",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "date": "2027-01-02",
       "source": "SEBI",
       "sector": "BANKING",
@@ -473,6 +481,7 @@
       "relevance_score": 100
     },
     {
+<<<<<<< HEAD
       "id": "gk-ie-explained-j9ejh7",
       "date": "2027-01-02",
       "source": "IE-Explained",
@@ -564,6 +573,41 @@
     },
     {
       "id": "gk-th-scitech-a1re3b",
+=======
+      "id": "gk-rbi-9x9s02",
+      "date": "2027-01-02",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "headline": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "summary": "RBI official release — open source for circular figures & effective dates.",
+      "key_figures": [],
+      "topic_id": "unmapped_banking",
+      "static_matched": false,
+      "static_fact": "Topic brief (RBI • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+      "relevance_score": 100
+    },
+    {
+      "id": "gk-rbi-9x9rzb",
+      "date": "2027-01-02",
+      "source": "RBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "headline": "RBI releases the Financial Stability Report, December 2026",
+      "summary": "RBI official release — open source for circular figures & effective dates.",
+      "key_figures": [
+        "December 2026"
+      ],
+      "topic_id": "unmapped_banking",
+      "static_matched": false,
+      "static_fact": "Topic brief (RBI • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "relevance_score": 100
+    },
+    {
+      "id": "gk-th-scitech-9n1tke",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "date": "2027-01-02",
       "source": "TH-SciTech",
       "sector": "UPSC",
@@ -610,22 +654,53 @@
       "relevance_score": 95
     },
     {
+<<<<<<< HEAD
       "id": "gk-pib-8ipukj",
+=======
+      "id": "gk-pib-ba518o",
+      "date": "2027-01-02",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Industrial Growth with its Net-zero Pathway",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdFdQOHZ3bHZxZFhTOWhSdDhlLTBPS2IyaVRkUk1XeUQzX3FDMjN5YzNFTXVYdEZKdFNrSUl4cTBwalVyNXJLaFRlY00tNUlYelFia0tlc212TnlzVlJNTlZBMGxHYnI4V3RyRlJkZ2NXLWhUTjJRdkRPTTFKdw?oc=5\" target=\"_b",
+      "key_figures": [],
+      "topic_id": "unmapped_schemes",
+      "static_matched": false,
+      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdFdQOHZ3bHZxZFhTOWhSdDhlLTBPS2IyaVRkUk1XeUQzX3FDMjN5YzNFTXVYdEZKdFNrSUl4cTBwalVyNXJLaFRlY00tNUlYelFia0tlc212TnlzVlJNTlZBMGxHYnI4V3RyRlJkZ2NXLWhUTjJRdkRPTTFKdw?oc=5",
+      "relevance_score": 95
+    },
+    {
+      "id": "gk-pib-5taqw8",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "date": "2027-01-02",
       "source": "PIB",
       "sector": "UPSC",
       "category": "SCHEMES",
       "headline": "Health for All in 2026",
+<<<<<<< HEAD
       "summary": "PIB official release — open source link for full text & key figures.",
+=======
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9MSzc4LTdhUEVqS1hneTRqbEh1bHRKR3NmdzFfUHptaTRJQ3NqZEFmdXQ2eWNXaFVpQVZOcFlHR0JfSFoyZFN6N1AwMm04XzRaWHJseUZYclZSQVllT3U2NWtzVXdaTjlzemR0Zjc1UU1XRXBRVWxmZ0lDUmotUQ?oc=5\" target=\"_b",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "key_figures": [],
       "topic_id": "unmapped_schemes",
       "static_matched": false,
       "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
+<<<<<<< HEAD
       "source_url": "",
       "relevance_score": 95
     },
     {
       "id": "gk-pib-fl1d90",
+=======
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MSzc4LTdhUEVqS1hneTRqbEh1bHRKR3NmdzFfUHptaTRJQ3NqZEFmdXQ2eWNXaFVpQVZOcFlHR0JfSFoyZFN6N1AwMm04XzRaWHJseUZYclZSQVllT3U2NWtzVXdaTjlzemR0Zjc1UU1XRXBRVWxmZ0lDUmotUQ?oc=5",
+      "relevance_score": 95
+    },
+    {
+      "id": "gk-pib-tg8p3h",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "date": "2027-01-02",
       "source": "PIB",
       "sector": "UPSC",
@@ -640,17 +715,27 @@
       "relevance_score": 95
     },
     {
+<<<<<<< HEAD
       "id": "gk-pib-yfueda",
+=======
+      "id": "gk-pib-g6y47l",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "date": "2027-01-02",
       "source": "PIB",
       "sector": "UPSC",
       "category": "SCHEMES",
+<<<<<<< HEAD
       "headline": "Railways (Amendment) Act, 2026",
       "summary": "PIB official release — open source link for full text & key figures.",
+=======
+      "headline": "India’s Services Sector",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBfUlBQNy1sblhXUlcyR2lBUEhJbFB3eUZ5dkpNVlBJeXNyWU5ZYzV1QkctY3NaT3pFWnBnSlplV2ZvX1ZMcGRVeW9ZVmt1bEM1aXBLSmV1QndYLWk2NTl3LWNCdDZvU2FVT2pGMlNoY0QzYlJuaGU1ZFFQRll1dw?oc=5\" target=\"_b",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "key_figures": [],
       "topic_id": "unmapped_schemes",
       "static_matched": false,
       "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
+<<<<<<< HEAD
       "source_url": "",
       "relevance_score": 95
     },
@@ -671,6 +756,28 @@
     },
     {
       "id": "gk-th-national-qfmbv5",
+=======
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfUlBQNy1sblhXUlcyR2lBUEhJbFB3eUZ5dkpNVlBJeXNyWU5ZYzV1QkctY3NaT3pFWnBnSlplV2ZvX1ZMcGRVeW9ZVmt1bEM1aXBLSmV1QndYLWk2NTl3LWNCdDZvU2FVT2pGMlNoY0QzYlJuaGU1ZFFQRll1dw?oc=5",
+      "relevance_score": 95
+    },
+    {
+      "id": "gk-pib-7sclfo",
+      "date": "2027-01-02",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Ten Years of Pradhan Mantri Matru Vandana Yojana",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE50NS1sNWM2dnVNaHhpQTR2R2tYTzVyRG5hUTgtU3piamlMUXZWRTJIeFAzOThrWU45TWM5cTNEY0loU0NJVjYxc0tzT0xvMjFwZjJTUElMOUoxTmZEcVVwcFk3a0xOWjhzZTZYcVV2Y3hFY0lTYTBDcGhQa3p6dw?oc=5\" target=\"_b",
+      "key_figures": [],
+      "topic_id": "unmapped_schemes",
+      "static_matched": false,
+      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NS1sNWM2dnVNaHhpQTR2R2tYTzVyRG5hUTgtU3piamlMUXZWRTJIeFAzOThrWU45TWM5cTNEY0loU0NJVjYxc0tzT0xvMjFwZjJTUElMOUoxTmZEcVVwcFk3a0xOWjhzZTZYcVV2Y3hFY0lTYTBDcGhQa3p6dw?oc=5",
+      "relevance_score": 95
+    },
+    {
+      "id": "gk-th-national-dvcidr",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "date": "2027-01-02",
       "source": "TH-National",
       "sector": "UPSC",
@@ -790,7 +897,41 @@
       "relevance_score": 86
     },
     {
+<<<<<<< HEAD
       "id": "gk-th-intl-93xn68",
+=======
+      "id": "gk-th-business-k3o2yh",
+      "date": "2027-01-02",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "headline": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection",
+      "key_figures": [],
+      "topic_id": "unmapped_economy",
+      "static_matched": false,
+      "static_fact": "Topic brief (TH-Business • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+      "relevance_score": 82
+    },
+    {
+      "id": "gk-th-business-fvrkyn",
+      "date": "2027-01-02",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "headline": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+      "summary": "A key highlight is the revamped customer liability framework under the Responsible Business Conduct Third Amendment Directions, 2026",
+      "key_figures": [],
+      "topic_id": "unmapped_banking",
+      "static_matched": false,
+      "static_fact": "Topic brief (TH-Business • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+      "relevance_score": 82
+    },
+    {
+      "id": "gk-th-intl-jzc4a5",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "date": "2027-01-02",
       "source": "TH-Intl",
       "sector": "UPSC",
@@ -1011,16 +1152,30 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
+<<<<<<< HEAD
       "question": "Which static concept matches \"Cross-border and FX services – Structured Customer Service interface mechanism with the Re\"?",
+=======
+      "question": "Which static concept matches \"SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754\"?",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "options": [
         "Forex Reserves & External Flows (FEMA 1999): comprises FCA, Gold, SDRs & Reserve Tranche Position (IMF); managed by RBI.",
         "Employment & Skill Missions: NCS portal (MoLE) & DBT-linked hiring incentives track formal payroll additions.",
         "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
+<<<<<<< HEAD
         "RBI Consumer Protection: Integrated Ombudsman Scheme (RB-IOS, 2021) & Fair Practices Code govern customer liability and grievance redressal."
       ],
       "answer": 3,
       "explanation": "RBI Consumer Protection: Integrated Ombudsman Scheme (RB-IOS, 2021) & Fair Practices Code govern customer liability and grievance redressal.",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+=======
+        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
+        "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
+        "SEBI (SEBI Act, 1992, HQ Mumbai): regulates securities markets, intermediaries, FPIs & investor protection."
+      ],
+      "answer": 3,
+      "explanation": "SEBI (SEBI Act, 1992, HQ Mumbai): regulates securities markets, intermediaries, FPIs & investor protection.",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+>>>>>>> 43714fd91c3b3dd9173b2a6f1de68aace52402f0
       "target_sec": 40
     }
   ]
