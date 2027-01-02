@@ -94,10 +94,9 @@ const FEEDS = [
   }
 ];
 
-// Hard noise filter: applies to ALL sources including SEBI/RBI/PIB
 const STRUCTURAL_NOISE_RE = /\b(appeal\s+no\.?|final\s+order|settlement\s+order|adjudication\s+order|recovery\s+certificate|order\s+for\s+compliance|show\s+cause|debarment|sat\s+order|court\s+order|in\s+the\s+matter\s+of|party|faction|rall(y|ies)|protest|bandh|mlas?|mp\b|election|poll|manifesto|seat.?sharing|calendar\s+row|sangh\s+parivar|leanings|conviction|prosecution|press\s+note\s+details|movie\s+review|box\s+office|horoscope|wedding|obituary\s+of|road\s+accident|plane\s+slides|dog\s+bite|rabies|missile\s+fire|bombed|weighs\s+new\s+attacks|live\s+updates|scandal|fine\s+against|stock\s+markets?\s+end|rupee\s+ends|q[1-4]\s+(results|profit)|golf\s+course)\b/i;
 
-const EXAM_SIGNAL_RE = /\b(rbi|reserve\s+bank|sebi|irdai|npci|nabard|sidbi|exim|cbdt|cbic|upi|repo|mpc|forex|fcnr|ecb|ofcb|ways\s+and\s+means|market\s+borrowings|international\s+investment\s+position|fdi|citizen'?s?\s+charter|digital\s+initiatives|financial\s+stability\s+report|responsible\s+business\s+conduct|banknote|currency|kcc|general\s+insurer|adb|world\s+bank|imf|gst|gdp|cpi|wpi|fiscal|budget|delimitation|commission|scheme|yojana|pli\b|sajag|consumer\s+helpline|greenhouse\s+gas|emission\s+intensity|cabinet|parliament|bill|act,\s*202\d|geographical\s+indication|gi\s+amendment|anti-doping|mou\b|treaty|summit|united\s+nations|secretary-general|appointed|executive\s+director|chairman|chief\s+justice|rozgar\s+mela|uidai|telecom|isro|xposat|gaganyaan|drdo|ramsar|wetland|national\s+park|niti\s+aayog|wto|fide|chess|olympic|nsb|knight)\b/i;
+const EXAM_SIGNAL_RE = /\b(rbi|reserve\s+bank|sebi|irdai|npci|nabard|sidbi|exim|cbdt|cbic|upi|repo|mpc|forex|fcnr|ecb|ofcb|ways\s+and\s+means|market\s+borrowings|international\s+investment\s+position|fdi|citizen'?s?\s+charter|digital\s+initiatives|financial\s+stability\s+report|responsible\s+business\s+conduct|banknote|currency|kcc|general\s+insurer|adb|world\s+bank|imf|gst|gdp|cpi|wpi|fiscal|budget|delimitation|commission|scheme|yojana|pli\b|sajag|consumer\s+helpline|greenhouse\s+gas|emission\s+intensity|cabinet|parliament|bill|act,\s*202\d|geographical\s+indication|gi\s+amendment|anti-doping|mou\b|treaty|summit|united\s+nations|secretary-general|appointed|executive\s+director|chairman|chief\s+justice|rozgar\s+mela|uidai|telecom|isro|xposat|gaganyaan|drdo|ramsar|wetland|national\s+park|niti\s+aayog|wto|fide|chess|olympic|nsb|knight|national\s+security\s+advisor|pariksha\s+pe\s+charcha)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
@@ -159,7 +158,7 @@ const TOPIC_STATIC_KB = [
   },
   {
     id: "sebi_reg",
-    re: /\b(sebi|fpi|securities\s+market|disclosure\s+framework)\b/i,
+    re: /\b(sebi|fpi|securities\s+market|disclosure\s+framework|securities\s+contracts|depositories\s+and\s+participants|alternative\s+investment\s+funds)\b/i,
     static_fact: "SEBI (SEBI Act, 1992, HQ Mumbai): regulates securities markets, intermediaries, FPIs & investor protection."
   },
   {
@@ -198,6 +197,31 @@ const TOPIC_STATIC_KB = [
     static_fact: "CBDT (Central Boards of Revenue Act, 1963): statutory authority under Dept of Revenue, MoF for direct taxes."
   },
   {
+    id: "nsa_security",
+    re: /\b(national\s+security\s+advisor|cabinet\s+committee\s+on\s+security|west\s+asia\s+attacks)\b/i,
+    static_fact: "National Security Architecture: NSA heads the National Security Council Secretariat (NSCS) & advises CCS (chaired by PM)."
+  },
+  {
+    id: "pariksha_pe_charcha",
+    re: /\b(pariksha\s+pe\s+charcha)\b/i,
+    static_fact: "Pariksha Pe Charcha (Dept. of School Education & Literacy, MoE): annual interactive exam-stress outreach programme."
+  },
+  {
+    id: "school_edu_scheme",
+    re: /\b(government-run\s+schools|enrolment\s+in\s+state\s+government\s+schools|samagra\s+shiksha)\b/i,
+    static_fact: "School Education (Samagra Shiksha / UDISE+): centrally sponsored framework covering pre-school to Class XII; Art. 21A (RTE)."
+  },
+  {
+    id: "media_edu_iimc",
+    re: /\b(iimc|indian\s+institute\s+of\s+mass\s+communication)\b/i,
+    static_fact: "IIMC (est. 1965, New Delhi): autonomous premier journalism/mass-communication institution under Ministry of I&B."
+  },
+  {
+    id: "public_health_policy",
+    re: /\b(health\s+for\s+all|national\s+health\s+policy|ayushman\s+bharat)\b/i,
+    static_fact: "Public Health Framework: National Health Policy, 2017 & Ayushman Bharat (HWCs/Ayushman Arogya Mandir + PM-JAY)."
+  },
+  {
     id: "gst_council",
     re: /\b(gst|goods\s+and\s+services\s+tax)\b/i,
     static_fact: "GST Council (Art. 279A, 101st Amendment): chaired by Union Finance Minister with State Finance Ministers."
@@ -219,8 +243,8 @@ const TOPIC_STATIC_KB = [
   },
   {
     id: "trade_bilateral",
-    re: /\b(trade\s+deal|bilateral\s+trade|mou\s+not\s+a\s+'dead'|ustr)\b/i,
-    static_fact: "Trade Policy (Dept. of Commerce): FTAs/CECAs & MoUs govern tariff schedules, rules of origin, and diplomatic engagements."
+    re: /\b(trade\s+deal|bilateral\s+trade|mou\s+not\s+a\s+'dead'|islamabad\s+mou|ustr)\b/i,
+    static_fact: "Trade & Diplomacy (MEA / Dept. of Commerce): FTAs, CECAs & MoUs govern tariff schedules, rules of origin, and bilateral engagements."
   },
   {
     id: "rural_emp",
@@ -308,10 +332,6 @@ function decodeXml(str = "") {
     .replace(/&#8211;|&ndash;/gi, "–")
     .replace(/&#8212;|&mdash;/gi, "—")
     .replace(/&#8377;/gi, "₹")
-    .replace(/&#(\d+);/g, (_, n) => {
-      const code = Number(n);
-      return Number.isFinite(code) ? String.fromCharCode(code) : "";
-    })
     .replace(/<[^>]*>/g, " ")
     .replace(/https?:\/\/\S+/gi, " ")
     .replace(/\s+/g, " ")
@@ -320,6 +340,7 @@ function decodeXml(str = "") {
 
 function cleanHeadline(raw = "") {
   return decodeXml(raw)
+    .replace(/\s*\|\s*Explained\s*$/i, "")
     .replace(/\s*[-–|]\s*(?:www\.)?(?:pib\.gov\.in|rbi\.org\.in|sebi\.gov\.in|thehindu\.com|indianexpress\.com|press\s+information\s+bureau)\s*$/i, "")
     .trim();
 }
@@ -339,9 +360,9 @@ function cleanSummary(raw = "", headline = "", source = "") {
 function classifyTopic(text, fallback) {
   if (/\b(rbi|reserve\s+bank|sebi|irdai|npci|upi|repo|mpc|forex|fcnr|ecb|ofcb|wma|iip|fdi|banknote|financial\s+stability|responsible\s+business\s+conduct|monetary)\b/i.test(text)) return "BANKING";
   if (/\b(gdp|gst|cpi|wpi|fiscal|budget|adb|world\s+bank|imf|loan|coal\s+india|pawan\s+hans|nmdc|tariff|trade|tax|itr|gi\s+amendment|geographical\s+indication)\b/i.test(text)) return "ECONOMY";
-  if (/\b(appointed|takes\s+charge|assumed\s+charge|executive\s+director|chairman|governor|chief\s+justice|secretary-general|rozgar\s+mela)\b/i.test(text)) return "APPOINTMENTS";
-  if (/\b(scheme|yojana|pli\b|sajag|consumer\s+helpline|mission|bill|act,\s*202\d|parliament|delimitation|ndrf|cabinet|uidai|citizen'?s?\s+charter)\b/i.test(text)) return "SCHEMES";
-  if (/\b(united\s+nations|unsc|mou\b|treaty|bilateral|summit|wto|g20|brics|asean)\b/i.test(text)) return "INTERNATIONAL";
+  if (/\b(appointed|takes\s+charge|assumed\s+charge|executive\s+director|chairman|governor|chief\s+justice|secretary-general|rozgar\s+mela|national\s+security\s+advisor)\b/i.test(text)) return "APPOINTMENTS";
+  if (/\b(united\s+nations|unsc|mou\b|treaty|bilateral|summit|wto|g20|brics|asean|islamabad|west\s+asia\s+attacks)\b/i.test(text)) return "INTERNATIONAL";
+  if (/\b(scheme|yojana|pli\b|sajag|consumer\s+helpline|mission|bill|act,\s*202\d|parliament|delimitation|ndrf|cabinet|uidai|citizen'?s?\s+charter|pariksha\s+pe\s+charcha)\b/i.test(text)) return "SCHEMES";
   if (/\b(isro|gaganyaan|xposat|satellite|quantum|semiconductor|telecom|ai\b|cyber)\b/i.test(text)) return "SCIENCE_TECH";
   if (/\b(drdo|missile|submarine|defence|defense|navy|army|air\s+force|exercise)\b/i.test(text)) return "DEFENCE";
   if (/\b(ramsar|wetland|biodiversity|tiger\s+reserve|national\s+park|climate|green\s+hydrogen|greenhouse\s+gas|emission\s+intensity)\b/i.test(text)) return "ENVIRONMENT";
@@ -359,6 +380,11 @@ function sectorFor(cat, fallback) {
 
 function resolveTopicStatic(headline, summary, category, source) {
   const combined = `${headline} ${summary}`;
+  for (const entry of TOPIC_STATIC_KB) {
+    if (entry.re.test(headline)) {
+      return { topic_id: entry.id, static_fact: entry.static_fact, matched: true };
+    }
+  }
   for (const entry of TOPIC_STATIC_KB) {
     if (entry.re.test(combined)) {
       return { topic_id: entry.id, static_fact: entry.static_fact, matched: true };
@@ -430,7 +456,6 @@ function parseFeed(xml, feed, today) {
     );
     if (!headline || headline.length < 22) continue;
     const combined = `${headline} ${summary}`;
-    // Hard noise check BEFORE limit so SEBI appeals don't eat quota
     if (STRUCTURAL_NOISE_RE.test(combined)) continue;
     if (feed.requireEnglish && DEVANAGARI_RE.test(headline)) continue;
     if (!["RBI", "PIB"].includes(feed.source) && !EXAM_SIGNAL_RE.test(combined)) continue;
