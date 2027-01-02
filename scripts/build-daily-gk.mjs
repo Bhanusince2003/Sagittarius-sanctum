@@ -95,11 +95,11 @@ const FEEDS = [
   }
 ];
 
-// Structural noise patterns (no party names; blocks litigation/clutter genres)
-const STRUCTURAL_NOISE_RE = /\b(party|faction|rall(y|ies)|protest|bandh|mlas?|mp\b|election|poll|manifesto|seat.?sharing|conviction|prosecution|appeal\s+no\.|settlement\s+order|adjudication\s+order|recovery\s+certificate|order\s+for\s+compliance|court\s+order|press\s+note\s+details|movie\s+review|box\s+office|horoscope|wedding|obituary\s+of|road\s+accident|plane\s+slides|dog\s+bite|rabies|missile\s+fire|bombed|weighs\s+new\s+attacks|live\s+updates|scandal|fine\s+against|stock\s+markets?\s+end|rupee\s+ends|q[1-4]\s+(results|profit)|golf\s+course)\b/i;
+// Structural noise patterns (no party names; blocks litigation/appeals/clutter/controversy rows)
+const STRUCTURAL_NOISE_RE = /\b(party|faction|rall(y|ies)|protest|bandh|mlas?|mp\b|election|poll|manifesto|seat.?sharing|calendar\s+row|sangh\s+parivar|leanings|conviction|prosecution|appeal\s+no\.|final\s+order\s+in\s+the\s+matter|show\s+cause|debarment|sat\s+order|settlement\s+order|adjudication\s+order|recovery\s+certificate|order\s+for\s+compliance|court\s+order|press\s+note\s+details|movie\s+review|box\s+office|horoscope|wedding|obituary\s+of|road\s+accident|plane\s+slides|dog\s+bite|rabies|missile\s+fire|bombed|weighs\s+new\s+attacks|live\s+updates|scandal|fine\s+against|stock\s+markets?\s+end|rupee\s+ends|q[1-4]\s+(results|profit)|golf\s+course)\b/i;
 
 // Positive exam-signal gate
-const EXAM_SIGNAL_RE = /\b(rbi|reserve\s+bank|sebi|irdai|npci|nabard|sidbi|exim|cbdt|cbic|upi|repo|mpc|forex|fcnr|ecb|ofcb|ways\s+and\s+means|market\s+borrowings|international\s+investment\s+position|fdi|citizen'?s?\s+charter|digital\s+initiatives|financial\s+stability\s+report|banknote|currency|kcc|general\s+insurer|adb|world\s+bank|imf|gst|gdp|cpi|wpi|fiscal|budget|delimitation|commission|scheme|yojana|pli\b|cabinet|parliament|bill|act,\s*202\d|anti-doping|mou\b|treaty|summit|united\s+nations|secretary-general|appointed|executive\s+director|chairman|chief\s+justice|rozgar\s+mela|uidai|telecom|isro|xposat|gaganyaan|drdo|ramsar|wetland|niti\s+aayog|wto|fide|chess|olympic|knight)\b/i;
+const EXAM_SIGNAL_RE = /\b(rbi|reserve\s+bank|sebi|irdai|npci|nabard|sidbi|exim|cbdt|cbic|upi|repo|mpc|forex|fcnr|ecb|ofcb|ways\s+and\s+means|market\s+borrowings|international\s+investment\s+position|fdi|citizen'?s?\s+charter|digital\s+initiatives|financial\s+stability\s+report|responsible\s+business\s+conduct|banknote|currency|kcc|general\s+insurer|adb|world\s+bank|imf|gst|gdp|cpi|wpi|fiscal|budget|delimitation|commission|scheme|yojana|pli\b|sajag|consumer\s+helpline|greenhouse\s+gas|emission\s+intensity|cabinet|parliament|bill|act,\s*202\d|geographical\s+indication|gi\s+amendment|anti-doping|mou\b|treaty|summit|united\s+nations|secretary-general|appointed|executive\s+director|chairman|chief\s+justice|rozgar\s+mela|uidai|telecom|isro|xposat|gaganyaan|drdo|ramsar|wetland|national\s+park|niti\s+aayog|wto|fide|chess|olympic|nsb|knight)\b/i;
 
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
@@ -124,6 +124,11 @@ const TOPIC_STATIC_KB = [
     id: "rbi_fsr",
     re: /\b(financial\s+stability\s+report|fsr)\b/i,
     static_fact: "Financial Stability Report (FSR): bi-annual flagship publication of RBI reflecting FSDC sub-committee assessment of systemic risks."
+  },
+  {
+    id: "rbi_rbc_ombudsman",
+    re: /\b(responsible\s+business\s+conduct|customer\s+liability|new\s+rbi\s+rules|bank\s+customers\s+and\s+borrowers)\b/i,
+    static_fact: "RBI Consumer Protection: Integrated Ombudsman Scheme (RB-IOS, 2021) & Fair Practices Code govern customer liability and grievance redressal."
   },
   {
     id: "rbi_iip",
@@ -164,6 +169,31 @@ const TOPIC_STATIC_KB = [
     id: "irdai_reg",
     re: /\b(irdai|insurer|insurance|grievance\s+redressal)\b/i,
     static_fact: "IRDAI (IRDAI Act, 1999, HQ Hyderabad): licenses insurers, sets solvency/product norms & policyholder grievance rules."
+  },
+  {
+    id: "sajag_consumer",
+    re: /\b(sajag|national\s+consumer\s+helpline|consumer\s+grievances)\b/i,
+    static_fact: "Consumer Protection Act, 2019 (Dept. of Consumer Affairs): established CCPA & National Consumer Helpline (1915) for pre-litigation redressal."
+  },
+  {
+    id: "ghg_carbon_market",
+    re: /\b(greenhouse\s+gas|emission\s+intensity|net-zero|carbon\s+credit|ccts)\b/i,
+    static_fact: "Carbon Credit Trading Scheme (CCTS): framed under Energy Conservation Act, 2001 (amended 2022) & monitored by BEE."
+  },
+  {
+    id: "gi_act",
+    re: /\b(gi\s+amendment|geographical\s+indication|gi\s+tag)\b/i,
+    static_fact: "GI Registry: Geographical Indications of Goods (Registration and Protection) Act, 1999 under DPIIT; HQ Chennai; valid 10 years."
+  },
+  {
+    id: "wetlands_ramsar",
+    re: /\b(wetland|ramsar|national\s+park|nameri|biodiversity|tiger\s+reserve)\b/i,
+    static_fact: "Conservation Framework: Wildlife (Protection) Act, 1972 & Ramsar Convention (1971) on Wetlands of International Importance."
+  },
+  {
+    id: "olympic_sports_gov",
+    re: /\b(la\s+olympics|olympic\s+programme|olympic\s+bid|nsb\s+chairman|national\s+sports\s+board)\b/i,
+    static_fact: "Sports Governance: Indian Olympic Association (IOA, 1927) & IOC Charter; T20 cricket returns to Olympics at LA 2028."
   },
   {
     id: "cbdt_tax",
@@ -266,13 +296,13 @@ function decodeXml(str = "") {
 
 function cleanHeadline(raw = "") {
   return decodeXml(raw)
-    .replace(/\s*[-–|]\s*(?:www\.)?(?:pib\.gov\.in|rbi\.org\.in|sebi\.gov\.in|thehindu\.com|indianexpress\.com)\s*$/i, "")
+    .replace(/\s*[-–|]\s*(?:www\.)?(?:pib\.gov\.in|rbi\.org\.in|sebi\.gov\.in|thehindu\.com|indianexpress\.com|press\s+information\s+bureau)\s*$/i, "")
     .trim();
 }
 
 function cleanSummary(raw = "", headline = "", source = "") {
   const cleaned = decodeXml(raw)
-    .replace(/\s*[-–|]\s*(?:www\.)?(?:pib\.gov\.in|rbi\.org\.in|sebi\.gov\.in)\s*$/i, "")
+    .replace(/\s*[-–|]\s*(?:www\.)?(?:pib\.gov\.in|rbi\.org\.in|sebi\.gov\.in|press\s+information\s+bureau)\s*$/i, "")
     .trim();
   const hNorm = headline.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const cNorm = cleaned.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -283,15 +313,15 @@ function cleanSummary(raw = "", headline = "", source = "") {
 }
 
 function classifyTopic(text, fallback) {
-  if (/\b(rbi|reserve\s+bank|sebi|irdai|npci|upi|repo|mpc|forex|fcnr|ecb|ofcb|wma|iip|fdi|banknote|financial\s+stability|monetary)\b/i.test(text)) return "BANKING";
-  if (/\b(gdp|gst|cpi|wpi|fiscal|budget|adb|world\s+bank|imf|loan|coal\s+india|nmdc|tariff|trade|tax|itr)\b/i.test(text)) return "ECONOMY";
+  if (/\b(rbi|reserve\s+bank|sebi|irdai|npci|upi|repo|mpc|forex|fcnr|ecb|ofcb|wma|iip|fdi|banknote|financial\s+stability|responsible\s+business\s+conduct|monetary)\b/i.test(text)) return "BANKING";
+  if (/\b(gdp|gst|cpi|wpi|fiscal|budget|adb|world\s+bank|imf|loan|coal\s+india|nmdc|tariff|trade|tax|itr|gi\s+amendment|geographical\s+indication)\b/i.test(text)) return "ECONOMY";
   if (/\b(appointed|takes\s+charge|assumed\s+charge|executive\s+director|chairman|governor|chief\s+justice|secretary-general|rozgar\s+mela)\b/i.test(text)) return "APPOINTMENTS";
-  if (/\b(scheme|yojana|pli\b|mission|bill|act,\s*202\d|parliament|delimitation|ndrf|cabinet|uidai|citizen'?s?\s+charter)\b/i.test(text)) return "SCHEMES";
+  if (/\b(scheme|yojana|pli\b|sajag|consumer\s+helpline|mission|bill|act,\s*202\d|parliament|delimitation|ndrf|cabinet|uidai|citizen'?s?\s+charter)\b/i.test(text)) return "SCHEMES";
   if (/\b(united\s+nations|unsc|mou\b|treaty|bilateral|summit|wto|g20|brics|asean)\b/i.test(text)) return "INTERNATIONAL";
   if (/\b(isro|gaganyaan|xposat|satellite|quantum|semiconductor|telecom|ai\b|cyber)\b/i.test(text)) return "SCIENCE_TECH";
   if (/\b(drdo|missile|submarine|defence|defense|navy|army|air\s+force|exercise)\b/i.test(text)) return "DEFENCE";
-  if (/\b(ramsar|wetland|biodiversity|tiger\s+reserve|national\s+park|climate|green\s+hydrogen)\b/i.test(text)) return "ENVIRONMENT";
-  if (/\b(olympic|cricket|chess|fide|anti-doping|world\s+cup|medal|championship)\b/i.test(text)) return "SPORTS";
+  if (/\b(ramsar|wetland|biodiversity|tiger\s+reserve|national\s+park|climate|green\s+hydrogen|greenhouse\s+gas|emission\s+intensity)\b/i.test(text)) return "ENVIRONMENT";
+  if (/\b(olympic|cricket|chess|fide|anti-doping|world\s+cup|medal|championship|nsb\s+chairman)\b/i.test(text)) return "SPORTS";
   if (/\b(nobel|bharat\s+ratna|padma|knight|award|honour|laureate)\b/i.test(text)) return "AWARDS";
   if (/\b(foundation\s+day|world\s+.*\s+day|national\s+.*\s+day|memoir)\b/i.test(text)) return "BOOKS_DAYS";
   return fallback || "SCHEMES";
