@@ -2,6 +2,22 @@ const MAX_DAYS = 15;
 const TODAY_STR = new Date().toISOString().slice(0, 10);
 const BOOKMARK_KEY = "gk_bookmarks_v2";
 
+const EXAM_PROFILES = {
+  ALL: { label: "ALL", categories: null },
+  BANKING: {
+    label: "BANK EXAM",
+    categories: ["BANKING", "ECONOMY", "INVESTMENTS", "APPOINTMENTS", "INTERNATIONAL", "REPORTS_INDICES"]
+  },
+  SSC: {
+    label: "SSC",
+    categories: ["APPOINTMENTS", "AWARDS", "SPORTS", "BOOKS_DAYS", "CULTURE_FILM", "SCHEMES"]
+  },
+  UPSC: {
+    label: "UPSC / PCS",
+    categories: ["SCHEMES", "INTERNATIONAL", "ENVIRONMENT", "SCIENCE_TECH", "DEFENCE", "REPORTS_INDICES", "APPOINTMENTS"]
+  }
+};
+
 const CATEGORIES = [
   "ALL",
   "BANKING",
@@ -88,6 +104,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
   let items = [];
   let quiz = [];
   let batchDate = TODAY_STR;
+  let sourceStatus = {};
 
   const rawBatches = Array.isArray(manifest?.gk_batches) ? manifest.gk_batches : [];
   const rollingBatches = [...rawBatches]
@@ -110,6 +127,7 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
         if (!res.ok) continue;
         const json = await res.json();
         const itemDate = json.date || batchDate;
+        if (!Object.keys(sourceStatus).length && json.source_status) sourceStatus = json.source_status;
         if (!quiz.length && json.date) batchDate = json.date;
         if (Array.isArray(json.items)) {
           loaded.push(...json.items.map((it) => ({ ...it, date: it.date || itemDate })));
@@ -142,28 +160,39 @@ export async function renderDailyGk({ manifest, containerId = "route-gk", onStar
 
   function draw() {
     const sectors = ["ALL", "BANKING", "UPSC", "SSC"];
+    const profile = EXAM_PROFILES[activeSector] || EXAM_PROFILES.ALL;
     const q = searchQuery.trim().toLowerCase();
 
     const filtered = items.filter((x) => {
       if (onlyBookmarked && !bookmarks.has(x.id)) return false;
       if (activeDate !== "ALL" && x.date !== activeDate) return false;
-      if (activeSector !== "ALL" && String(x.sector || "").toUpperCase() !== activeSector) return false;
-      if (activeCategory !== "ALL" && String(x.category || "").toUpperCase() !== activeCategory) return false;
+      const cat = String(x.category || "").toUpperCase();
+      const sec = String(x.sector || "").toUpperCase();
+      if (activeSector !== "ALL") {
+        const inProfile = Array.isArray(profile.categories) && profile.categories.includes(cat);
+        if (sec !== activeSector && !inProfile) return false;
+      }
+      if (activeCategory !== "ALL" && cat !== activeCategory) return false;
       if (q && !`${x.headline} ${x.summary} ${x.static_fact} ${x.source}`.toLowerCase().includes(q)) return false;
       return true;
     });
 
+    const pibMode = sourceStatus.PIB ? `PIB: ${sourceStatus.PIB}` : "";
+
     host.innerHTML = `
       <div class="m8-card">
         <div class="m8-head" style="gap:12px;flex-wrap:wrap;">
-          <h2>Daily GK &amp; Bank Exam Focus</h2>
+          <div>
+            <h2>Daily GK &amp; Exam Focus</h2>
+            ${pibMode ? `<small style="opacity:0.75;">${escapeHtml(pibMode)}</small>` : ""}
+          </div>
           <div class="m8-filters" style="flex-wrap:wrap;gap:8px;align-items:center;">
             <input type="search" id="gk-search" class="m8-chip" placeholder="Search RBI, UPI, Act..." value="${escapeHtml(searchQuery)}" style="min-width:170px;padding:6px 10px;" />
             <select id="gk-date-select" class="m8-chip" style="padding:6px 10px;cursor:pointer;">
               <option value="ALL" ${activeDate === "ALL" ? "selected" : ""}>Last ${MAX_DAYS} Days (${availableDates.length}d)</option>
               ${availableDates.map((d) => `<option value="${d}" ${activeDate === d ? "selected" : ""}>${d}</option>`).join("")}
             </select>
-            ${sectors.map((s) => `<button type="button" class="m8-chip ${activeSector === s ? "is-active" : ""}" data-sector="${s}">${s === "BANKING" ? "BANK EXAM" : s}</button>`).join("")}
+            ${sectors.map((s) => `<button type="button" class="m8-chip ${activeSector === s ? "is-active" : ""}" data-sector="${s}">${EXAM_PROFILES[s]?.label || s}</button>`).join("")}
             <select id="gk-category-select" class="m8-chip" style="padding:6px 10px;cursor:pointer;">
               ${CATEGORIES.map((c) => `<option value="${c}" ${activeCategory === c ? "selected" : ""}>${CATEGORY_LABELS[c] || c}</option>`).join("")}
             </select>
