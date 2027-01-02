@@ -5,13 +5,13 @@
     "SEBI": "rss",
     "PIB": "gnews",
     "TH-Business": "rss",
-    "IE-Explained": "rss",
+    "IE-Explained": "none",
     "TH-National": "rss",
     "TH-SciTech": "rss",
     "TH-Intl": "rss",
     "TH-Sport": "rss"
   },
-  "total": 48,
+  "total": 42,
   "items": [
     {
       "id": "gk-rbi-33n1fd",
@@ -156,24 +156,6 @@
       "static_matched": true,
       "static_fact": "Currency Issue (Sec 22, RBI Act 1934): RBI sole issuer; printing presses at Nashik, Dewas, Mysuru & Salboni.",
       "source_url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece",
-      "relevance_score": 118
-    },
-    {
-      "id": "gk-th-business-79wyji",
-      "date": "2027-01-02",
-      "source": "TH-Business",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "headline": "UPI transactions hit record high of ₹32.4 lakh crore in December",
-      "summary": "The average daily transaction count stood at 834 million, while the average daily transaction value was ₹1,04,433 crore during the last month of 2026",
-      "key_figures": [
-        "₹32.4 lakh crore",
-        "₹1,04,433 crore"
-      ],
-      "topic_id": "rbi_digital_init",
-      "static_matched": true,
-      "static_fact": "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-      "source_url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
       "relevance_score": 118
     },
     {
@@ -335,21 +317,6 @@
       "relevance_score": 100
     },
     {
-      "id": "gk-ie-explained-6yzv76",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "SSC",
-      "category": "SPORTS",
-      "headline": "India’s new anti-doping law: Why athletes won’t be only ones facing penalties",
-      "summary": "IE-Explained official release — open source for full details.",
-      "key_figures": [],
-      "topic_id": "anti_doping",
-      "static_matched": true,
-      "static_fact": "National Anti-Doping Act, 2022: statutory backing for NADA India; aligned with WADA anti-doping code.",
-      "source_url": "https://indianexpress.com/article/explained/explained-law/national-anti-doping-amendment-act-2026-penalties-athletes-11029559/",
-      "relevance_score": 98
-    },
-    {
       "id": "gk-th-scitech-9n1tke",
       "date": "2027-01-02",
       "source": "TH-SciTech",
@@ -397,6 +364,36 @@
       "relevance_score": 95
     },
     {
+      "id": "gk-pib-ba518o",
+      "date": "2027-01-02",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Government notifies Greenhouse Gas Emission Intensity Targets for Iron and Steel Sector, further aligning India's Industrial Growth with its Net-zero Pathway",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdFdQOHZ3bHZxZFhTOWhSdDhlLTBPS2IyaVRkUk1XeUQzX3FDMjN5YzNFTXVYdEZKdFNrSUl4cTBwalVyNXJLaFRlY00tNUlYelFia0tlc212TnlzVlJNTlZBMGxHYnI4V3RyRlJkZ2NXLWhUTjJRdkRPTTFKdw?oc=5\" target=\"_b",
+      "key_figures": [],
+      "topic_id": "unmapped_schemes",
+      "static_matched": false,
+      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdFdQOHZ3bHZxZFhTOWhSdDhlLTBPS2IyaVRkUk1XeUQzX3FDMjN5YzNFTXVYdEZKdFNrSUl4cTBwalVyNXJLaFRlY00tNUlYelFia0tlc212TnlzVlJNTlZBMGxHYnI4V3RyRlJkZ2NXLWhUTjJRdkRPTTFKdw?oc=5",
+      "relevance_score": 95
+    },
+    {
+      "id": "gk-pib-5taqw8",
+      "date": "2027-01-02",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "headline": "Health for All in 2026",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9MSzc4LTdhUEVqS1hneTRqbEh1bHRKR3NmdzFfUHptaTRJQ3NqZEFmdXQ2eWNXaFVpQVZOcFlHR0JfSFoyZFN6N1AwMm04XzRaWHJseUZYclZSQVllT3U2NWtzVXdaTjlzemR0Zjc1UU1XRXBRVWxmZ0lDUmotUQ?oc=5\" target=\"_b",
+      "key_figures": [],
+      "topic_id": "unmapped_schemes",
+      "static_matched": false,
+      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MSzc4LTdhUEVqS1hneTRqbEh1bHRKR3NmdzFfUHptaTRJQ3NqZEFmdXQ2eWNXaFVpQVZOcFlHR0JfSFoyZFN6N1AwMm04XzRaWHJseUZYclZSQVllT3U2NWtzVXdaTjlzemR0Zjc1UU1XRXBRVWxmZ0lDUmotUQ?oc=5",
+      "relevance_score": 95
+    },
+    {
       "id": "gk-pib-tg8p3h",
       "date": "2027-01-02",
       "source": "PIB",
@@ -439,36 +436,6 @@
       "static_matched": false,
       "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
       "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NS1sNWM2dnVNaHhpQTR2R2tYTzVyRG5hUTgtU3piamlMUXZWRTJIeFAzOThrWU45TWM5cTNEY0loU0NJVjYxc0tzT0xvMjFwZjJTUElMOUoxTmZEcVVwcFk3a0xOWjhzZTZYcVV2Y3hFY0lTYTBDcGhQa3p6dw?oc=5",
-      "relevance_score": 95
-    },
-    {
-      "id": "gk-pib-koahq",
-      "date": "2027-01-02",
-      "source": "PIB",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "PLI SCHEME FOR TEXTILES",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi-wJBVV95cUxNRTgtVWtnMjVVZEdSbnZRQVpwTC1hNHp0YlhnVWN6dS1pSThDRkxLaDd0aDFCcExiWXNsSnYtaUIwNlhhTUlYWVUwMlNNSWJhLVhnNUttZXI2aGtBTFNpOFJxU0RsR1VyblNkTmFJSkpsaGQwSVdwTTJKdzZyYTAtUHE1RDNrWVNJODd",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNRTgtVWtnMjVVZEdSbnZRQVpwTC1hNHp0YlhnVWN6dS1pSThDRkxLaDd0aDFCcExiWXNsSnYtaUIwNlhhTUlYWVUwMlNNSWJhLVhnNUttZXI2aGtBTFNpOFJxU0RsR1VyblNkTmFJSkpsaGQwSVdwTTJKdzZyYTAtUHE1RDNrWVNJODdMa0hHVWswTy1sWmJST3RjLUhvQ3Z2WEhGckRpeTNvYzZ1NjhwVW92UjJFODJyaDFDUWlzT1VZRGRQR0tCNk5aQkVLVTByWV9Fa1VHM09sc3V5RUpySmN6VnJGZHhXVlNzR2xONkY5dmwwQkg5ZC1VVWUyOXVTcGttX1VPNkFrdEdZUDdoelE3Sks4UXNXajZyTEM1cEMxV3RrWnhEaUR3WFJyRjl2ay1HMlpHQ0dkYUJUR2dib3RHTlZiS0d4TWNqQ2FKYkNubWQ1VGF0TkRjcG5ULTdNVG5zbzc3b2pOQ1lXWmhYNmpVUVgxeGRxOERV?oc=5",
-      "relevance_score": 95
-    },
-    {
-      "id": "gk-pib-ya59ki",
-      "date": "2027-01-02",
-      "source": "PIB",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "Railways (Amendment) Act, 2026",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOERsemk3eS11S1lLWWVoYW1RMlB4OGNyRGhZVVdhSkxwS3dnR1hmX2piWlkzczhVTGExS0FpRm9iS0VxUzFkVVQ3UER5RklDWnBwdHpWSmRMRFlHbzhFWHR0ZmI0Q2ZkdHNIVGNjb3k?oc=5\" target=\"_blank\"&gt;Railways (",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (PIB • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTOERsemk3eS11S1lLWWVoYW1RMlB4OGNyRGhZVVdhSkxwS3dnR1hmX2piWlkzczhVTGExS0FpRm9iS0VxUzFkVVQ3UER5RklDWnBwdHpWSmRMRFlHbzhFWHR0ZmI0Q2ZkdHNIVGNjb3k?oc=5",
       "relevance_score": 95
     },
     {
@@ -551,6 +518,21 @@
       "relevance_score": 86
     },
     {
+      "id": "gk-th-business-k3o2yh",
+      "date": "2027-01-02",
+      "source": "TH-Business",
+      "sector": "BANKING",
+      "category": "ECONOMY",
+      "headline": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection",
+      "key_figures": [],
+      "topic_id": "unmapped_economy",
+      "static_matched": false,
+      "static_fact": "Topic brief (TH-Business • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
+      "source_url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+      "relevance_score": 82
+    },
+    {
       "id": "gk-th-business-fvrkyn",
       "date": "2027-01-02",
       "source": "TH-Business",
@@ -564,81 +546,6 @@
       "static_fact": "Topic brief (TH-Business • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
       "source_url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
       "relevance_score": 82
-    },
-    {
-      "id": "gk-ie-explained-rpqfy0",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "BANKING",
-      "category": "BANKING",
-      "headline": "The 2027 economic calendar: Budget, China to RBI — 12 dates to watch out for",
-      "summary": "IE-Explained official release — open source for full details.",
-      "key_figures": [],
-      "topic_id": "unmapped_banking",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • BANKING): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://indianexpress.com/article/explained/explained-economics/indian-economy-2027-budget-rbi-china-key-dates-11029436/",
-      "relevance_score": 78
-    },
-    {
-      "id": "gk-ie-explained-cwzfnr",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "BANKING",
-      "category": "ECONOMY",
-      "headline": "GDP back series: How, and why, growth data going back to 1950 was revised",
-      "summary": "IE-Explained official release — open source for full details.",
-      "key_figures": [],
-      "topic_id": "unmapped_economy",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • ECONOMY): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://indianexpress.com/article/explained/explained-economics/india-gdp-back-series-historical-growth-data-1950-revision-explained-11028669/",
-      "relevance_score": 78
-    },
-    {
-      "id": "gk-ie-explained-8rqd29",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "From high-speed rail to penalties for linen theft: How the new Bill will change railway laws",
-      "summary": "IE-Explained official release — open source for full details.",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://indianexpress.com/article/explained/railways-amendment-bill-2026-linen-theft-penalty-high-speed-rail-nia-11027898/",
-      "relevance_score": 78
-    },
-    {
-      "id": "gk-ie-explained-z33y00",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "Sine die, Private Members’ Bills, and more: All that happened in Parliament&#8217;s winter session",
-      "summary": "IE-Explained official release — open source for full details.",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://indianexpress.com/article/explained/explained-politics/parliament-winter-session-adjournment-sine-die-terms-bills-passed-11027120/",
-      "relevance_score": 78
-    },
-    {
-      "id": "gk-ie-explained-jczbuz",
-      "date": "2027-01-02",
-      "source": "IE-Explained",
-      "sector": "UPSC",
-      "category": "SCHEMES",
-      "headline": "Motor Vehicles Bill explained: Speeding could cost you your licence, not just money",
-      "summary": "IE-Explained official release — open source for full details.",
-      "key_figures": [],
-      "topic_id": "unmapped_schemes",
-      "static_matched": false,
-      "static_fact": "Topic brief (IE-Explained • SCHEMES): note the exact body, date/tenure, and policy objective from the source release.",
-      "source_url": "https://indianexpress.com/article/explained/explained-law/motor-vehicles-amendment-bill-speeding-licence-fines-11026260/",
-      "relevance_score": 78
     },
     {
       "id": "gk-th-intl-jzc4a5",
@@ -922,16 +829,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "Which static concept matches \"UPI transactions hit record high of ₹32.4 lakh crore in December\"?",
+      "question": "Which static concept matches \"SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754\"?",
       "options": [
         "State Market Borrowings (SDLs): coordinated by RBI with States/UTs under FRBM Act limits; auctioned via RBI E-Kuber.",
+        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
         "RBI Central Board (Sec 8, RBI Act 1934): 1 Governor + up to 4 Deputy Governors + Executive Directors; appointed by Central Govt.",
-        "External Debt & Forex Flows (FEMA 1999): FCNR(B) is NRI foreign-currency deposit; ECBs/OFCBs are offshore borrowings.",
-        "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI."
+        "SEBI (SEBI Act, 1992, HQ Mumbai): regulates securities markets, intermediaries, FPIs & investor protection."
       ],
       "answer": 3,
-      "explanation": "Digital Rails: Payment & Settlement Systems Act, 2007; NPCI (2008, HQ Mumbai) operates retail rails like UPI.",
-      "source_url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
+      "explanation": "SEBI (SEBI Act, 1992, HQ Mumbai): regulates securities markets, intermediaries, FPIs & investor protection.",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
       "target_sec": 40
     }
   ]
