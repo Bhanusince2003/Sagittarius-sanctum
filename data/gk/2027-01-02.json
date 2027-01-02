@@ -6,7 +6,7 @@
     {
       "id": "gk-rbi-1-33n1fd",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.025Z",
+      "pubDate": "2027-01-02T01:14:57.304Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -27,7 +27,7 @@
     {
       "id": "gk-rbi-2-9x9sjz",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.027Z",
+      "pubDate": "2027-01-02T01:14:57.306Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -48,7 +48,7 @@
     {
       "id": "gk-rbi-3-9x9sjx",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.031Z",
+      "pubDate": "2027-01-02T01:14:57.310Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -69,7 +69,7 @@
     {
       "id": "gk-rbi-4-9x9sjv",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.031Z",
+      "pubDate": "2027-01-02T01:14:57.310Z",
       "source": "RBI",
       "sector": "UPSC",
       "category": "APPOINTMENTS",
@@ -89,7 +89,7 @@
     {
       "id": "gk-rbi-5-9x9sju",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.032Z",
+      "pubDate": "2027-01-02T01:14:57.310Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -110,7 +110,7 @@
     {
       "id": "gk-rbi-6-jbwtdt",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.032Z",
+      "pubDate": "2027-01-02T01:14:57.310Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -131,7 +131,7 @@
     {
       "id": "gk-rbi-7-9x9siw",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.032Z",
+      "pubDate": "2027-01-02T01:14:57.310Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -152,7 +152,7 @@
     {
       "id": "gk-rbi-8-9x9s03",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:09:34.032Z",
+      "pubDate": "2027-01-02T01:14:57.311Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -680,12 +680,12 @@
       "topic": "BANKING • BANKING",
       "question": "In reference to \"Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarte\", which linked static fact/authority is most accurate?",
       "options": [
-        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
         "DEFENCE key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
+        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
+        "101st Constitutional Amendment — Article 279A GST Council",
+        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
       "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64321",
       "target_sec": 40
@@ -697,9 +697,9 @@
       "topic": "BANKING • BANKING",
       "question": "In reference to \"Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 202\", which linked static fact/authority is most accurate?",
       "options": [
-        "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister",
-        "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
-        "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
+        "101st Constitutional Amendment — Article 279A GST Council",
         "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
       ],
       "answer": 3,
@@ -714,12 +714,12 @@
       "topic": "BANKING • BANKING",
       "question": "In reference to \"Reserve Bank of India Launches Four Key Digital Initiatives\", which linked static fact/authority is most accurate?",
       "options": [
-        "UN Charter (1945) — 193 member states & 6 principal organs",
+        "101st Constitutional Amendment — Article 279A GST Council",
+        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
         "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
+        "Disaster Management Act, 2005 — NDRF audit by CAG"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64316",
       "target_sec": 40
@@ -731,12 +731,12 @@
       "topic": "APPOINTMENTS • UPSC",
       "question": "In reference to \"RBI appoints Smt. Reeny Ajith as new Executive Director\", which linked static fact/authority is most accurate?",
       "options": [
-        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
-        "DEFENCE key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "UN Charter (1945) — 193 member states & 6 principal organs"
+        "SPORTS key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+        "Article 217 (HC Judges) & Article 124 (SC Judges) • Collegium appointment process",
+        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64314",
       "target_sec": 40
@@ -750,8 +750,8 @@
       "options": [
         "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
         "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister",
-        "National Anti-Doping Act, 2022 • NADA India • WADA compliance framework",
-        "Article 217 (HC Judges) & Article 124 (SC Judges) • Collegium appointment process"
+        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
+        "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
       ],
       "answer": 0,
       "explanation": "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
@@ -765,12 +765,12 @@
       "topic": "BANKING • BANKING",
       "question": "In reference to \"Review of Ways and Means Advances to State Governments\", which linked static fact/authority is most accurate?",
       "options": [
-        "101st Constitutional Amendment — Article 279A GST Council",
+        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
         "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
+        "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
       "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
       "target_sec": 40
@@ -782,12 +782,12 @@
       "topic": "BANKING • BANKING",
       "question": "In reference to \"India’s International Investment Position (IIP), September 2026\", which linked static fact/authority is most accurate?",
       "options": [
-        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
-        "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
+        "ISRO (est. 1969, HQ Bengaluru) • Dept of Space • Human spaceflight programme",
         "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
+        "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
+        "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
       "target_sec": 40
@@ -799,12 +799,12 @@
       "topic": "BANKING • BANKING",
       "question": "In reference to \"Foreign Direct Investment – Digitisation and Retrieval of Old Records\", which linked static fact/authority is most accurate?",
       "options": [
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
         "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India",
-        "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni"
+        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
+        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
       "target_sec": 40
@@ -816,12 +816,12 @@
       "topic": "ECONOMY • BANKING",
       "question": "In reference to \"Adani Group bets $100 billion on AI data centres, energy and manufacturing\", which linked static fact/authority is most accurate?",
       "options": [
-        "UN Charter (1945) — 193 member states & 6 principal organs",
+        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
+        "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister",
         "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "101st Constitutional Amendment — Article 279A GST Council"
+        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures | Key figures: $100 billion",
       "source_url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
       "target_sec": 40
@@ -833,12 +833,12 @@
       "topic": "ECONOMY • BANKING",
       "question": "In reference to \"NMDC iron ore output rose 19.5% to 44 MT upto Q3\", which linked static fact/authority is most accurate?",
       "options": [
-        "National Anti-Doping Act, 2022 • NADA India • WADA compliance framework",
+        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India",
+        "ISRO (est. 1969, HQ Bengaluru) • Dept of Space • Human spaceflight programme",
         "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "DEFENCE key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni"
+        "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures | Key figures: 19.5%",
       "source_url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
       "target_sec": 40
@@ -850,12 +850,12 @@
       "topic": "ECONOMY • BANKING",
       "question": "In reference to \"Coal India output rises 9% to 82.2 MT in December\", which linked static fact/authority is most accurate?",
       "options": [
+        "UN Charter (1945) — 193 member states & 6 principal organs",
         "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "ISRO (est. 1969, HQ Bengaluru) • Dept of Space • Human spaceflight programme",
-        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
-        "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister"
+        "Disaster Management Act, 2005 — NDRF audit by CAG",
+        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures | Key figures: 9%",
       "source_url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
       "target_sec": 40
@@ -868,11 +868,11 @@
       "question": "In reference to \"India's forex kitty jumps $1.56 bn to $702.43 bn\", which linked static fact/authority is most accurate?",
       "options": [
         "National Anti-Doping Act, 2022 • NADA India • WADA compliance framework",
-        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
-        "Disaster Management Act, 2005 — NDRF audit by CAG",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
+        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India",
+        "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures | Key figures: $1.56, $702.43, $785.706 billion",
       "source_url": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
       "target_sec": 40
