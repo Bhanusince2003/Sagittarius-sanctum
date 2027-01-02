@@ -1,12 +1,23 @@
 {
   "date": "2027-01-02",
+  "source_status": {
+    "RBI": "ok",
+    "SEBI": "ok",
+    "PIB": "gnews-pib",
+    "TH-Business": "ok",
+    "IE-Explained": "ok",
+    "TH-National": "ok",
+    "TH-SciTech": "ok",
+    "TH-Intl": "ok",
+    "TH-Sport": "ok"
+  },
   "curated_count": 0,
-  "total": 32,
+  "total": 47,
   "items": [
     {
       "id": "gk-rbi-1-33n1fd",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.304Z",
+      "pubDate": "2027-01-02T04:14:51.180Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -20,14 +31,15 @@
       "headline": "Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarter January – March 2027",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64321",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
     },
     {
       "id": "gk-rbi-2-9x9sjz",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.306Z",
+      "pubDate": "2027-01-02T04:14:51.183Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -41,14 +53,15 @@
       "headline": "Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64318",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
     },
     {
       "id": "gk-rbi-3-9x9sjx",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.310Z",
+      "pubDate": "2027-01-02T04:14:51.186Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -62,14 +75,15 @@
       "headline": "Reserve Bank of India Launches Four Key Digital Initiatives",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64316",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
     },
     {
       "id": "gk-rbi-4-9x9sjv",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.310Z",
+      "pubDate": "2027-01-02T04:14:51.186Z",
       "source": "RBI",
       "sector": "UPSC",
       "category": "APPOINTMENTS",
@@ -82,14 +96,15 @@
       "headline": "RBI appoints Smt. Reeny Ajith as new Executive Director",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64314",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
     },
     {
       "id": "gk-rbi-5-9x9sju",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.310Z",
+      "pubDate": "2027-01-02T04:14:51.186Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -103,14 +118,15 @@
       "headline": "Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas Foreign Currency Borrowings (OFCBs) under Reserve Bank’s Swap facility",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
+      "static_fact": "RBI Act, 1934 Sec 22 • Presses: Nashik, Dewas, Mysuru, Salboni",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64313",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
     },
     {
       "id": "gk-rbi-6-jbwtdt",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.310Z",
+      "pubDate": "2027-01-02T04:14:51.186Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -124,14 +140,15 @@
       "headline": "Review of Ways and Means Advances to State Governments",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
     },
     {
       "id": "gk-rbi-7-9x9siw",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.310Z",
+      "pubDate": "2027-01-02T04:14:51.187Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -145,14 +162,15 @@
       "headline": "India’s International Investment Position (IIP), September 2026",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
     },
     {
       "id": "gk-rbi-8-9x9s03",
       "date": "2027-01-02",
-      "pubDate": "2027-01-02T01:14:57.311Z",
+      "pubDate": "2027-01-02T04:14:51.187Z",
       "source": "RBI",
       "sector": "BANKING",
       "category": "BANKING",
@@ -166,9 +184,288 @@
       "headline": "Foreign Direct Investment – Digitisation and Retrieval of Old Records",
       "summary": "RBI official release — open source link for circular figures & effective dates.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
-      "relevance_score": 43
+      "base_priority": 100,
+      "relevance_score": 140
+    },
+    {
+      "id": "gk-appointments-1-ga41ur",
+      "date": "2027-01-02",
+      "pubDate": "Fri, 01 Jan 2027 09:10:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "APPOINTMENTS",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance - www.pib.gov.in",
+      "summary": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance &nbsp;&nbsp; www.pib.gov.in",
+      "key_figures": [],
+      "static_fact": "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2Z1poWVZOSHBQSDIwWUxucGtKMlVJUnQ4TmxEYzNwNnM5eTdTOVAyTWVqdXk0WV9rMVRBREp1X3UwckpTRnNodnhWMkFibGdrbnl5eF9sTUlnZENNZHQ0ZVhZV2JmcG05?oc=5",
+      "base_priority": 95,
+      "relevance_score": 135
+    },
+    {
+      "id": "gk-banking-1-71uc7d",
+      "date": "2027-01-02",
+      "pubDate": "01 Jan, 2027 +0530",
+      "source": "SEBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "SBI_PO",
+        "IBPS_PO",
+        "RRB_PO",
+        "NABARD"
+      ],
+      "headline": "Conviction by the Special Court in the prosecution cases",
+      "summary": "Conviction by the Special Court in the prosecution cases",
+      "key_figures": [],
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "base_priority": 96,
+      "relevance_score": 121
+    },
+    {
+      "id": "gk-banking-2-d7bbnv",
+      "date": "2027-01-02",
+      "pubDate": "01 Jan, 2027 +0530",
+      "source": "SEBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "SBI_PO",
+        "IBPS_PO",
+        "RRB_PO",
+        "NABARD"
+      ],
+      "headline": "Removal of Additional Disclosure Framework",
+      "summary": "Removal of Additional Disclosure Framework",
+      "key_figures": [],
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "base_priority": 96,
+      "relevance_score": 121
+    },
+    {
+      "id": "gk-banking-3-pesucb",
+      "date": "2027-01-02",
+      "pubDate": "01 Jan, 2027 +0530",
+      "source": "SEBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "SBI_PO",
+        "IBPS_PO",
+        "RRB_PO",
+        "NABARD"
+      ],
+      "headline": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "summary": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "key_figures": [],
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+      "base_priority": 96,
+      "relevance_score": 121
+    },
+    {
+      "id": "gk-banking-4-67drf1",
+      "date": "2027-01-02",
+      "pubDate": "01 Jan, 2027 +0530",
+      "source": "SEBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "SBI_PO",
+        "IBPS_PO",
+        "RRB_PO",
+        "NABARD"
+      ],
+      "headline": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+      "summary": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+      "key_figures": [],
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html",
+      "base_priority": 96,
+      "relevance_score": 121
+    },
+    {
+      "id": "gk-banking-5-o1h3z7",
+      "date": "2027-01-02",
+      "pubDate": "31 Dec, 2026 +0530",
+      "source": "SEBI",
+      "sector": "BANKING",
+      "category": "BANKING",
+      "exams": [
+        "RBI",
+        "SBI_PO",
+        "IBPS_PO",
+        "RRB_PO",
+        "NABARD"
+      ],
+      "headline": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "summary": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "key_figures": [],
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+      "base_priority": 96,
+      "relevance_score": 121
+    },
+    {
+      "id": "gk-schemes-2-kqyaun",
+      "date": "2027-01-02",
+      "pubDate": "Fri, 01 Jan 2027 08:13:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Registrations open for the tenth edition of Pariksha Pe Charcha 2027 - pib.gov.in",
+      "summary": "Registrations open for the tenth edition of Pariksha Pe Charcha 2027 &nbsp;&nbsp; pib.gov.in",
+      "key_figures": [],
+      "static_fact": "SCHEMES tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80am1DMmRFWHJWc09nYlZtUHlEMVJZcEE3cWNnRDlyZ09ZUzA0WVpYcnNBMmxfanJ2QjB1d0lPVEhCUzZQWnBkMjhiYWZwd0RTWTEtSjRUWnMtUnd5RnZYaXp3VDNRT0VhUzJUZV9Qb1ZpUlo5YXN0QThlNURZUQ?oc=5",
+      "base_priority": 95,
+      "relevance_score": 120
+    },
+    {
+      "id": "gk-science_tech-3-pbzuq3",
+      "date": "2027-01-02",
+      "pubDate": "Fri, 01 Jan 2027 06:55:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCIENCE_TECH",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Government Notifies the Telecommunications (Television, Radio and Associated Services) Rules 2026 - www.pib.gov.in",
+      "summary": "Government Notifies the Telecommunications (Television, Radio and Associated Services) Rules 2026 &nbsp;&nbsp; www.pib.gov.in",
+      "key_figures": [],
+      "static_fact": "SCIENCE_TECH tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jM2JtVXVpUlFRZFRJNzdweGtsWGNpdVg3VUZSa3QtNXpQN0JlbGctcUlSTHlNSXVFN1A3cjBzU1B1d203MWp3S1VlZjdLUFVfWGJZMFZVV1dJNVlFNm5UbUlfcFk3WHhF?oc=5",
+      "base_priority": 95,
+      "relevance_score": 120
+    },
+    {
+      "id": "gk-appointments-4-ddii9r",
+      "date": "2027-01-02",
+      "pubDate": "Thu, 31 Dec 2026 13:19:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "APPOINTMENTS",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candidates at 21st Rozgar Mela on 2nd January 2027 - www.pib.gov.in",
+      "summary": "Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candidates at 21st Rozgar Mela on 2nd January 2027 &nbsp;&nbsp; www.pib.gov.in",
+      "key_figures": [],
+      "static_fact": "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55cFVQLU5wSHVwbUZBQ0VHUklIYkhrcl83WXZZdHRzNTJtV3NXQTNGUHBzdkNxT1ZYRXNqRHZIYUlPeHNEdUVsc1dOLUdUVXFpMUpOcm8tOHJFM0FVOHloem9FY09kVU9hMjZBZExZaUNKbWpkWi01Y1pTaw?oc=5",
+      "base_priority": 95,
+      "relevance_score": 120
+    },
+    {
+      "id": "gk-schemes-5-tg8p3h",
+      "date": "2027-01-02",
+      "pubDate": "Thu, 31 Dec 2026 13:02:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "IIMC Announces PhD Admissions for Academic Session 2026-27; Applications will Open on January 1 - pib.gov.in",
+      "summary": "IIMC Announces PhD Admissions for Academic Session 2026-27; Applications will Open on January 1 &nbsp;&nbsp; pib.gov.in",
+      "key_figures": [],
+      "static_fact": "SCHEMES tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wOWVKVDJ1ZkFmOEo1enE0YnY3WHlzWXJqUWFrLWFRbk5SZ0V5RHlyZEh0czZ3eDhpc3h4RTVGbVBkNkt5M1JCX3Z3SWR4cDctV284RVRmb0ZFbU1NS1FhWWJKYWUxQ2REdTJaR3hTWXdkbzN2c3FVQjBNUFo?oc=5",
+      "base_priority": 95,
+      "relevance_score": 120
+    },
+    {
+      "id": "gk-schemes-6-g6y47l",
+      "date": "2027-01-02",
+      "pubDate": "Thu, 31 Dec 2026 08:20:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "India’s Services Sector - www.pib.gov.in",
+      "summary": "India’s Services Sector &nbsp;&nbsp; www.pib.gov.in",
+      "key_figures": [],
+      "static_fact": "SCHEMES tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfUlBQNy1sblhXUlcyR2lBUEhJbFB3eUZ5dkpNVlBJeXNyWU5ZYzV1QkctY3NaT3pFWnBnSlplV2ZvX1ZMcGRVeW9ZVmt1bEM1aXBLSmV1QndYLWk2NTl3LWNCdDZvU2FVT2pGMlNoY0QzYlJuaGU1ZFFQRll1dw?oc=5",
+      "base_priority": 95,
+      "relevance_score": 120
+    },
+    {
+      "id": "gk-schemes-7-eft9lw",
+      "date": "2027-01-02",
+      "pubDate": "Thu, 31 Dec 2026 08:23:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Press Note Details: Press Information Bureau - www.pib.gov.in",
+      "summary": "Press Note Details: Press Information Bureau &nbsp;&nbsp; www.pib.gov.in",
+      "key_figures": [],
+      "static_fact": "SCHEMES tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTJMbm1IUU5ZUmZSNnNMQmFNX3J0ZjdMNWV6OFhZTmZ2c2pvVFlEelB6bk5Kd3FaaGNsc2JhWVRDWlNVR0pRSmVzVHJHd1FDYno0cGJiZmN5VWtRY1JOMTJtSzdUVlAxZEZUNEh5c184S1BhMkNmNUs3RlNZUGZaYWxGM0xfZ3hESkE?oc=5",
+      "base_priority": 95,
+      "relevance_score": 120
+    },
+    {
+      "id": "gk-schemes-8-7ppxqr",
+      "date": "2027-01-02",
+      "pubDate": "Thu, 31 Dec 2026 11:47:00 GMT",
+      "source": "PIB",
+      "sector": "UPSC",
+      "category": "SCHEMES",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027 - www.pib.gov.in",
+      "summary": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027 &nbsp;&nbsp; www.pib.gov.in",
+      "key_figures": [],
+      "static_fact": "SCHEMES tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5",
+      "base_priority": 95,
+      "relevance_score": 120
     },
     {
       "id": "gk-economy-1-ryjt1m",
@@ -189,9 +486,10 @@
       "key_figures": [
         "$100 billion"
       ],
-      "static_fact": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "ECONOMY tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
-      "relevance_score": 33
+      "base_priority": 82,
+      "relevance_score": 107
     },
     {
       "id": "gk-economy-2-5axjbm",
@@ -212,9 +510,10 @@
       "key_figures": [
         "19.5%"
       ],
-      "static_fact": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "ECONOMY tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
-      "relevance_score": 33
+      "base_priority": 82,
+      "relevance_score": 107
     },
     {
       "id": "gk-economy-4-tizna1",
@@ -235,9 +534,10 @@
       "key_figures": [
         "9%"
       ],
-      "static_fact": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "ECONOMY tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
-      "relevance_score": 33
+      "base_priority": 82,
+      "relevance_score": 107
     },
     {
       "id": "gk-banking-5-g7t1vz",
@@ -260,9 +560,10 @@
         "$702.43",
         "$785.706 billion"
       ],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
-      "relevance_score": 33
+      "base_priority": 82,
+      "relevance_score": 107
     },
     {
       "id": "gk-economy-6-mpyfpt",
@@ -284,54 +585,10 @@
         "24%",
         "₹2.16 lakh crore"
       ],
-      "static_fact": "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister",
+      "static_fact": "101st Amendment • Article 279A GST Council",
       "source_url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
-      "relevance_score": 33
-    },
-    {
-      "id": "gk-science_tech-2-9n1tke",
-      "date": "2027-01-02",
-      "pubDate": "Fri, 01 Jan 2027 14:31:49 +0530",
-      "source": "TH-SciTech",
-      "sector": "UPSC",
-      "category": "SCIENCE_TECH",
-      "exams": [
-        "UPSC_PRELIMS",
-        "IBPS_PO",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "ISRO invites proposals to study data from XPoSat mission",
-      "summary": "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
-      "key_figures": [
-        "60%"
-      ],
-      "static_fact": "ISRO (est. 1969, HQ Bengaluru) • Dept of Space • Human spaceflight programme",
-      "source_url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
-      "relevance_score": 25
-    },
-    {
-      "id": "gk-science_tech-3-cafp92",
-      "date": "2027-01-02",
-      "pubDate": "Fri, 01 Jan 2027 09:48:18 +0530",
-      "source": "TH-SciTech",
-      "sector": "UPSC",
-      "category": "SCIENCE_TECH",
-      "exams": [
-        "UPSC_PRELIMS",
-        "IBPS_PO",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
-      "summary": "The scandal led to a $5 billion fine against the company, imposed in 2019 by the Federal Trade Commission, the U.S. consumer protection agency",
-      "key_figures": [
-        "$150 million",
-        "$5 billion"
-      ],
-      "static_fact": "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal/article71878905.ece",
-      "relevance_score": 25
+      "base_priority": 82,
+      "relevance_score": 107
     },
     {
       "id": "gk-banking-3-mx2yuo",
@@ -350,29 +607,77 @@
       "headline": "IRDAI proposes product, claim, grievance redressal reforms",
       "summary": "From simplifying and standardised policy wordings, coverage and exclusions, enabling tracking of claims by policyholders in real time to rationalising grievance redressal turnaround times, the regulator is mulling a host of policyholder-cen",
       "key_figures": [],
-      "static_fact": "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
+      "static_fact": "IRDAI Act, 1999 • HQ: Hyderabad",
       "source_url": "https://www.thehindu.com/business/irdai-proposes-product-claim-grievance-redressal-reforms/article71880581.ece",
-      "relevance_score": 23
+      "base_priority": 82,
+      "relevance_score": 97
     },
     {
-      "id": "gk-appointments-1-dvcidr",
+      "id": "gk-science_tech-3-9n1tke",
       "date": "2027-01-02",
-      "pubDate": "Sat, 02 Jan 2027 03:32:19 +0530",
-      "source": "TH-National",
+      "pubDate": "Fri, 01 Jan 2027 14:31:49 +0530",
+      "source": "TH-SciTech",
       "sector": "UPSC",
-      "category": "APPOINTMENTS",
+      "category": "SCIENCE_TECH",
       "exams": [
         "UPSC_PRELIMS",
         "IBPS_PO",
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Karnataka gets new Chief Justice",
-      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+      "headline": "ISRO invites proposals to study data from XPoSat mission",
+      "summary": "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
+      "key_figures": [
+        "60%"
+      ],
+      "static_fact": "ISRO (1969, HQ Bengaluru) • Dept of Space",
+      "source_url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+      "base_priority": 70,
+      "relevance_score": 95
+    },
+    {
+      "id": "gk-science_tech-4-cafp92",
+      "date": "2027-01-02",
+      "pubDate": "Fri, 01 Jan 2027 09:48:18 +0530",
+      "source": "TH-SciTech",
+      "sector": "UPSC",
+      "category": "SCIENCE_TECH",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
+      "summary": "The scandal led to a $5 billion fine against the company, imposed in 2019 by the Federal Trade Commission, the U.S. consumer protection agency",
+      "key_figures": [
+        "$150 million",
+        "$5 billion"
+      ],
+      "static_fact": "SCIENCE_TECH tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal/article71878905.ece",
+      "base_priority": 70,
+      "relevance_score": 95
+    },
+    {
+      "id": "gk-sports-1-6yzv76",
+      "date": "2027-01-02",
+      "pubDate": "Fri, 01 Jan 2027 11:34:44 +0000",
+      "source": "IE-Explained",
+      "sector": "SSC",
+      "category": "SPORTS",
+      "exams": [
+        "SSC_CGL",
+        "SSC_CHSL",
+        "RRB_PO"
+      ],
+      "headline": "India’s new anti-doping law: Why athletes won’t be only ones facing penalties",
+      "summary": "SPORTS update synced from IE-Explained.",
       "key_figures": [],
-      "static_fact": "Article 217 (HC Judges) & Article 124 (SC Judges) • Collegium appointment process",
-      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
-      "relevance_score": 23
+      "static_fact": "National Anti-Doping Act, 2022 • NADA India • WADA rules",
+      "source_url": "https://indianexpress.com/article/explained/explained-law/national-anti-doping-amendment-act-2026-penalties-athletes-11029559/",
+      "base_priority": 78,
+      "relevance_score": 93
     },
     {
       "id": "gk-banking-2-rpqfy0",
@@ -391,9 +696,10 @@
       "headline": "The 2027 economic calendar: Budget, China to RBI — 12 dates to watch out for",
       "summary": "BANKING update synced from IE-Explained.",
       "key_figures": [],
-      "static_fact": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "static_fact": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://indianexpress.com/article/explained/explained-economics/indian-economy-2027-budget-rbi-china-key-dates-11029436/",
-      "relevance_score": 23
+      "base_priority": 78,
+      "relevance_score": 93
     },
     {
       "id": "gk-economy-3-cwzfnr",
@@ -412,9 +718,10 @@
       "headline": "GDP back series: How, and why, growth data going back to 1950 was revised",
       "summary": "ECONOMY update synced from IE-Explained.",
       "key_figures": [],
-      "static_fact": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "ECONOMY tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://indianexpress.com/article/explained/explained-economics/india-gdp-back-series-historical-growth-data-1950-revision-explained-11028669/",
-      "relevance_score": 23
+      "base_priority": 78,
+      "relevance_score": 93
     },
     {
       "id": "gk-economy-4-8rqd29",
@@ -433,72 +740,75 @@
       "headline": "From high-speed rail to penalties for linen theft: How the new Bill will change railway laws",
       "summary": "ECONOMY update synced from IE-Explained.",
       "key_figures": [],
-      "static_fact": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "ECONOMY tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://indianexpress.com/article/explained/railways-amendment-bill-2026-linen-theft-penalty-high-speed-rail-nia-11027898/",
-      "relevance_score": 23
+      "base_priority": 78,
+      "relevance_score": 93
     },
     {
-      "id": "gk-international-2-jzc4a5",
+      "id": "gk-sports-5-orgg1m",
       "date": "2027-01-02",
-      "pubDate": "Fri, 01 Jan 2027 23:53:01 +0530",
-      "source": "TH-Intl",
+      "pubDate": "Thu, 31 Dec 2026 00:30:10 +0000",
+      "source": "IE-Explained",
+      "sector": "SSC",
+      "category": "SPORTS",
+      "exams": [
+        "SSC_CGL",
+        "SSC_CHSL",
+        "RRB_PO"
+      ],
+      "headline": "Indian sport in 2027: From cricket World Cup to Neeraj Chopra’s comeback, what to watch",
+      "summary": "SPORTS update synced from IE-Explained.",
+      "key_figures": [],
+      "static_fact": "SPORTS tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://indianexpress.com/article/explained/explained-sports/indian-sports-2027-odi-world-cup-gambhir-neeraj-chopra-olympics-11027471/",
+      "base_priority": 78,
+      "relevance_score": 93
+    },
+    {
+      "id": "gk-schemes-1-i9pkki",
+      "date": "2027-01-02",
+      "pubDate": "Sat, 02 Jan 2027 09:19:21 +0530",
+      "source": "TH-National",
       "sector": "UPSC",
-      "category": "INTERNATIONAL",
+      "category": "SCHEMES",
       "exams": [
         "UPSC_PRELIMS",
         "IBPS_PO",
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "U.S.-Iran Islamabad MoU not a ‘dead’ pact: Pakistan",
-      "summary": "The spokesperson said the MoU, which was signed in June 2026, marked the first time the two countries had signed an understanding on 14 important provisions, in line with their respective foreign policy priorities",
+      "headline": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
+      "summary": "Under the VB-G RAM G scheme, 375 types of work could be undertaken. Demand boxes had been placed at gram panchayat offices through which rural workers could submit requests for employment",
       "key_figures": [],
-      "static_fact": "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-      "source_url": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
-      "relevance_score": 23
+      "static_fact": "SCHEMES tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/rural-employment-guarantee-raised-from-125-to-175-days-amid-drought-in-kodagu-district-of-karnataka/article71881142.ece",
+      "base_priority": 74,
+      "relevance_score": 89
     },
     {
-      "id": "gk-international-3-ukxnwh",
+      "id": "gk-appointments-2-dvcidr",
       "date": "2027-01-02",
-      "pubDate": "Fri, 01 Jan 2027 08:31:41 +0530",
-      "source": "TH-Intl",
+      "pubDate": "Sat, 02 Jan 2027 03:32:19 +0530",
+      "source": "TH-National",
       "sector": "UPSC",
-      "category": "INTERNATIONAL",
+      "category": "APPOINTMENTS",
       "exams": [
         "UPSC_PRELIMS",
         "IBPS_PO",
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Virginia Governor declares state of emergency in response to escalating cyber threats and attacks",
-      "summary": "The declaration makes Virginia the fifth state to ‌declare a state of emergency this month in response to cyberattacks and ongoing threats, joining Maryland, Missouri, Kansas ‌and Wyoming",
+      "headline": "Karnataka gets new Chief Justice",
+      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
       "key_figures": [],
-      "static_fact": "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-      "source_url": "https://www.thehindu.com/news/international/virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-threats-and-attacks/article71877863.ece",
-      "relevance_score": 23
+      "static_fact": "Article 124 (SC) & Article 217 (HC) • Collegium system",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+      "base_priority": 74,
+      "relevance_score": 89
     },
     {
-      "id": "gk-international-4-gh0z5s",
-      "date": "2027-01-02",
-      "pubDate": "Fri, 01 Jan 2027 08:22:00 +0530",
-      "source": "TH-Intl",
-      "sector": "UPSC",
-      "category": "INTERNATIONAL",
-      "exams": [
-        "UPSC_PRELIMS",
-        "IBPS_PO",
-        "SSC_CGL",
-        "NABARD"
-      ],
-      "headline": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
-      "summary": "Multiple lawsuits to block the project remain active in court",
-      "key_figures": [],
-      "static_fact": "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-      "source_url": "https://www.thehindu.com/news/international/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition/article71878875.ece",
-      "relevance_score": 23
-    },
-    {
-      "id": "gk-books_days-2-k3zv95",
+      "id": "gk-books_days-3-k3zv95",
       "date": "2027-01-02",
       "pubDate": "Fri, 01 Jan 2027 22:55:40 +0530",
       "source": "TH-National",
@@ -506,34 +816,16 @@
       "category": "BOOKS_DAYS",
       "exams": [
         "SSC_CGL",
-        "RRB_PO",
-        "IBPS_CLERK"
+        "SSC_CHSL",
+        "RRB_PO"
       ],
       "headline": "Row over Trinamool Congress’ foundation day, rival factions observe celebration at different venues",
       "summary": "The police administration did not allow Mamata loyalist and Beleghata MLA Kunal Ghosh to hold an event on the foundation day at Rammohan Hall in the city. The MLA approached the Calcutta High Court, which allowed the MLA to hold the event t",
       "key_figures": [],
-      "static_fact": "Article 217 (HC Judges) & Article 124 (SC Judges) • Collegium appointment process",
+      "static_fact": "Article 124 (SC) & Article 217 (HC) • Collegium system",
       "source_url": "https://www.thehindu.com/news/national/west-bengal/row-over-trinamool-congress-foundation-day-rival-factions-observe-celebration-at-different-venues/article71881085.ece",
-      "relevance_score": 15
-    },
-    {
-      "id": "gk-sports-1-6yzv76",
-      "date": "2027-01-02",
-      "pubDate": "Fri, 01 Jan 2027 11:34:44 +0000",
-      "source": "IE-Explained",
-      "sector": "SSC",
-      "category": "SPORTS",
-      "exams": [
-        "SSC_CGL",
-        "RRB_PO",
-        "IBPS_CLERK"
-      ],
-      "headline": "India’s new anti-doping law: Why athletes won’t be only ones facing penalties",
-      "summary": "SPORTS update synced from IE-Explained.",
-      "key_figures": [],
-      "static_fact": "National Anti-Doping Act, 2022 • NADA India • WADA compliance framework",
-      "source_url": "https://indianexpress.com/article/explained/explained-law/national-anti-doping-amendment-act-2026-penalties-athletes-11029559/",
-      "relevance_score": 15
+      "base_priority": 74,
+      "relevance_score": 89
     },
     {
       "id": "gk-environment-1-hyoaqx",
@@ -551,32 +843,55 @@
       "headline": "Nameri wetland restoration raises hopes for Assam’s white-winged wood duck",
       "summary": "Forest Minister Jayanta Mallabaruah says critically endangered State bird recorded at restored and newly created wetlands in Nameri National Park, including Nilamani Beel within about four months of its creation",
       "key_figures": [],
-      "static_fact": "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "ENVIRONMENT tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/news/national/assam/nameri-wetland-restoration-raises-hopes-for-assams-white-winged-wood-duck/article71880169.ece",
-      "relevance_score": 15
+      "base_priority": 70,
+      "relevance_score": 85
     },
     {
-      "id": "gk-science_tech-4-ibnhc0",
+      "id": "gk-environment-2-ff6hgk",
       "date": "2027-01-02",
-      "pubDate": "Thu, 31 Dec 2026 15:15:03 +0530",
+      "pubDate": "Fri, 01 Jan 2027 16:05:24 +0530",
       "source": "TH-SciTech",
       "sector": "UPSC",
-      "category": "SCIENCE_TECH",
+      "category": "ENVIRONMENT",
       "exams": [
         "UPSC_PRELIMS",
         "IBPS_PO",
         "SSC_CGL",
         "NABARD"
       ],
-      "headline": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
-      "summary": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+      "headline": "Steve Backshall: ‘We must not be quiet’ on wildlife conservation in India and the world",
+      "summary": "British naturalist and Deadly 60 presenter Steve Backshall on India’s biodiversity, human-animal coexistence and the global fight to protect nature",
       "key_figures": [],
-      "static_fact": "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-      "source_url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
-      "relevance_score": 15
+      "static_fact": "ENVIRONMENT tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/steve-backshall-interview-wildlife-conservation-india/article71876169.ece",
+      "base_priority": 70,
+      "relevance_score": 85
     },
     {
-      "id": "gk-defence-1-vkplzp",
+      "id": "gk-defence-1-um78c2",
+      "date": "2027-01-02",
+      "pubDate": "Sat, 02 Jan 2027 08:18:49 +0530",
+      "source": "TH-Intl",
+      "sector": "UPSC",
+      "category": "DEFENCE",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Iran missile fire forces Tel Aviv residents underground",
+      "summary": "In the centre of the city, incoming missiles forced partygoers who had been hoping to attend a rave to head below ground into a car park",
+      "key_figures": [],
+      "static_fact": "DEFENCE tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece",
+      "base_priority": 68,
+      "relevance_score": 83
+    },
+    {
+      "id": "gk-defence-2-vkplzp",
       "date": "2027-01-02",
       "pubDate": "Sat, 02 Jan 2027 00:28:23 +0530",
       "source": "TH-Intl",
@@ -591,9 +906,52 @@
       "headline": "Cuba says drones built at bombed military site were strictly for defense",
       "summary": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones",
       "key_figures": [],
-      "static_fact": "DEFENCE key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "DEFENCE tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
-      "relevance_score": 15
+      "base_priority": 68,
+      "relevance_score": 83
+    },
+    {
+      "id": "gk-international-3-jzc4a5",
+      "date": "2027-01-02",
+      "pubDate": "Fri, 01 Jan 2027 23:53:01 +0530",
+      "source": "TH-Intl",
+      "sector": "UPSC",
+      "category": "INTERNATIONAL",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "U.S.-Iran Islamabad MoU not a ‘dead’ pact: Pakistan",
+      "summary": "The spokesperson said the MoU, which was signed in June 2026, marked the first time the two countries had signed an understanding on 14 important provisions, in line with their respective foreign policy priorities",
+      "key_figures": [],
+      "static_fact": "INTERNATIONAL tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
+      "base_priority": 68,
+      "relevance_score": 83
+    },
+    {
+      "id": "gk-international-4-si3h8g",
+      "date": "2027-01-02",
+      "pubDate": "Fri, 01 Jan 2027 15:24:04 +0530",
+      "source": "TH-Intl",
+      "sector": "UPSC",
+      "category": "INTERNATIONAL",
+      "exams": [
+        "UPSC_PRELIMS",
+        "IBPS_PO",
+        "SSC_CGL",
+        "NABARD"
+      ],
+      "headline": "Iran to host regional summit as U.S. weighs new attacks",
+      "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
+      "key_figures": [],
+      "static_fact": "INTERNATIONAL tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
+      "base_priority": 68,
+      "relevance_score": 83
     },
     {
       "id": "gk-sports-1-ffg7pb",
@@ -604,34 +962,36 @@
       "category": "SPORTS",
       "exams": [
         "SSC_CGL",
-        "RRB_PO",
-        "IBPS_CLERK"
+        "SSC_CHSL",
+        "RRB_PO"
       ],
       "headline": "India, hosts USA among 5 teams to secure direct qualification in men’s cricket event at LA Olympics",
       "summary": "Cricket, which will be played in the T20 format at the LA Games, will return to the Olympic programme after a gap of 128 years.",
       "key_figures": [],
-      "static_fact": "SPORTS key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "SPORTS tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/sport/cricket/india-hosts-usa-among-5-teams-to-secure-direct-qualification-in-mens-cricket-event-at-la-olympics/article71877741.ece",
-      "relevance_score": 15
+      "base_priority": 66,
+      "relevance_score": 81
     },
     {
-      "id": "gk-sports-2-bukf45",
+      "id": "gk-awards-2-bukf45",
       "date": "2027-01-02",
       "pubDate": "Thu, 31 Dec 2026 09:30:05 +0530",
       "source": "TH-Sport",
       "sector": "SSC",
-      "category": "SPORTS",
+      "category": "AWARDS",
       "exams": [
         "SSC_CGL",
-        "RRB_PO",
-        "IBPS_CLERK"
+        "SSC_CHSL",
+        "RRB_PO"
       ],
       "headline": "New Zealand great Kane Williamson knighted for services to cricket",
       "summary": "He becomes “Sir” Kane Williamson in recognition of a career in which he became New Zealand's leading test run-scorer with 9,515 runs, including 33 centuries and 38 half-centuries",
       "key_figures": [],
-      "static_fact": "SPORTS key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "AWARDS tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece",
-      "relevance_score": 15
+      "base_priority": 66,
+      "relevance_score": 81
     },
     {
       "id": "gk-sports-3-7lthkm",
@@ -642,15 +1002,16 @@
       "category": "SPORTS",
       "exams": [
         "SSC_CGL",
-        "RRB_PO",
-        "IBPS_CLERK"
+        "SSC_CHSL",
+        "RRB_PO"
       ],
       "headline": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
       "summary": "SPORTS update synced from TH-Sport.",
       "key_figures": [],
-      "static_fact": "SPORTS key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
+      "static_fact": "SPORTS tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
-      "relevance_score": 15
+      "base_priority": 66,
+      "relevance_score": 81
     },
     {
       "id": "gk-sports-4-w1ppdk",
@@ -661,15 +1022,16 @@
       "category": "SPORTS",
       "exams": [
         "SSC_CGL",
-        "RRB_PO",
-        "IBPS_CLERK"
+        "SSC_CHSL",
+        "RRB_PO"
       ],
       "headline": "It has been a rollercoaster ride for India in sport in 2026",
       "summary": "From the highs of the men’s T20 World Cup triumph and the hockey teams performing exceptionally well at the Asiad to the low of Gukesh losing the chess World Championship the year has had it all",
       "key_figures": [],
-      "static_fact": "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
+      "static_fact": "SPORTS tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.thehindu.com/sport/it-has-been-a-rollercoaster-ride-for-india-in-sport-in-2026/article71872548.ece",
-      "relevance_score": 15
+      "base_priority": 66,
+      "relevance_score": 81
     }
   ],
   "quiz": [
@@ -678,15 +1040,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarte\", which linked static fact/authority is most accurate?",
+      "question": "For \"Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarte\", which static link/authority applies?",
       "options": [
-        "DEFENCE key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
-        "101st Constitutional Amendment — Article 279A GST Council",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "INTERNATIONAL tie-in — verify issuing authority, act/article & exact deadline",
+        "ISRO (1969, HQ Bengaluru) • Dept of Space",
+        "101st Amendment — Article 279A GST Council"
       ],
-      "answer": 3,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "answer": 0,
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64321",
       "target_sec": 40
     },
@@ -695,15 +1057,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 202\", which linked static fact/authority is most accurate?",
+      "question": "For \"Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 202\", which static link/authority applies?",
       "options": [
-        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
-        "101st Constitutional Amendment — Article 279A GST Council",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "SPORTS tie-in — verify issuing authority, act/article & exact deadline",
+        "101st Amendment — Article 279A GST Council",
+        "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline"
       ],
-      "answer": 3,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "answer": 0,
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64318",
       "target_sec": 40
     },
@@ -712,15 +1074,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"Reserve Bank of India Launches Four Key Digital Initiatives\", which linked static fact/authority is most accurate?",
+      "question": "For \"Reserve Bank of India Launches Four Key Digital Initiatives\", which static link/authority applies?",
       "options": [
-        "101st Constitutional Amendment — Article 279A GST Council",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "Disaster Management Act, 2005 — NDRF audit by CAG"
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "IRDAI Act, 1999 • HQ: Hyderabad",
+        "SCIENCE_TECH tie-in — verify issuing authority, act/article & exact deadline",
+        "ENVIRONMENT tie-in — verify issuing authority, act/article & exact deadline"
       ],
-      "answer": 1,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "answer": 0,
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64316",
       "target_sec": 40
     },
@@ -729,15 +1091,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "APPOINTMENTS • UPSC",
-      "question": "In reference to \"RBI appoints Smt. Reeny Ajith as new Executive Director\", which linked static fact/authority is most accurate?",
+      "question": "For \"RBI appoints Smt. Reeny Ajith as new Executive Director\", which static link/authority applies?",
       "options": [
-        "SPORTS key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "Article 217 (HC Judges) & Article 124 (SC Judges) • Collegium appointment process",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
+        "101st Amendment • Article 279A GST Council",
+        "SEBI Act, 1992 — capital market regulator",
+        "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
+        "National Anti-Doping Act, 2022 • NADA India • WADA rules"
       ],
-      "answer": 3,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "answer": 2,
+      "explanation": "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64314",
       "target_sec": 40
     },
@@ -746,15 +1108,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas \", which linked static fact/authority is most accurate?",
+      "question": "For \"Data on Forex inflows via FCNR(B) Deposits, External Commercial Borrowings (ECBs) and Overseas \", which static link/authority applies?",
       "options": [
-        "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
-        "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister",
-        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
-        "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
+        "DEFENCE tie-in — verify issuing authority, act/article & exact deadline",
+        "RBI Act, 1934 Sec 22 • Presses: Nashik, Dewas, Mysuru, Salboni",
+        "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
+        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes"
       ],
-      "answer": 0,
-      "explanation": "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
+      "answer": 1,
+      "explanation": "RBI Act, 1934 Sec 22 • Presses: Nashik, Dewas, Mysuru, Salboni",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64313",
       "target_sec": 40
     },
@@ -763,15 +1125,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"Review of Ways and Means Advances to State Governments\", which linked static fact/authority is most accurate?",
+      "question": "For \"Review of Ways and Means Advances to State Governments\", which static link/authority applies?",
       "options": [
-        "ENVIRONMENT key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "INTERNATIONAL key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
+        "DEFENCE tie-in — verify issuing authority, act/article & exact deadline",
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
+        "SCHEMES tie-in — verify issuing authority, act/article & exact deadline"
       ],
-      "answer": 2,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "answer": 1,
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
       "target_sec": 40
     },
@@ -780,15 +1142,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"India’s International Investment Position (IIP), September 2026\", which linked static fact/authority is most accurate?",
+      "question": "For \"India’s International Investment Position (IIP), September 2026\", which static link/authority applies?",
       "options": [
-        "ISRO (est. 1969, HQ Bengaluru) • Dept of Space • Human spaceflight programme",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "RBI Act, 1934 Sec 22 (sole right to issue notes) • Presses: Nashik, Dewas, Mysuru, Salboni",
-        "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister"
+        "INTERNATIONAL tie-in — verify issuing authority, act/article & exact deadline",
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "AWARDS tie-in — verify issuing authority, act/article & exact deadline",
+        "ISRO (1969, HQ Bengaluru) • Dept of Space"
       ],
       "answer": 1,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64300",
       "target_sec": 40
     },
@@ -797,15 +1159,15 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"Foreign Direct Investment – Digitisation and Retrieval of Old Records\", which linked static fact/authority is most accurate?",
+      "question": "For \"Foreign Direct Investment – Digitisation and Retrieval of Old Records\", which static link/authority applies?",
       "options": [
-        "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "FIDE (est. 1924, HQ Lausanne, Switzerland) • Governing body of international chess",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India"
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "National Anti-Doping Act, 2022 • NADA India • WADA rules",
+        "SEBI Act, 1992 — capital market regulator",
+        "SPORTS tie-in — verify issuing authority, act/article & exact deadline"
       ],
-      "answer": 2,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
+      "answer": 0,
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
       "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
       "target_sec": 40
     },
@@ -813,51 +1175,51 @@
       "id": "gk-q-2027-01-02-9",
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "In reference to \"Adani Group bets $100 billion on AI data centres, energy and manufacturing\", which linked static fact/authority is most accurate?",
+      "topic": "APPOINTMENTS • UPSC",
+      "question": "For \"Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of R\", which static link/authority applies?",
       "options": [
-        "IRDAI Act, 1999 • HQ: Hyderabad • Regulated insurance entity licensing",
-        "101st Amendment Act • Article 279A GST Council • Chaired by Union Finance Minister",
-        "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures"
+        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes",
+        "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
+        "ECONOMY tie-in — verify issuing authority, act/article & exact deadline",
+        "101st Amendment • Article 279A GST Council"
       ],
-      "answer": 2,
-      "explanation": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures | Key figures: $100 billion",
-      "source_url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+      "answer": 1,
+      "explanation": "APPOINTMENTS tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2Z1poWVZOSHBQSDIwWUxucGtKMlVJUnQ4TmxEYzNwNnM5eTdTOVAyTWVqdXk0WV9rMVRBREp1X3UwckpTRnNodnhWMkFibGdrbnl5eF9sTUlnZENNZHQ0ZVhZV2JmcG05?oc=5",
       "target_sec": 40
     },
     {
       "id": "gk-q-2027-01-02-10",
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "In reference to \"NMDC iron ore output rose 19.5% to 44 MT upto Q3\", which linked static fact/authority is most accurate?",
+      "topic": "BANKING • BANKING",
+      "question": "For \"Conviction by the Special Court in the prosecution cases\", which static link/authority applies?",
       "options": [
-        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India",
-        "ISRO (est. 1969, HQ Bengaluru) • Dept of Space • Human spaceflight programme",
-        "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
+        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes",
+        "IRDAI Act, 1999 • HQ: Hyderabad",
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "RBI Act, 1934 Sec 22 • Presses: Nashik, Dewas, Mysuru, Salboni"
       ],
       "answer": 2,
-      "explanation": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures | Key figures: 19.5%",
-      "source_url": "https://www.thehindu.com/business/Economy/nmdc-iron-ore-output-rose-195-to-44-mt-upto-q3/article71881030.ece",
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
       "target_sec": 40
     },
     {
       "id": "gk-q-2027-01-02-11",
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
-      "topic": "ECONOMY • BANKING",
-      "question": "In reference to \"Coal India output rises 9% to 82.2 MT in December\", which linked static fact/authority is most accurate?",
+      "topic": "BANKING • BANKING",
+      "question": "For \"Removal of Additional Disclosure Framework\", which static link/authority applies?",
       "options": [
-        "UN Charter (1945) — 193 member states & 6 principal organs",
-        "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures",
-        "Disaster Management Act, 2005 — NDRF audit by CAG",
-        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India"
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+        "SCIENCE_TECH tie-in — verify issuing authority, act/article & exact deadline",
+        "SEBI Act, 1992 — capital market regulator",
+        "SPORTS tie-in — verify issuing authority, act/article & exact deadline"
       ],
-      "answer": 1,
-      "explanation": "ECONOMY key tie-in — verify nodal regulator/ministry, statutory act & exact figures | Key figures: 9%",
-      "source_url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+      "answer": 0,
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
       "target_sec": 40
     },
     {
@@ -865,16 +1227,16 @@
       "pack_id": "gk_2027-01-02",
       "section": "general_awareness",
       "topic": "BANKING • BANKING",
-      "question": "In reference to \"India's forex kitty jumps $1.56 bn to $702.43 bn\", which linked static fact/authority is most accurate?",
+      "question": "For \"Settlement Order in the matter of delay in intimation change by FPI QSF\", which static link/authority applies?",
       "options": [
-        "National Anti-Doping Act, 2022 • NADA India • WADA compliance framework",
-        "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures",
-        "RBI Act, 1934 Sec 22 — sole authority to issue currency notes in India",
-        "SCIENCE_TECH key tie-in — verify nodal regulator/ministry, statutory act & exact figures"
+        "ECONOMY tie-in — verify issuing authority, act/article & exact deadline",
+        "IRDAI Act, 1999 • HQ: Hyderabad",
+        "SEBI Act, 1992 — capital market regulator",
+        "BANKING tie-in — verify issuing authority, act/article & exact deadline"
       ],
-      "answer": 1,
-      "explanation": "RBI Act, 1934 & Banking Regulation Act, 1949 • FEMA 1999 for forex disclosures | Key figures: $1.56, $702.43, $785.706 billion",
-      "source_url": "https://www.thehindu.com/business/Economy/indias-forex-kitty-jumps-156-bn-to-70243-bn/article71880456.ece",
+      "answer": 3,
+      "explanation": "BANKING tie-in — verify issuing authority, act/article & exact deadline",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
       "target_sec": 40
     }
   ]
