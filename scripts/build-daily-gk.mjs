@@ -345,14 +345,52 @@ function cleanHeadline(raw = "") {
     .trim();
 }
 
-function cleanSummary(raw = "", headline = "", source = "") {
+function topicFallbackSummary(headline = "", source = "", category = "") {
+  const h = headline.trim();
+  if (source === "RBI") {
+    if (/appoints?|executive director|deputy governor/i.test(h)) {
+      return `RBI leadership update: ${h} — note appointing authority, tenure & board mandate.`;
+    }
+    if (/calendar|market borrowings|ways and means/i.test(h)) {
+      return `RBI debt & liquidity operation: ${h} — track FRBM limits, auction window & E-Kuber mechanics.`;
+    }
+    if (/forex|fcnr|ecb|ofcb|iip|fdi/i.test(h)) {
+      return `External sector release: ${h} — verify BoP impact, FEMA norms & reporting scope.`;
+    }
+    if (/financial stability report/i.test(h)) {
+      return `RBI systemic risk assessment: ${h} — focus on banking buffers, NPA trends & FSDC takeaways.`;
+    }
+    return `RBI regulatory/operational release: ${h} — check regulated entities, compliance dates & key circulars.`;
+  }
+
+  if (source === "SEBI") {
+    if (/regulations|amendment/i.test(h)) {
+      return `SEBI capital-market amendment: ${h} — note market intermediaries affected, threshold changes & effective date.`;
+    }
+    return `SEBI market-oversight release: ${h} — check investor-protection scope & disclosure obligations.`;
+  }
+
+  if (source === "PIB") {
+    if (/rozgar mela|takes charge|chairman|appointed/i.test(h)) {
+      return `PIB governance/appointment brief: ${h} — note ministry, statutory body & tenure/scale.`;
+    }
+    if (/rules|act,\s*202\d|bill/i.test(h)) {
+      return `PIB statutory/policy update: ${h} — review parent Act, nodal ministry & implementation rules.`;
+    }
+    return `PIB programme brief: ${h} — note implementing department, targets & eligibility/scope.`;
+  }
+
+  return `${h} (${category || "Current Affairs"}) — review core policy change, stakeholders & exam linkage.`;
+}
+
+function cleanSummary(raw = "", headline = "", source = "", category = "") {
   const cleaned = decodeXml(raw)
     .replace(/\s*[-–|]\s*(?:www\.)?(?:pib\.gov\.in|rbi\.org\.in|sebi\.gov\.in|press\s+information\s+bureau)\s*$/i, "")
     .trim();
   const hNorm = headline.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const cNorm = cleaned.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   if (!cleaned || cleaned.length < 25 || cNorm === hNorm || cNorm.startsWith(hNorm.slice(0, 45))) {
-    return `${source} official release — open source link for full text & key figures.`;
+    return topicFallbackSummary(headline, source, category).slice(0, 240);
   }
   return cleaned.slice(0, 240);
 }
@@ -449,18 +487,20 @@ function parseFeed(xml, feed, today) {
     const b = m[1];
     const headline = cleanHeadline(b.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "");
     const rawDesc = b.match(/<(?:description|summary)[^>]*>([\s\S]*?)<\/(?:description|summary)>/i)?.[1] || "";
-    const summary = cleanSummary(rawDesc, headline, feed.source);
     const link = decodeXml(
       b.match(/<link[^>]*href=["']([^"']+)["']/i)?.[1] ||
       b.match(/<link[^>]*>([\s\S]*?)<\/link>/i)?.[1] || ""
     );
     if (!headline || headline.length < 22) continue;
+
+    const category = classifyTopic(`${headline} ${decodeXml(rawDesc)}`, feed.defaultCategory);
+    const summary = cleanSummary(rawDesc, headline, feed.source, category);
     const combined = `${headline} ${summary}`;
+
     if (STRUCTURAL_NOISE_RE.test(combined)) continue;
     if (feed.requireEnglish && DEVANAGARI_RE.test(headline)) continue;
     if (!["RBI", "PIB"].includes(feed.source) && !EXAM_SIGNAL_RE.test(combined)) continue;
 
-    const category = classifyTopic(combined, feed.defaultCategory);
     const sector = sectorFor(category, feed.sector);
     const figs = extractFigures(combined);
     const staticInfo = resolveTopicStatic(headline, summary, category, feed.source);
@@ -505,7 +545,7 @@ async function fetchRbiHtmlFallback(limit, today) {
       const prUrl = new URL(m[1].replace(/&amp;/g, "&"), url).toString();
       const category = classifyTopic(headline, "BANKING");
       const sector = sectorFor(category, "BANKING");
-      const summary = "RBI official release — open source link for full circular & effective dates.";
+      const summary = cleanSummary("", headline, "RBI", category);
       const staticInfo = resolveTopicStatic(headline, summary, category, "RBI");
       out.push({
         id: `gk-rbi-${Math.abs([...prUrl].reduce((h, c) => ((h * 31 + c.charCodeAt(0)) | 0), 0)).toString(36)}`,
